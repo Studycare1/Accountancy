@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studycare - Accountancy Class XII Model Paper 1</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        fontFamily: { sans: ['Poppins', 'sans-serif'] },
+        colors: {
+          primary: '#0f766e', /* Teal/Emerald for Accountancy */
+          primaryDark: '#115e59',
+          correct: '#10b981',
+          wrong: '#ef4444',
+          unattempted: '#94a3b8'
+        }
+      }
+    }
+  }
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body { background: radial-gradient(circle at 15% 20%, rgba(15, 118, 110, 0.15), transparent 40%), radial-gradient(circle at 85% 10%, rgba(16, 185, 129, 0.15), transparent 40%), linear-gradient(135deg, #f0fdf4 0%, #ccfbf1 100%); min-height: 100vh; }
+  .dark body { background: radial-gradient(circle at 15% 20%, rgba(15, 118, 110, 0.3), transparent 40%), radial-gradient(circle at 85% 10%, rgba(16, 185, 129, 0.2), transparent 40%), linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
+  .glass { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.8); }
+  .dark .glass { background: rgba(30, 41, 59, 0.85); border: 1px solid rgba(255,255,255,0.1); }
+  .option-radio { display: none; }
+  .option-radio:checked + .option-label { background-color: #ccfbf1; border-color: #0f766e; font-weight: 600; transform: scale(0.99); }
+  .dark .option-radio:checked + .option-label { background-color: #115e59; border-color: #0f766e; }
+  .option-radio:checked + .option-label .letter-box { background-color: #0f766e; color: white; border-color: #0f766e; }
+  @keyframes popIn { 0% { opacity: 0; transform: scale(0.95); } 100% { opacity: 1; transform: scale(1); } }
+  .hl { background: #fef08a; color: #854d0e; padding: 1px 4px; border-radius: 4px; font-weight: 600; }
+  .hl-correct { background: #d1fae5; color: #065f46; padding: 1px 4px; border-radius: 4px; font-weight: 600; }
+  .hl-wrong { background: #fee2e2; color: #991b1b; padding: 1px 4px; border-radius: 4px; font-weight: 600; }
+  .dark .hl-correct { background: #064e3b; color: #d1fae5; }
+  .dark .hl-wrong { background: #7f1d1d; color: #fee2e2; }
+  
+  /* Custom Tables for Journal Entries */
+  table.journal { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.85rem; }
+  table.journal th, table.journal td { border: 1px solid #cbd5e1; padding: 6px; text-align: left; }
+  .dark table.journal th, .dark table.journal td { border-color: #475569; }
+  table.journal th { background: #f1f5f9; }
+  .dark table.journal th { background: #334155; }
+</style>
+</head>
+<body class="text-gray-800 dark:text-gray-200 pb-20 font-sans antialiased transition-colors duration-300">
+
+<!-- Header -->
+<div class="text-center pt-6 pb-2 relative">
+  <button onclick="toggleDarkMode()" class="absolute right-4 top-6 text-2xl hover:scale-110 transition-transform">🌓</button>
+  <h1 id="main-title" class="text-3xl md:text-4xl font-bold text-primary cursor-pointer inline-block select-none drop-shadow-md">Studycare</h1>
+  <p class="text-lg font-semibold text-gray-700 dark:text-gray-300">Accountancy : XII (Model Paper - 1)</p>
+</div>
+
+<!-- START SCREEN -->
+<div class="glass max-w-3xl mx-auto my-4 p-6 rounded-2xl shadow-xl" id="start-screen">
+  <div class="bg-teal-50 dark:bg-teal-900/30 p-4 rounded-xl mb-6 border border-teal-200 dark:border-teal-800">
+    <h4 class="text-teal-700 dark:text-teal-400 font-bold mb-2">📝 निर्देश (Instructions):</h4>
+    <ul class="list-disc ml-5 text-sm space-y-1 text-gray-700 dark:text-gray-300">
+      <li>Total Objective Questions: 100 (Answer any 50) | <b>Time: 3 Hours 15 Mins</b></li>
+      <li>Section-B: Short (15 out of 30), Long (4 out of 8).</li>
+      <li>There is no negative marking.</li>
+    </ul>
+  </div>
+  <input type="text" id="username" class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 dark:bg-gray-800 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none mb-6 transition-all text-lg" placeholder="अपना नाम दर्ज करें (Enter Name)">
+  <div class="text-center">
+    <button class="bg-primary hover:bg-primaryDark text-white font-bold py-3 px-8 rounded-xl shadow-lg transition-all active:scale-95 text-lg" onclick="startQuiz()">Start Test</button>
+  </div>
+</div>
+
+<!-- QUIZ SCREEN -->
+<div id="quiz-screen" class="hidden">
+  <div class="sticky top-0 z-40 bg-primary text-white p-3 md:px-6 shadow-md flex justify-between items-center rounded-b-2xl">
+    <h3 class="text-sm md:text-lg font-semibold">Accountancy <span id="progress" class="text-xs opacity-80 font-normal"></span></h3>
+    <div class="bg-white text-wrong font-bold text-lg px-4 py-1 rounded-lg shadow-inner" id="timer-display">3:15:00</div>
+  </div>
+  
+  <!-- Tabs -->
+  <div class="max-w-4xl mx-auto mt-4 px-2 flex gap-2 overflow-x-auto pb-2">
+    <button onclick="switchTab('obj')" id="tab-obj" class="tab-btn bg-primary text-white px-4 py-2 rounded-lg text-sm font-bold shadow">Objective</button>
+    <button onclick="switchTab('short')" id="tab-short" class="tab-btn bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 px-4 py-2 rounded-lg text-sm font-bold shadow">Short Qs</button>
+    <button onclick="switchTab('long')" id="tab-long" class="tab-btn bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 px-4 py-2 rounded-lg text-sm font-bold shadow">Long Qs</button>
+  </div>
+
+  <div class="max-w-4xl mx-auto px-2 md:px-4 mt-2" id="all-questions-container"></div>
+  
+  <!-- Subjective Content -->
+  <div id="subjective-container" class="hidden max-w-4xl mx-auto px-2 md:px-4 mt-2">
+    <div id="short-ans-container" class="space-y-3 hidden"></div>
+    <div id="long-ans-container" class="space-y-3 hidden"></div>
+  </div>
+
+  <div class="text-center my-8">
+    <button class="bg-primary hover:bg-primaryDark text-white font-bold py-4 px-12 rounded-2xl shadow-xl transition-all active:scale-95 text-lg" onclick="submitQuiz(false)">Submit Test</button>
+  </div>
+</div>
+
+<!-- RESULT SCREEN -->
+<div class="glass hidden max-w-4xl mx-auto my-6 p-6 rounded-2xl shadow-xl" id="result-screen">
+  <h2 class="text-2xl font-bold text-center mb-4 text-gray-800 dark:text-gray-100">Test Result</h2>
+  <div class="text-center bg-white/70 dark:bg-gray-800/70 p-6 rounded-xl shadow-sm mb-6 border border-white dark:border-gray-700">
+    <h3 id="final-score" class="text-4xl font-bold text-primary mb-1">0</h3>
+    <p class="text-gray-600 dark:text-gray-400 mb-4">Total Score (Out of 100)</p>
+    <div class="flex justify-center flex-wrap gap-4 font-bold text-sm md:text-base">
+      <span class="text-correct bg-green-50 dark:bg-green-900/30 px-3 py-1 rounded-md" id="stat-correct">✅ Correct: 0</span>
+      <span class="text-wrong bg-red-50 dark:bg-red-900/30 px-3 py-1 rounded-md" id="stat-wrong">❌ Wrong: 0</span>
+      <span class="text-unattempted bg-gray-100 dark:bg-gray-700 px-3 py-1 rounded-md" id="stat-e">⚪ Left: 0</span>
+    </div>
+    <p id="time-taken-display" class="mt-4 text-sm font-semibold text-gray-500 dark:text-gray-400"></p>
+  </div>
+  <h3 class="text-lg font-bold mb-3 text-center">Objective Review</h3>
+  <div id="review-container" class="max-h-[500px] overflow-y-auto pr-2 space-y-3"></div>
+  <div class="text-center mt-6">
+    <button class="bg-primary hover:bg-primaryDark text-white font-bold py-3 px-8 rounded-xl shadow-lg transition-all" onclick="location.reload()">Take Test Again</button>
+  </div>
+</div>
+
+<!-- ADMIN SCREEN -->
+<div class="glass hidden max-w-7xl mx-auto my-6 p-4 md:p-6 rounded-2xl shadow-xl overflow-hidden" id="admin-screen">
+  <h2 class="text-2xl font-bold text-center text-wrong mb-4">🔒 Admin Panel</h2>
+  <div class="text-center mb-4 flex flex-wrap justify-center gap-2">
+    <input type="text" id="admin-search" onkeyup="filterAdminData()" placeholder="Search by Name or IP..." class="px-3 py-2 border rounded-lg dark:bg-gray-800 dark:border-gray-600 outline-none text-sm w-64">
+    <button class="bg-primary hover:bg-primaryDark text-white font-bold py-2 px-4 rounded-lg shadow transition-all text-sm" onclick="loadAdminData()">Refresh</button>
+    <button class="bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded-lg shadow transition-all text-sm" onclick="exportToCSV()">Export CSV</button>
+    <button class="bg-gray-200 hover:bg-gray-300 text-gray-800 font-bold py-2 px-4 rounded-lg shadow transition-all text-sm" onclick="location.reload()">Exit</button>
+  </div>
+  <div class="overflow-x-auto rounded-xl shadow-inner bg-white dark:bg-gray-800">
+    <table class="w-full text-sm text-left whitespace-nowrap">
+      <thead class="bg-primary text-white">
+        <tr>
+          <th class="p-3">Date & Time</th>
+          <th class="p-3">Event</th>
+          <th class="p-3">Name</th>
+          <th class="p-3">Score</th>
+          <th class="p-3">Right</th>
+          <th class="p-3">Wrong</th>
+          <th class="p-3">Skip</th>
+          <th class="p-3">Clicks</th>
+          <th class="p-3">Time</th>
+          <th class="p-3">Device</th>
+        </tr>
+      </thead>
+      <tbody id="admin-table-body" class="divide-y divide-gray-200 dark:divide-gray-700"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div id="userModal" class="hidden fixed inset-0 z-[100] bg-black/60 backdrop-blur-sm flex justify-center items-center p-4">
+  <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-2xl w-full max-w-3xl max-h-[90vh] flex flex-col overflow-hidden animate-[popIn_0.2s_ease-out]">
+    <div class="flex justify-between items-center p-4 border-b dark:border-gray-700 bg-gray-50 dark:bg-gray-900">
+      <h2 id="modal-title" class="text-xl font-bold text-primary truncate">User Details</h2>
+      <button onclick="closeModal()" class="text-gray-500 hover:text-red-500 text-3xl leading-none">&times;</button>
+    </div>
+    <div id="modal-body" class="p-4 overflow-y-auto space-y-4 text-sm md:text-base"></div>
+  </div>
+</div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+import { getDatabase, ref, push, get, runTransaction } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyARE0CwN3iqfgFfmTrSv-tZ0EDiXiIeaIM",
+  authDomain: "studycare-physics.firebaseapp.com",
+  databaseURL: "https://studycare-physics-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "studycare-physics",
+  storageBucket: "studycare-physics.firebasestorage.app",
+  messagingSenderId: "72712119080",
+  appId: "1:72712119080:web:4476868e6eb2b4ad28661d"
+};
+
+const app = initializeApp(firebaseConfig);
+const database = getDatabase(app);
+window.firebaseDB = database;
+window.firebaseRef = ref;
+window.firebasePush = push;
+window.firebaseRunTransaction = runTransaction;
+window.firebaseGet = get;
+
+// ============ ACCOUNTANCY 100 QUESTIONS ============
+const questions = [
+    {id:1, q:"Debenture holders are", o:["Owners of the company","Customers of the company","Creditors of the company","Promoters of the company"], a:"C"},
+    {id:2, q:"Debenture holder receives", o:["Dividend","Interest","Both Dividend and Interest","Profit"], a:"B"},
+    {id:3, q:"Premium on Redemption of Debentures Account is", o:["Asset","Liability","Expenses","Income"], a:"B"},
+    {id:4, q:"Debenture Application Account is in the nature of", o:["Real Account","Personal Account","Nominal Account","None of these"], a:"B"},
+    {id:5, q:"An annual report is issued by a company to its", o:["Directors","Authors","Shareholders","Management"], a:"C"},
+    {id:6, q:"Balance sheet is a/an", o:["Statement","Account","Both (a) and (b)","None of these"], a:"A"},
+    {id:7, q:"Interpretation of Financial Statements includes", o:["Criticism and Analysis","Comparison and Trend study","Drawing conclusion","All of these"], a:"D"},
+    {id:8, q:"Sales less cost of goods sold is called", o:["Net profit","Operating profit","Gross profit","Total profit"], a:"C"},
+    {id:9, q:"In a common size income statement, the amount of net sales is assumed to be equal to", o:["1","10","100","1000"], a:"C"},
+    {id:10, q:"Liquid Assets do not include", o:["Bills Receivable","Debtors","Stock","Bank Balance"], a:"C"},
+    {id:11, q:"Life membership fees of non-trading concerns is", o:["Capital Receipts","Revenue Receipts","Both (a) and (b)","None of these"], a:"A"},
+    {id:12, q:"For a non-trading concern, honorarium is", o:["Income","Asset","Expenses","None of these"], a:"C"},
+    {id:13, q:"Entrance fees, unless otherwise stated, is treated as", o:["Capital Receipt","Revenue Receipt","Liability","None of these"], a:"B"},
+    {id:14, q:"Excess of income over expenditure is known as", o:["Surplus","Deficit","Both (a) and (b)","None of these"], a:"A"},
+    {id:15, q:"When a partner is entitled to interest on capital contributed by him such interest will be payable", o:["Out of Profit","Out of Capital","Both (a) and (b)","None of these"], a:"A"},
+    {id:16, q:"In the absence of a partnership deed partner shall", o:["be paid salaries","not be paid salaries","be paid salaries to those who work for the firm","none of these"], a:"B"},
+    {id:17, q:"Which of the following items are recorded in the Profit and Loss Appropriation Account of a partnership firm?", o:["Interest on capital","Salary to partner","Transfer to reserve","All of these"], a:"D"},
+    {id:18, q:"Which accounts are opened when the capitals are fixed?", o:["Only capital accounts","Only current accounts","Capital Accounts and Current Accounts both","None of these"], a:"C"},
+    {id:19, q:"Not-for profit organisations prepare", o:["Trading Account","Trading & Profit and Loss Account","Income and Expenditure Account","Revenue Account"], a:"C"},
+    {id:20, q:"Out of following items, which one is shown in the receipts and payments account?", o:["Outstanding salary","Depreciation","Life membership fees","Accrued subscription"], a:"C"},
+    {id:21, q:"Amount of calls in advance is", o:["added to share capital","deducted from share capital","shown on the Assets side","shown on the Capital & Liabilities side"], a:"D"},
+    {id:22, q:"Share Forfeiture Account is shown in the Balance Sheet with", o:["Non-current liabilities","Current liabilities","General Reserve","Reserve Capital"], a:"D"},
+    {id:23, q:"Debentures represent the", o:["Long term loan of a company","Investment of equity shareholders","Directors' shares in a company","Short term loan of a company"], a:"A"},
+    {id:24, q:"Zero coupon bonds are issued", o:["At zero interest rate","On pre-specified rate of interest","Without pre-specified rate of interest","None of these"], a:"C"},
+    {id:25, q:"Profit on cancellation of own debentures is", o:["Revenue profit","Capital profit","Operating profit","Trading profit"], a:"B"},
+    {id:26, q:"For whom the analysis of financial statements is not significant?", o:["Investor","Government","Ambassador of India","Company's Employee"], a:"C"},
+    {id:27, q:"Fixed Assets of a company are increased from Rs. 3,00,000 to Rs. 4,00,000. What is the percentage of change?", o:["25%","33.3%","20%","40%"], a:"B"},
+    {id:28, q:"Payment of Income tax is considered as", o:["Direct expenses","Indirect expenses","Operating expenses","None of these"], a:"A"},
+    {id:29, q:"In a common size balance sheet, Total equity and Liabilities are assumed to be equal to", o:["1","10","100","1000"], a:"C"},
+    {id:30, q:"If cost of goods sold is Rs. 1,20,000 and gross profit ratio is 20% then amount sales will be", o:["Rs. 50,000","Rs. 1,50,000","Rs. 1,00,000","Rs. 2,00,000"], a:"B"},
+    {id:31, q:"Ideal current ratio is", o:["1 : 1","1 : 2","5 : 2","2 : 1"], a:"D"},
+    {id:32, q:"Liquid assets include", o:["Debtors","Bills receivable","Bank balance","All of these"], a:"D"},
+    {id:33, q:"If current ratio is 2 : 5 and current liabilities are Rs. 25,000 then current assets are", o:["Rs. 62,500","Rs. 12,500","Rs. 10,000","Rs. 20,000"], a:"C"},
+    {id:34, q:"Which of the following is liquid Asset?", o:["Land","Stock","Building","Debtors"], a:"D"},
+    {id:35, q:"Cash flow statement is related to", o:["Accounting standard-3","Accounting standard-6","Accounting standard-9","Accounting standard-12"], a:"A"},
+    {id:36, q:"Cash flow statement is based upon", o:["Cash basis of accounting","Accrual basis of accounting","Both (a) and (b)","None of these"], a:"A"},
+    {id:37, q:"Cash sales is", o:["Operating activities","Investing activities","Financing activities","None of these"], a:"A"},
+    {id:38, q:"Which of the following is not application of cash?", o:["Increase in Debtors","Increase in Stock","Increase in Creditors","Increase in Prepaid expenses"], a:"C"},
+    {id:39, q:"Which of the following is not source of cash?", o:["Issue of Debentures","Purchase of Fixed Asset","Sale of Fixed Asset","Funds from operations"], a:"B"},
+    {id:40, q:"Which of the following is non-operating expense?", o:["Rent","Selling Expense","Wages","Loss on sale of machinery"], a:"D"},
+    {id:41, q:"Receipts and Payments Account is a", o:["Personal Account","Real Account","Nominal Account","None of these"], a:"B"},
+    {id:42, q:"Income and Expenditure Account is a", o:["Personal Account","Real Account","Nominal Account","None of these"], a:"C"},
+    {id:43, q:"Legacy should be treated as", o:["Liability","Revenue Receipt","Capital Receipt","None of these"], a:"C"},
+    {id:44, q:"The relation of partner with the firm is that of", o:["An owner","An Agent","An owner and an Agent","A Manager"], a:"C"},
+    {id:45, q:"What should be the minimum number of persons to form a partnership?", o:["2","7","10","20"], a:"A"},
+    {id:46, q:"For the firm interest on drawings is", o:["Expenses","Loss","Receipt","Income"], a:"D"},
+    {id:47, q:"In which year, was the Partnership Act passed?", o:["In 1932","In 1956","In 1947","In 1952"], a:"A"},
+    {id:48, q:"Goodwill is a", o:["Fictitious Asset","Current Asset","Intangible Asset","Tangible Asset"], a:"C"},
+    {id:49, q:"A and B are partners sharing profit in the ratio of 3 : 1. They admit C as a partner by giving him 1/4 share. The new ratio will be", o:["10 : 2 : 4","8 : 4 : 4","9 : 3 : 4","8 : 9 : 10"], a:"C"},
+    {id:50, q:"On the admission of a new partner", o:["Old firm is dissolved","Old partnership is reconstituted","Both old partnership and firm are dissolved","Neither partnership nor firm is dissolved"], a:"B"},
+    {id:51, q:"When a new partner brings his share goodwill in cash, the amount is debited to", o:["Goodwill A/c","Capital A/c of the new partner","Cash A/c","Capital A/cs of the old partners"], a:"C"},
+    {id:52, q:"In the Balance Sheet prepared after admission of a new partner, assets and liabilities are recorded at", o:["Original price","Current cost price","Realise price","Revalued price"], a:"D"},
+    {id:53, q:"A life insurance policy taken on joint lives of all partners is", o:["Joint life policy","Single life policy","Firm's life policy","None of these"], a:"A"},
+    {id:54, q:"A, B and C share profits in the ratio of 1/2, 1/3 and 1/6. C dies. New ratio of A and B will be", o:["3 : 2","2 : 3","2 : 1","None of these"], a:"A"},
+    {id:55, q:"Which of the following is transferred to Realisation Account?", o:["Balance of Cash Account","Balance of Profit & Loss Account","Amount realised on sale of assets","Reserves"], a:"B"},
+    {id:56, q:"Dissolution expenses are recorded in which side of Realisation Account?", o:["Debit side","Credit side","Liability side","All of these"], a:"A"},
+    {id:57, q:"On dissolution of a firm, out of the proceeds received from the sale of assets will be paid first of all to", o:["Partner's capital","Partners' loan to firm","Partners' additional capital","Outside creditors"], a:"D"},
+    {id:58, q:"A company may issue", o:["Equity shares","Preference shares","Equity and Preference both shares","None of these"], a:"C"},
+    {id:59, q:"The amount received over and above the par value is credited to which account?", o:["Share Capital Account","Calls in Advance Account","Securities Premium Reserve Account","Share Forfeiture Account"], a:"C"},
+    {id:60, q:"Interest on calls in arrears can be charged maximum at", o:["6% p.a.","10% p.a.","5% p.a.","12% p.a."], a:"B"},
+    {id:61, q:"Share of goodwill brought in cash by the new partner is called", o:["Asset","Profit","Premium","None of these"], a:"C"},
+    {id:62, q:"Revaluation Account is a", o:["Real Account","Personal Account","Nominal Account","Asset Account"], a:"C"},
+    {id:63, q:"Decrease in the value of fixed assets is known as", o:["Expenses","Loss","Profit","None of these"], a:"B"},
+    {id:64, q:"Profit or Loss on revaluation at the time of admission of a partner is borne by", o:["Old Partners","New Partners","All Partners","All of these"], a:"A"},
+    {id:65, q:"A and B are partners. They admit C for 1/3 rd share. In future the ratio between A and B would be 2 : 1. Sacrificing ratio will be", o:["2 : 1","1 : 1","5 : 1","1 : 5"], a:"C"},
+    {id:66, q:"The sacrifice of old partners is equal to", o:["New Ratio-Old Ratio","Old Ratio-New Ratio","Their New Ratio","Their Old Ratio"], a:"B"},
+    {id:67, q:"Gaining Ratio means", o:["Old Ratio - New Ratio","New Ratio - Old Ratio","Old Ratio - Sacrificing Ratio","New Ratio - Sacrificing Ratio"], a:"B"},
+    {id:68, q:"Goodwill is paid out to the retiring partner in", o:["Old Profit sharing ratio","Capital Ratio","Equal Ratio","New Ratio"], a:"B"},
+    {id:69, q:"A, B and C are partners sharing profits in the ratio of 1/4, 3/10, 9/20. The new ratio on the retirement of C will be", o:["6 : 5","5 : 6","4 : 3","4 : 10"], a:"B"},
+    {id:70, q:"Gaining ratio is calculated", o:["at the time of admission","at the time of retirement","on the dissolution","None of these"], a:"B"},
+    {id:71, q:"A Joint Stock Company is", o:["An artificial legal person","A natural person","A general person","None of these"], a:"A"},
+    {id:72, q:"Equity shareholders are", o:["Customers of the company","Owners of the company","Creditors of the company","Banker"], a:"B"},
+    {id:73, q:"The liability of members in a company is", o:["Limited","Unlimited","Stable","Fluctuating"], a:"A"},
+    {id:74, q:"Maximum number of members in a private company is", o:["7","200","50","No limit"], a:"B"},
+    {id:75, q:"Shareholders receive from the company", o:["Interest","Commission","Profit","Dividend"], a:"D"},
+    {id:76, q:"Share Application Account is in the nature of", o:["Real Account","Personal Account","Nominal Account","None of these"], a:"B"},
+    {id:77, q:"On issue of shares premium is", o:["Profit","Income","Revenue Receipt","Capital Gain"], a:"D"},
+    {id:78, q:"The actual amount of share capital is", o:["Authorised capital","Paid-up capital","Subscribed capital","Issued capital"], a:"A"},
+    {id:79, q:"Forfeiture of shares results in the reduction of", o:["Paid-up capital","Authorised capital","Reserve capital","Fixed capital"], a:"A"},
+    {id:80, q:"Debenture is", o:["Certificate of loan","Certificate of cash","Certificate of credit","Certificate of capital"], a:"A"},
+    {id:81, q:"Liquid ratio is calculated by dividing which to liquid assets?", o:["Fixed liabilities","Current liabilities","Total liabilities","Contingent liabilities"], a:"B"},
+    {id:82, q:"Working capital is the", o:["Cash and Bank Balance","Capital borrowed from the banks","Difference between Current Assets and Current Liabilities","Difference between Current Assets and Fixed Assets"], a:"C"},
+    {id:83, q:"Patents and copyright fall under what category?", o:["Current Assets","Liquid Assets","Intangible Assets","None of these"], a:"C"},
+    {id:84, q:"Which of the following is not a non-cash item?", o:["Cash sales","Goodwill written off","Depreciation","Provision for bad debts"], a:"A"},
+    {id:85, q:"While calculating cash flow from operating activities which will be deducted?", o:["Decrease in Prepaid Expenses","Increase in creditors","Increase in debtors","Decrease in debtors"], a:"C"},
+    {id:86, q:"While calculating cash flow from operating activities which will be added?", o:["Increase in stock","Increase in creditors","Decrease in Bills Payable","Increase in debtors"], a:"B"},
+    {id:87, q:"Issue of Debentures in cash is", o:["Operating Activities","Financial Activities","Investing Activities","None of these"], a:"B"},
+    {id:88, q:"An example of cash flows from financing activities is", o:["Sale of goods on credit","Cash receipt from issue of shares","Sale of Investments","Interest received"], a:"B"},
+    {id:89, q:"Liquid asset includes", o:["Only Cash","Only Cash and Debtors","Cash, Debtors & Marketable securities","None of these"], a:"C"},
+    {id:90, q:"Which of the following is liquid asset?", o:["Debtors","Stock","Goodwill","Machine"], a:"A"},
+    {id:91, q:"The amount due to the deceased partner is paid to his", o:["Father","Friend","Wife","Executors"], a:"D"},
+    {id:92, q:"Revaluation Account is prepared at the time of", o:["Admission","Retirement","Death","All of these"], a:"D"},
+    {id:93, q:"Realisation Account is a", o:["Nominal Account","Real Account","Personal Account","None of these"], a:"A"},
+    {id:94, q:"Expenses on dissolution of firm is called", o:["Realisation expenses","Legal expenses","Capital expenses","None of these"], a:"A"},
+    {id:95, q:"On dissolution of a firm, credit balance of partners capital account is paid to", o:["Partners","Firm","Wife","None of these"], a:"A"},
+    {id:96, q:"Legal expenses are recorded on which side of Realisation Account?", o:["Liabilities","Debit","Credit","Assets"], a:"B"},
+    {id:97, q:"At the time of dissolution of firm book value of assets is recorded in which side of the Realisation Account?", o:["Debit side","Credit side","Liabilities side","Assets side"], a:"A"},
+    {id:98, q:"Insolvency of a partner is which type of dissolution?", o:["Compulsory dissolution","Dissolution by incidence","Dissolution by court","None of these"], a:"B"},
+    {id:99, q:"Which of the following is not transferred to Realisation A/c?", o:["Balance of Cash Account","Balance of Reserves","Balance of Profit and Loss Account","All of these"], a:"A"},
+    {id:100, q:"Excess of the credit side over the debit side of Revaluation Account is", o:["Profit","Loss","Receipt","Expenses"], a:"A"}
+];
+
+// ============ SHORT QUESTIONS ============
+const shortQuestions = [
+    {q:"Q1. What is forfeiture of share?", a:"A forfeited share is an equity share investment which is cancelled by the issuing company. A share is forfeited when the shareholder fails to pay the subscription money called upon by the issuing company."},
+    {q:"Q2. What is re-issue of shares?", a:"Shares are forfeited because only a part of the due amount of such shares is received and the balance remains unpaid. On forfeiture the membership of the original allottee is cancelled. He/she cannot be asked to make payment of the remaining amount. ...Such sale of shares is called 'reissue of shares'."},
+    {q:"Q3. Name the type of shares.", a:"According to Section 2(84) of the Companies Act, 2013 'Share means a share in the share capital of a company and includes stock.' A company may divide its capital into shares of Rs. 1, Rs. 10, Rs. 50 or Rs. 100 or any suitable amount. Thus, a share in a company is one of the units into which total capital of the company is divided.<br><br><b>Types of Shares:</b> 1. Preference Shares 2. Equity Shares."},
+    {q:"Q4. Give any two characteristics of debenture.", a:"<b>Characteristics of Debenture:</b> (i) Written promise (ii) Company Seal (iii) Borrowed Funds (iv) Maturity Period (v) Claim in Income (vi) Priority Claim on Assets (vii) No Controlling Power (viii) Fixed Rate of Interest."},
+    {q:"Q5. What is meant by Redeemable Debenture?", a:"A redeemable debenture is a written agreement about a loan that must be repaid by a set time. Redeemable debenture documents generally include lower rates of interest and lengthier time frames for repayment."},
+    {q:"Q6. Which companies are exempted from creating 'Debenture Redemption Reserve' by the SEBI?", a:"<b>Ans. Exemption to Create DRR Rule 18(7) of Companies (Share Capital and Debenture) Rules, 2013 exempts the following types of companies from creating DRR:</b><br>(i) All India Financial Institution regulated by Reserve Bank of India; and<br>(ii) Banking Companies.<br>As per the guidelines of SEBI, initially the INFRASTRUCTURE COMPANIES i.e. SEBI, initially the INFRASTRUCTURE COMPANIES along with the companies issuing debentures with a maturity period of not more than 18 months, Government companies were exempted from creating the debenture redemption reserve. Now, as per the section 71(4) of the Companies Act 2013, it is mandatory for all the companies to create DRR atleast 25% of the debentures issued, except:<br>(i) All India Financial Institutions regulated by RBI and Banking Companies.<br>(ii) For NBFCs registered with RBI, DRR will be value of debenture issued and no DRR is required in case of privately issued debentures."},
+    {q:"Q7. What is meant by Analysis of Financial Statements?", a:"Analysis is the process of critically examining the accounting information given in financial statements. For this purpose of analysis individual items are studies, their inter-relationship with other related figures is established.<br>According to Finley and Miller, 'Financial analysis consists in separating facts according to some definite plan, arranging them in groups according to certain circumstances and then presenting them in a convenient and easily readable and understandable form.'"},
+    {q:"Q8. What is meant by Comparative Financial Statements?", a:"<b>Comparative Financial Statement:</b> Statement showing financial data of Balance Sheet or profit & loss statement for two or more than two years, placed side by side to facilitate comparison are called comparative financial statements. This type of analysis is called horizontal analysis."},
+    {q:"Q9. Give any two objectives of common size statements.", a:"<b>Objectives of preparing common size statements:</b><br>(i) Common size statement is a financial tool for studying key changes and trends in financial position.<br>(ii) Comparison of company's position with the related industry as a whole is possible with the help of common size statement."},
+    {q:"Q10. A, B and C are partners sharing profits in the ratio of 2:2:1. They admit D for 1/6th share in the firm. Calculate the sacrificing ratio.", a:"Old Ratio = 2:2:1 Or, 2/5 : 2/5 : 1/5<br>D's Share = 1/6 ; Remaining Profit = 1 - 1/6 = 5/6<br><b>New share of</b><br>A = 2/5 × 5/6 = 2/6 ; B = 2/5 × 5/6 = 2/6 ; C = 1/5 × 5/6 = 1/6<br><b>Sacrificing ratio = Old ratio - New ratio</b><br>A = 2/5 - 2/6 = 12-10/30 = 2/30<br>B = 2/5 - 2/6 = 12-10/30 = 2/30<br>C = 1/5 - 1/6 = 6-5/30 = 1/30<br>Sacrificing ratio = 2/30 : 2/30 : 1/30 = 2:2:1"},
+    {q:"Q11. What is surrender value?", a:"The amount that a policyholder receives from the insurance company if they decide to terminate the policy before maturity is known as surrender value."},
+    {q:"Q12. What do you mean by retirement of partner?", a:"A partner who cut his connection with the firm is called a retiring partner or outgoing partner. Retirement of a partner leads to reconstitution of a partnership firm as the original agreement between the partners comes to an end. The business may continue with a new agreement with the remaining partners."},
+    {q:"Q13. Give any two objectives of ratio analysis.", a:"<b>Two objectives of ratio analysis:</b> (i) To measure the profitability of the concern. (ii) To assess the solvency of the business. (iii) Facilitate comparative analysis."},
+    {q:"Q14. Give two examples of cash flow from operating activity.", a:"<b>Two examples:</b> (i) Cash sale of goods. (ii) Receipt from debtors."},
+    {q:"Q15. How tax and dividend payment are treated under Cash Flow Statement?", a:"Operating income does not include interest expense or tax expense. Operating cash flows include dividends received, interest received and interest paid. However, dividends paid are reported in the financial section of the cash flow statement. Cash flows are free of many accounting options that affect accounting income."},
+    {q:"Q16. What is Realisation Account?", a:"Realisation account is prepared when there is a dissolution of a partnership firm. It is a Nominal account. Realisation account is prepared with a view to determine profit or loss on realisation (or sale) of different assets and payment of liabilities. This account records assets and liabilities at their book values it also records realised values of assets and actual payment of liabilities and realisation expenses. The partnership firm comes to an end after the preparation of realisation account. Thus, this account is prepared only once during lifetime of a firm."},
+    {q:"Q17. Give four characteristics of a company.", a:"A company means a company incorporated or registered under the companies Act, 2013 or under any other earlier companies Act. It a voluntary association of persons formed for some common purpose having a capital divided into transferable shares. It is created by law and effected by law. A company may be defined as an artificial person created by law, having a perpetual succession and a common seal.<br><b>Following are the essential features of the company:</b><br>(i) Association of persons, usually for profit.<br>(ii) Artificial person: It is an artificial person created by law.<br>(iii) Separate legal entity: It has a separate legal entity from its members.<br>(iv) Limited liability: It has limited liability. Liability of members is limited to the extent of the face value of shares need by them.<br>(v) Perpetual succession.<br>(vi) Common seal.<br>(vii) Transferability of shares.<br>(viii) Separate of ownership and management."},
+    {q:"Q18. What is issued capital?", a:"Number of shares of a corporation which have been allocated and are subsequently held by shareholders. The act of creating new issued shares is called issuance, allocation or allotment. Allotment is simply the creation of shares and their transfer to a subscriber."},
+    {q:"Q19. Give any two features of goodwill.", a:"<b>Following are the features of Goodwill:</b><br>(i) Goodwill is an asset because it brings in customers and helps in earning excess profit. (ii) Goodwill is an intangible and invisible asset. (iii) Goodwill is subject to fluctuation. It cannot remain the some throughout. (iv) Its value is certain. It can be bought and sold like any other asset."},
+    {q:"Q20. What do you mean by Gaining Ratio?", a:"Gaining ratio is a type of financial tool that is helps in determining the proportion by which the remaining partners of a firm will share the profits of an existing partner in the event of his death or retirement. The ratio by which they share the profits is known as gaining ratio."},
+    {q:"Q21. What is Revaluation Account?", a:"Revaluation account is a nominal account prepared for the purpose of distributing and transferring the profit or loss arising out of increase or decrease in the book value of assets and / or liabilities of the partnership firm at the time of change in profit sharing ratio, admission of a partner, retirement or death of a partner."},
+    {q:"Q22. What is meant by current asset?", a:"Current assets is a balance sheet account that represents the value of all assets that can reasonably expect to be converted into cash with in one year. Current assets includes cash and cash equivalents, accounts receivable, inventory, prepaid, marketable securities etc."},
+    {q:"Q23. What is preference share? State its two types.", a:"Preferred shares are a hybrid form of equity that includes debt-like features such as a guaranteed dividend. The four main types of preference shares are called shares, convertible shares, cumulative shares, and participatory shares."},
+    {q:"Q24. Give two merits of admission of a new partner.", a:"<b>The two merits of admission of a new partner are:</b><br>(i) Admission of a new partner means increase in the number of partners or entering of a new person owner.<br>(ii) Large financial resources new partner can be admitted to raise further capital whenever necessary."},
+    {q:"Q25. Give any two points of distinction between sacrificing ratio and gaining ratio.", a:"<b>Difference between Sacrificing Ratio and Gaining Ratio:</b><br>1. <b>Meaning:</b> Sacrificing Ratio is the ratio in which old partners surrender their share of profit in favour of new partner. Gaining Ratio is the ratio in which remaining partners share the retiring partner's share of profit.<br>2. <b>When Calculated:</b> Sacrificing Ratio is calculated at the time of admission of a new partner. Gaining Ratio is calculated at the time of retirement or death of a partner.<br>3. <b>Object:</b> Sacrificing Ratio is calculated to calculate the share of goodwill payable to old partners. Gaining Ratio is calculated to calculate the share of goodwill payable to the retiring partner by each of remaining partners."},
+    {q:"Q26. A, B and C share profits in the ratio 1/2:1/3:1/6. B retires and his share is taken by A and C in the ratio of 5:3. Calculate new ratio.", a:"A : B : C = 1/2 : 1/3 : 1/6 = 3:2:1; A = 3/6, B = 2/6, C = 1/6<br>A Gaining Ratio = 2/6 × 5/8 = 10/48<br>C Gaining Ratio = 2/6 × 3/8 = 6/48<br>A Now = Old R + GR = 3/6 + 10/48 = 24+10/48 = 34/48<br>C Now = Old R + GR = 1/6 + 6/48 = 8+6/48 = 14/48<br>Now, A : C = 34/48 : 14/48 = 34:14 = 17:7"},
+    {q:"Q27. In what circumstances can a firm be dissolved?", a:"Usually, general partnerships will dissolve if any partner withdraws, becomes deceased, or otherwise becomes unable to continue their duties as a partner. Other circumstances that may lead to partnership dissolution may include : Loss of profits or declaration of bankruptcy. Illegal activities or violations."},
+    {q:"Q28. What is subscription?", a:"It is subscriptions is the main source of income of non-profit organisation. It is the amount paid by the members at regular intervals. As such, subscriptions are treated as revenue receipts (that is incomes) and recorded on the credit side of income and expenditure account. However, special subscriptions received should be seperated from general subscriptions.<br><b>It is calculated as follows:</b> Care must be taken to take credit for only those subscriptions which are relevant and connected with current year. Special subscription should be shown on the liabilities side of the balance sheet."},
+    {q:"Q29. Give two essential features of Receipts & Payment Account.", a:"Income and expenditure account is prepared from receipts and payments account and additional information. Steps involved in preparation of Income and expenditure account following are the steps to be taken care while preparing income and expenditure account from receipts and payment A/c.<br><b>Step 1:</b> Items not to be shown in income and expenditure A/c. Persue the R/P A/c throughly and exclude the following items as they are not revenue nature items."},
+    {q:"Q30. State four features of Partnership.", a:"<b>Features of Partnership Firm:</b> Agreement, Number of Partners, Lawful Business, Profit Sharing, Principal-Agent Relationship, Unlimited liability and a few others."}
+];
+
+// ============ LONG QUESTIONS ============
+const longQuestions = [
+    {q:"Q31. X and Y are partners sharing profit and losses in the ratio of 2 : 1. They admit Z into partnership with 1/4th share in profits which he acquires equally from X and Y. Z brings in Rs. 1,65,000 as capital and Rs. 30,000 as goodwill in cash. Pass necessary entries and calculate new profit sharing ratio.", a:`<b>Journal Entries</b><br>
+    <table class="journal">
+      <tr><th>Particulars</th><th>L.F.</th><th>Debit (Rs.)</th><th>Credit (Rs.)</th></tr>
+      <tr><td>1. Cash A/c ...Dr.<br>&nbsp;&nbsp;&nbsp;&nbsp;To Z's Capital A/c<br>&nbsp;&nbsp;&nbsp;&nbsp;To Premium for goodwill A/c<br><i>(Being cash brought in as capital and goodwill for 1/4 share)</i></td><td></td><td>1,95,000</td><td>1,65,000<br>30,000</td></tr>
+      <tr><td>2. Premium for goodwill A/c ...Dr.<br>&nbsp;&nbsp;&nbsp;&nbsp;To X's Capital A/c<br>&nbsp;&nbsp;&nbsp;&nbsp;To Y's Capital A/c<br><i>(Being old partner's capital A/c credited with the share of goodwill)</i></td><td></td><td>30,000</td><td>15,000<br>15,000</td></tr>
+    </table><br>
+    <b>New profit sharing Ratio</b><br>
+    X's new share = 2/3 - (1/4 × 1/2) = 2/3 - 1/8 = 16-3/24 = 13/24<br>
+    Y's new share = 1/3 - (1/4 × 1/2) = 1/3 - 1/8 = 8-3/24 = 5/24<br>
+    Z's share = 1/4<br>
+    New ratio = 13/24 : 5/24 : 1/4 = 13 : 5 : 6`},
+
+    {q:"Q32. Distinguish between Receipts and Payments Account and Income and Expenditure Account.", a:`<table class="journal">
+      <tr><th>Basis of difference</th><th>Receipts and payment account</th><th>Income and expenditure account</th></tr>
+      <tr><td>(i) Nature</td><td>It is real account.</td><td>It is nominal account.</td></tr>
+      <tr><td>(ii) Form of account</td><td>It is a summary of cash transactions. So, it is like a cash account.</td><td>It is a summary of revenue items for a particulars period. So, it is like a profit & loss account.</td></tr>
+      <tr><td>(iii) Beginning</td><td>It begins with an opening cash balance and ends with closing cash balance.</td><td>It does not begin with any opening balance.</td></tr>
+      <tr><td>(iv) Debit side items</td><td>Debit side of this account records receipts.</td><td>Debit side of this account shows expenses and losses of revenue nature.</td></tr>
+      <tr><td>(v) Credit side items</td><td>Credit side of this account records payments.</td><td>Credit side of this account records income.</td></tr>
+      <tr><td>(vi) Capital and revenue items</td><td>It records receipts and payment of both capital and revenue nature.</td><td>It records income and expenditure of only revenue nature.</td></tr>
+      <tr><td>(vii) Cash items</td><td>It records only cash items.</td><td>It records both cash and non-cash items of income and expenditure.</td></tr>
+      <tr><td>(viii) Closing balance</td><td>Closing balance of this account shows closing balance of cash and bank at the end of the period.</td><td>The balance of this account represents 'surplus' or 'deficits'. Debit balance shows deficits and credit balance shows surplus.</td></tr>
+    </table>`},
+
+    {q:"Q33. Ram Ltd. was registered with a capital of Rs. 2,00,000 divided into 20000 equity shares of Rs. 10 each. It offered to the public all the shares at par payable as Rs. 2 per share on application, Rs. 3 on allotment Rs. 3 on 1st call and Rs. 2 on final call. All shares were subscribed by the public and payments were duly received. Pass necessary Journal entries.", a:`<b>Journal entries in the Setu Ltd.</b><br>
+    <table class="journal">
+      <tr><th>Particulars</th><th>Amount (Rs.)</th><th>Amount (Rs.)</th></tr>
+      <tr><td>Cash A/c ...Dr.<br>&nbsp;&nbsp;&nbsp;&nbsp;To Equity share application A/c<br><i>(Being equity share-application money received)</i></td><td>40,000</td><td>40,000</td></tr>
+      <tr><td>Equity share application A/c ...Dr.<br>&nbsp;&nbsp;&nbsp;&nbsp;To Equity share capital A/c<br><i>(Being equity share application money transferred to equity share capital A/c)</i></td><td>40,000</td><td>40,000</td></tr>
+      <tr><td>Equity share allotment A/c ...Dr.<br>&nbsp;&nbsp;&nbsp;&nbsp;To Equity share capital A/c<br><i>(Being equity share allotment money due)</i></td><td>60,000</td><td>60,000</td></tr>
+      <tr><td>Cash A/c ...Dr.<br>&nbsp;&nbsp;&nbsp;&nbsp;To Equity share allotment A/c<br><i>(Being equity share allotment money received)</i></td><td>60,000</td><td>60,000</td></tr>
+      <tr><td>Equity share first call A/c ...Dr.<br>&nbsp;&nbsp;&nbsp;&nbsp;To Equity share capital A/c<br><i>(Being equity share first call money due)</i></td><td>60,000</td><td>60,000</td></tr>
+      <tr><td>Cash A/c ...Dr.<br>&nbsp;&nbsp;&nbsp;&nbsp;To Equity share first call A/c<br><i>(Being equity share first call money received)</i></td><td>60,000</td><td>60,000</td></tr>
+      <tr><td>Equity share final call A/c ...Dr.<br>&nbsp;&nbsp;&nbsp;&nbsp;To Equity share capital A/c<br><i>(Being equity share final call money due)</i></td><td>40,000</td><td>40,000</td></tr>
+      <tr><td>Cash A/c ...Dr.<br>&nbsp;&nbsp;&nbsp;&nbsp;To Equity share final A/c<br><i>(Being equity share final call money received)</i></td><td>40,000</td><td>40,000</td></tr>
+    </table>`},
+
+    {q:"Q34. Describe various kinds of debentures.", a:"<b>Types of Debentures are:</b><br>(i) <b>Secured and Unsecured:</b> Secured debentures creates a charge on the assets of the company, thereby mortgaging the assets of the company. Unsecured does not carry any charge or security on the assets of company.<br>(ii) <b>Registered and Bearer:</b> A registered debenture is recorded in the register of debenture holders of the company. A regular instrument of transfer is required for their transfer. In contrast, the debenture which is transferable by mere delivery is called bearer debenture.<br>(iii) <b>Convertible and Non-Convertible:</b> Convertible debenture can be converted into equity shares after the expiry of a specified period. On the other hand, a non-convertible debenture is those which cannot be converted into equity shares.<br>(iv) <b>First and Second:</b> A debenture which is repaid before the other debenture is known as the first debenture. The second debenture is that which is paid after the first debenture has been paid back."},
+
+    {q:"Q35. Ramu Ltd. has a current ratio 3 : 1. If its inventory is Rs. 30,000 and total current liabilities are Rs. 60,000, find out its Quick Ratio.", a:`Current Ratio = 3 : 1 (3/1)<br>
+    Stock = Rs. 30,000<br>
+    Current liabilities (l) = 60,000<br>
+    Liquid Ratio = ?<br>
+    Current R = CA / CI = 3 / 1<br>
+    3/1 = CA / 60,000 => CA = 1,80,000<br>
+    Liquid Assets = CA - (Stock + Prepaid Expense)<br>
+    = 1,80,000 - (30,000 + 0)<br>
+    = 1,80,000 - 30,000 = 1,50,000<br>
+    Liquid R = Liquid Assets / Current liabilities = 1,50,000 / 60,000 = 15/6 = 5/2 = 5:2`},
+
+    {q:"Q36. Describe the importance of Cash Flow Statement.", a:"<b>Following are the objective and importance of cash flow statement:</b><br><b>Objectives:</b><br>(i) <b>To throw light on specific sources of cash flow:</b> Cash flow statement is prepared to highlight cash generated from various activities.<br>(ii) <b>To Ascertain the specific uses:</b> Cash flow statement is prepared to highlight the specific uses or out flow, in various activities and projects.<br>(iii) <b>To Ascertain the Net changes in cash and cash Equivalents:</b> Cash flow statement is prepared to indicate the difference between total sources and total uses balance sheet.<br>(iv) <b>To help in short-term planning:</b> Cash flow statement provides information for planning the short-term needs of the firm.<br>(v) <b>To determine cash requirement:</b> A project cash flow statement is prepared to Determine cash requirements in various investment.<br>(vi) <b>For Efficient cash management:</b> Cash flow statement helps in planning the investment of surplus cash in short-term investments and plan short term credit in advance for deficit.<br><b>Importance / uses:</b><br>(i) Cash flow statement aims at highlights the cash generated from operating activities.<br>(ii) Cash flow statement helps in efficient and effective management of cash.<br>(iii) Cash flow statement helps in planning the repayment of loan schedule and replacement of fixed assets etc.<br>(iv) The management generally looks into cash flow statements to understand the internally generated cash which is best utilised for payment of dividends."},
+
+    {q:"Q37. How will you record the realisation expenses of the firm of Rashmi and Bindu in the following cases?\n(i) Realisation Expenses Rs. 1,00,000\n(ii) Realisation Expenses of Rs. 30,000 paid by Rashmi\n(iii) Rashmi bears Realisation expenses for which she will be paid Rs. 70,000. The actual expenses incurred by Rashmi were Rs. 1,20,000.", a:`<b>Journal Entries</b><br>
+    <table class="journal">
+      <tr><th>Date</th><th>Particulars</th><th>L/F</th><th>Debit (Rs.)</th><th>Credit (Rs.)</th></tr>
+      <tr><td>(i)</td><td>Realisation A/c ...Dr.<br>&nbsp;&nbsp;&nbsp;&nbsp;To Bank A/c<br><i>(Being realisation expenses paid)</i></td><td></td><td>1,00,000</td><td>1,00,000</td></tr>
+      <tr><td>(ii)</td><td>Realisation A/c ...Dr.<br>&nbsp;&nbsp;&nbsp;&nbsp;To Rashmi's capital A/c<br><i>(Realisation expenses paid by Rashmi)</i></td><td></td><td>30,000</td><td>30,000</td></tr>
+      <tr><td>(iii)</td><td>Realisation A/c ...Dr.<br>&nbsp;&nbsp;&nbsp;&nbsp;To Rashmi's Capital A/c<br><i>(Realisation expenses agreed to be paid by Rashmi)</i></td><td></td><td>70,000</td><td>70,000</td></tr>
+    </table>`},
+
+    {q:"Q38. The following are the position of current assets and current liabilities of Mohan Ltd.:\nDebtors (2017: 20,000 | 2018: 15,000)\nCreditors (2017: 10,000 | 2018: 8,000)\nBills Receivable (2017: 6,000 | 2018: 8,000)\nPrepaid Expenses (2017: 8,000 | 2018: 7,000)\nThe company incurred a loss of Rs. 50,000 during the year. Calculate cash flow from operating activities.", a:`<b>Cash flow from Operation Account</b><br>
+    Net loss for the year: Rs. (50,000)<br>
+    Add : Decrease in Debtors: + 5,000<br>
+    Add : Decrease in Prepaid Exp: + 1,000<br>
+    <b>Operating profit before working capital changes:</b> (44,000)<br>
+    Less : Decrease in Creditors: (-) 2,000<br>
+    Less : Increase in B/R: (-) 2,000<br>
+    Net cash flow from operating activities: (-) 48,000`}
+];
+
+
+const TOTAL = questions.length;
+const LETTERS = ['A','B','C','D'];
+let userName = "", userAnswers = new Array(TOTAL).fill(null);
+let clickHistory = {};
+let timeLeft = 3 * 60 * 60 + 15 * 60; // 3 hrs 15 mins
+let timerInterval = null, startTime = 0, submitted = false;
+let userIP = "Fetching...", userLocation = "Unknown", ipSource = "-";
+let deviceDetails = {};
+let globalAdminData = [];
+
+// Dark Mode Setup
+if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+    document.documentElement.classList.add('dark');
+}
+window.toggleDarkMode = function() {
+    document.documentElement.classList.toggle('dark');
+    localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+};
+
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function fmtQuestion(text){
+  let safe = esc(text);
+  safe = safe.replace(/\*\*(.+?)\*\*/g, '<span class="hl">$1</span>');
+  return safe.replace(/\n/g,'<br>');
+}
+
+// Render subjective on load
+document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById('short-ans-container').innerHTML = shortQuestions.map(sq => `
+        <div class="p-4 rounded-xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800 shadow-sm mb-3">
+            <p class="font-bold text-gray-800 dark:text-gray-200 mb-2">${sq.q}</p>
+            <div class="text-sm text-gray-700 dark:text-gray-300 bg-teal-50 dark:bg-teal-900/30 p-3 rounded-lg"><b>Ans:</b> ${sq.a}</div>
+        </div>
+    `).join('');
+    document.getElementById('long-ans-container').innerHTML = longQuestions.map(lq => `
+        <div class="p-4 rounded-xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800 shadow-sm mb-3">
+            <p class="font-bold text-gray-800 dark:text-gray-200 mb-2 whitespace-pre-line">${lq.q}</p>
+            <div class="text-sm text-gray-700 dark:text-gray-300 bg-teal-50 dark:bg-teal-900/30 p-3 rounded-lg overflow-x-auto"><b>Ans:</b> ${lq.a}</div>
+        </div>
+    `).join('');
+});
+
+// IP + Device Detection
+async function getIPAndLocation() {
+  const sources = [
+    {url:'https://ipapi.co/json/', map:d=>({ip:d.ip, city:d.city, region:d.region, country:d.country_name, org:d.org, src:'ipapi.co'})},
+    {url:'https://ipwho.is/', map:d=>({ip:d.ip, city:d.city, region:d.region, country:d.country, org:d.connection?.isp, src:'ipwho.is'})}
+  ];
+  for (const s of sources) {
+    try {
+      const r = await fetch(s.url);
+      if (!r.ok) continue;
+      const d = await r.json();
+      const m = s.map(d);
+      if (m.ip) {
+        userIP = m.ip;
+        userLocation = `${m.city||''}, ${m.region||''}, ${m.country||''}`.replace(/^,\s*|,\s*$/g,'');
+        ipSource = m.src;
+        deviceDetails.ipOrg = m.org || '-';
+        return;
+      }
+    } catch(e) {}
+  }
+  userIP = "Blocked"; ipSource = "none";
+}
+
+async function getDeviceDetails() {
+  const ua = navigator.userAgent;
+  let model = '';
+  if (/iPhone/i.test(ua)) model = "Apple iPhone";
+  else if (/iPad/i.test(ua)) model = "Apple iPad";
+  else if (/Macintosh/i.test(ua)) model = "Apple Mac";
+  else if (/Android/i.test(ua)) {
+    const m1 = ua.match(/Android\s[0-9\.]+;\s([^;)]+?)(?:\s+Build\/|\s*\))/);
+    if (m1) model = m1[1].trim();
+  } else if (/Windows NT/i.test(ua)) model = "Windows PC";
+  else if (/Linux/i.test(ua)) model = "Linux Device";
+  
+  deviceDetails = { ua, model: model || "Unknown" };
+}
+
+getIPAndLocation().then(getDeviceDetails).then(async () => {
+  try {
+    const counterRef = window.firebaseRef(window.firebaseDB, 'global_counter');
+    const res = await window.firebaseRunTransaction(counterRef, c => (c || 0) + 1);
+    if (!res.committed) return;
+    const visitorNum = res.snapshot.val();
+    const resultsRef = window.firebaseRef(window.firebaseDB, 'accountancy_results');
+    await window.firebasePush(resultsRef, {
+      name: `User ${visitorNum}`, event: "Website Visit",
+      score:0, correct:0, wrong:0, unattempted:0, timeTaken:"-", totalClicks:0,
+      ip: userIP, ipSource, location: userLocation,
+      deviceInfo: navigator.userAgent,
+      deviceModel: deviceDetails.model || 'Unknown',
+      timestamp: new Date().toLocaleString(), ts: Date.now(),
+      answers: {}, clickHistory: {}
+    });
+  } catch(e) { console.error("Visit log error", e); }
+});
+
+// Admin trigger
+window.tc = 0; window.tt;
+document.getElementById('main-title').addEventListener('click', () => {
+  window.tc++;
+  if (window.tc === 1) window.tt = setTimeout(() => window.tc = 0, 1500);
+  else if (window.tc === 4) { clearTimeout(window.tt); window.tc = 0; window.openAdminPanel(); }
+});
+
+window.startQuiz = function() {
+  userName = document.getElementById('username').value.trim();
+  if (!userName) { alert("कृपया अपना नाम दर्ज करें!"); return; }
+  document.getElementById('start-screen').classList.add('hidden');
+  document.getElementById('quiz-screen').classList.remove('hidden');
+  window.renderAllQuestions();
+  window.updateProgress();
+  startTime = Date.now();
+  window.startTimer();
+};
+
+window.renderAllQuestions = function() {
+  const container = document.getElementById('all-questions-container');
+  let html = '';
+  questions.forEach((q, index) => {
+    let optionsHTML = q.o.map((opt, i) => `
+      <label class="block relative mb-2 cursor-pointer group">
+        <input type="radio" name="q${index}" value="${LETTERS[i]}" class="option-radio" onchange="selectOption(${index}, '${LETTERS[i]}')">
+        <div class="option-label flex items-center p-3 rounded-xl border border-gray-200 dark:border-gray-600 bg-white dark:bg-gray-800 shadow-sm transition-all group-hover:border-primary/50 group-hover:bg-teal-50/30 dark:group-hover:bg-teal-900/20">
+          <span class="letter-box flex-shrink-0 w-8 h-8 flex items-center justify-center rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-sm font-bold text-gray-600 dark:text-gray-300 mr-3 transition-colors">${LETTERS[i]}</span>
+          <span class="text-sm md:text-base text-gray-700 dark:text-gray-300 leading-snug">${esc(opt)}</span>
+        </div>
+      </label>`).join('');
+    html += `
+      <div class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-2xl p-4 md:p-6 mb-4 shadow-sm border border-white/50 dark:border-gray-700 border-l-4 border-l-primary">
+        <div class="font-semibold text-gray-800 dark:text-gray-100 mb-4 text-sm md:text-base leading-relaxed">Q${index + 1}. ${fmtQuestion(q.q)}</div>
+        <div class="flex flex-col gap-2">${optionsHTML}</div>
+      </div>`;
+  });
+  container.innerHTML = html;
+};
+
+window.switchTab = function(tab) {
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.classList.remove('bg-primary', 'text-white');
+    btn.classList.add('bg-gray-200', 'dark:bg-gray-700', 'text-gray-800', 'dark:text-gray-200');
+  });
+  document.getElementById('tab-'+tab).classList.remove('bg-gray-200', 'dark:bg-gray-700', 'text-gray-800', 'dark:text-gray-200');
+  document.getElementById('tab-'+tab).classList.add('bg-primary', 'text-white');
+
+  document.getElementById('all-questions-container').classList.add('hidden');
+  document.getElementById('subjective-container').classList.add('hidden');
+  document.getElementById('short-ans-container').classList.add('hidden');
+  document.getElementById('long-ans-container').classList.add('hidden');
+
+  if (tab === 'obj') {
+    document.getElementById('all-questions-container').classList.remove('hidden');
+  } else {
+    document.getElementById('subjective-container').classList.remove('hidden');
+    document.getElementById(tab+'-ans-container').classList.remove('hidden');
+  }
+};
+
+window.selectOption = function(qi, letter) {
+  userAnswers[qi] = letter;
+  if (!clickHistory[qi]) clickHistory[qi] = [];
+  clickHistory[qi].push(letter);
+  window.updateProgress();
+};
+
+window.updateProgress = function() {
+  const done = userAnswers.filter(a => a !== null).length;
+  document.getElementById('progress').innerText = `(${done}/${TOTAL})`;
+};
+
+window.startTimer = function() {
+  const display = document.getElementById('timer-display');
+  clearInterval(timerInterval);
+  timerInterval = setInterval(() => {
+    if (timeLeft <= 0) {
+      clearInterval(timerInterval);
+      alert("Time up! Test submit हो रहा है।");
+      window.submitQuiz(true);
+      return;
+    }
+    timeLeft--;
+    const h = Math.floor(timeLeft / 3600);
+    const m = Math.floor((timeLeft % 3600) / 60);
+    const s = timeLeft % 60;
+    display.innerText = `${h}:${m < 10 ? '0' : ''}${m}:${s < 10 ? '0' : ''}${s}`;
+  }, 1000);
+};
+
+window.submitQuiz = function(force) {
+  if (submitted) return;
+  clearInterval(timerInterval);
+  const left = userAnswers.filter(a => a === null).length;
+  if (!force && left > 0) {
+    if (!confirm(`आपने ${left} प्रश्नों का उत्तर नहीं दिया है। क्या आप सबमिट करना चाहते हैं?`)) {
+      window.startTimer(); return;
+    }
+  }
+  submitted = true;
+
+  let score = 0, correct = 0, wrong = 0, skipped = 0;
+  const rc = document.getElementById('review-container');
+  let reviewHTML = '';
+  questions.forEach((q, i) => {
+    const ua = userAnswers[i];
+    let borderClass, bgClass, txtClass, txt;
+    if (ua === null) { skipped++; borderClass='border-l-unattempted'; bgClass='bg-gray-50 dark:bg-gray-800'; txtClass='text-gray-500'; txt='Not Attempted'; }
+    else if (ua === q.a) { score += 1; correct++; borderClass='border-l-correct'; bgClass='bg-green-50 dark:bg-green-900/20'; txtClass='text-green-700 dark:text-green-400'; txt='Correct'; }
+    else { wrong++; borderClass='border-l-wrong'; bgClass='bg-red-50 dark:bg-red-900/20'; txtClass='text-red-700 dark:text-red-400'; txt='Wrong'; }
+    const userAnsText = ua ? `${ua}) ${q.o[LETTERS.indexOf(ua)]}` : 'Not Attempted';
+    const correctAnsText = `${q.a}) ${q.o[LETTERS.indexOf(q.a)]}`;
+    reviewHTML += `
+      <div class="p-4 rounded-xl border border-gray-100 dark:border-gray-700 border-l-4 ${borderClass} ${bgClass} mb-3 shadow-sm">
+        <p class="font-semibold text-gray-800 dark:text-gray-200 text-sm mb-2">Q${i + 1}: ${fmtQuestion(q.q)}</p>
+        <p class="text-xs md:text-sm text-gray-600 dark:text-gray-400">
+          <b>Your Answer:</b> ${esc(userAnsText)} <br>
+          <b>Correct Answer:</b> ${esc(correctAnsText)} <br>
+          <b class="${txtClass}">${txt}</b>
+        </p>
+      </div>`;
+  });
+  rc.innerHTML = reviewHTML;
+
+  const secs = Math.floor((Date.now() - startTime) / 1000);
+  const tTaken = `${Math.floor(secs / 60)}m ${secs % 60}s`;
+  let totalClicks = 0;
+  Object.values(clickHistory).forEach(arr => totalClicks += arr.length);
+
+  document.getElementById('final-score').innerText = score;
+  document.getElementById('stat-correct').innerText = `✅ Correct: ${correct}`;
+  document.getElementById('stat-wrong').innerText = `❌ Wrong: ${wrong}`;
+  document.getElementById('stat-e').innerText = `⚪ Left: ${skipped}`;
+  document.getElementById('time-taken-display').innerText = `Time Taken: ${tTaken} | Total Clicks: ${totalClicks}`;
+
+  const resultsRef = window.firebaseRef(window.firebaseDB, 'accountancy_results');
+  window.firebasePush(resultsRef, {
+    name: userName, event: "Test Submitted",
+    score, correct, wrong, unattempted: skipped, timeTaken: tTaken,
+    totalClicks,
+    ip: userIP, ipSource, location: userLocation,
+    deviceInfo: navigator.userAgent,
+    deviceModel: deviceDetails.model || 'Unknown',
+    timestamp: new Date().toLocaleString(), ts: Date.now(),
+    answers: userAnswers, clickHistory
+  }).catch(e => console.error("Save error:", e));
+
+  document.getElementById('quiz-screen').classList.add('hidden');
+  document.getElementById('result-screen').classList.remove('hidden');
+  window.scrollTo(0, 0);
+};
+
+window.openAdminPanel = function() {
+  ['start-screen','result-screen','quiz-screen'].forEach(id => document.getElementById(id).classList.add('hidden'));
+  document.getElementById('admin-screen').classList.remove('hidden');
+  window.loadAdminData();
+};
+
+window.loadAdminData = function() {
+  const tb = document.getElementById('admin-table-body');
+  tb.innerHTML = '<tr><td colspan="10" class="text-center py-4 text-gray-500">Loading Data...</td></tr>';
+  const dbRef = window.firebaseRef(window.firebaseDB, 'accountancy_results');
+  window.firebaseGet(dbRef).then(snapshot => {
+    if (!snapshot.exists()) {
+      tb.innerHTML = '<tr><td colspan="10" class="text-center py-4 text-gray-500">No data found yet.</td></tr>'; return;
+    }
+    globalAdminData = [];
+    snapshot.forEach(c => {
+      const val = c.val();
+      if (val && typeof val === 'object') globalAdminData.push(val);
+    });
+    globalAdminData.sort((a,b) => (b.ts||0)-(a.ts||0));
+    renderAdminTable(globalAdminData);
+  }).catch(e => {
+    tb.innerHTML = `<tr><td colspan="10" class="text-center py-4 text-red-500 font-bold">Error: ${esc(e.message)}</td></tr>`;
+  });
+};
+
+function renderAdminTable(data) {
+  const tb = document.getElementById('admin-table-body');
+  let html = '';
+  data.forEach((d) => {
+    const originalIndex = globalAdminData.indexOf(d);
+    const eventBadge = d.event === 'Website Visit'
+      ? '<span class="bg-gray-200 text-gray-700 px-2 py-1 rounded text-xs font-bold">Visit</span>'
+      : '<span class="bg-green-200 text-green-800 px-2 py-1 rounded text-xs font-bold">Test</span>';
+    html += `
+      <tr class="cursor-pointer hover:bg-teal-50 dark:hover:bg-teal-900/30 transition-colors border-b border-gray-100 dark:border-gray-700" onclick="openUserModal(${originalIndex})">
+        <td class="p-3 text-xs text-gray-500 dark:text-gray-400">${esc(d.timestamp)}</td>
+        <td class="p-3">${eventBadge}</td>
+        <td class="p-3 font-bold text-gray-800 dark:text-gray-200">${esc(d.name)}</td>
+        <td class="p-3 font-bold text-primary">${esc(d.score)}</td>
+        <td class="p-3 text-correct font-semibold">${esc(d.correct)}</td>
+        <td class="p-3 text-wrong font-semibold">${esc(d.wrong)}</td>
+        <td class="p-3 text-unattempted font-semibold">${esc(d.unattempted)}</td>
+        <td class="p-3 font-bold text-blue-600">${esc(d.totalClicks || 0)}</td>
+        <td class="p-3 text-gray-600 dark:text-gray-400">${esc(d.timeTaken)}</td>
+        <td class="p-3 text-xs text-gray-500 dark:text-gray-400">${esc(d.deviceModel || 'Unknown')}</td>
+      </tr>`;
+  });
+  tb.innerHTML = html;
+}
+
+window.filterAdminData = function() {
+  const query = document.getElementById('admin-search').value.toLowerCase();
+  const filtered = globalAdminData.filter(d => 
+    (d.name && d.name.toLowerCase().includes(query)) || 
+    (d.ip && d.ip.toLowerCase().includes(query))
+  );
+  renderAdminTable(filtered);
+};
+
+window.openUserModal = function(index) {
+  const user = globalAdminData[index];
+  if (!user) return;
+  const modal = document.getElementById('userModal');
+  const title = document.getElementById('modal-title');
+  const body = document.getElementById('modal-body');
+  title.innerText = `Details: ${user.name}`;
+
+  let answersArr = Array.isArray(user.answers) ? user.answers : [];
+  let clickHist = user.clickHistory || {};
+  let correctList = [], wrongList = [], unansweredList = [], doubtful = [];
+
+  for (const [qi, clicks] of Object.entries(clickHist)) {
+    if (!Array.isArray(clicks)) continue;
+    const qNum = parseInt(qi) + 1;
+    if (clicks.length > 1) {
+      doubtful.push({ qNum, clicks });
+    }
+  }
+
+  let detailedAnswersHTML = '';
+  if (user.event === 'Test Submitted' && answersArr.length) {
+    answersArr.forEach((ans, i) => {
+      const q = questions[i];
+      if (!q) return;
+      const qNum = i + 1;
+      const ch = clickHist[i] || [];
+      let statusBadge, rowBg;
+      if (!ans) { unansweredList.push(qNum); statusBadge = `<span class="px-2 py-0.5 rounded bg-gray-200 dark:bg-gray-700 text-xs font-bold">SKIPPED</span>`; rowBg = 'bg-gray-50 dark:bg-gray-800'; }
+      else if (ans === q.a) { correctList.push(qNum); statusBadge = `<span class="px-2 py-0.5 rounded bg-green-200 text-green-800 text-xs font-bold">✅ CORRECT</span>`; rowBg = 'bg-green-50 dark:bg-green-900/20'; }
+      else { wrongList.push(qNum); statusBadge = `<span class="px-2 py-0.5 rounded bg-red-200 text-red-800 text-xs font-bold">❌ WRONG</span>`; rowBg = 'bg-red-50 dark:bg-red-900/20'; }
+      
+      const clickTrace = ch.length ? ch.join(' ➔ ') : '—';
+      detailedAnswersHTML += `
+        <div class="p-2 rounded border ${rowBg} border-gray-200 dark:border-gray-700 mb-1 text-xs">
+          <div class="flex justify-between items-start gap-2">
+            <span class="font-bold">Q${qNum}</span> <span>${statusBadge}</span>
+          </div>
+          <div>Ans: <b>${ans || '-'}</b> | Correct: <b>${q.a}</b></div>
+          <div class="text-[10px] text-gray-500 mt-1">Clicks: ${esc(clickTrace)}</div>
+        </div>`;
+    });
+  }
+
+  body.innerHTML = `
+    <div class="bg-gray-50 dark:bg-gray-900 p-4 rounded-xl border border-gray-100 dark:border-gray-700">
+      <h4 class="font-bold text-primary mb-2">📊 Overview</h4>
+      <p><b>Score:</b> ${user.score}</p>
+      <p><b>Time:</b> ${esc(user.timeTaken)} | <b>Clicks:</b> ${user.totalClicks}</p>
+      <p><b>Date:</b> ${esc(user.timestamp)}</p>
+    </div>
+    <div class="bg-gray-50 dark:bg-gray-900 p-4 rounded-xl border border-gray-100 dark:border-gray-700">
+      <h4 class="font-bold text-primary mb-2">📱 Device Info</h4>
+      <p><b>IP:</b> ${esc(user.ip)} (${esc(user.ipSource||'-')})</p>
+      <p><b>Location:</b> ${esc(user.location)}</p>
+      <p><b>Model:</b> ${esc(user.deviceModel || '-')}</p>
+    </div>
+    ${user.event === 'Test Submitted' ? `
+      <div class="bg-yellow-50 dark:bg-yellow-900/20 p-3 rounded-xl border border-yellow-300 dark:border-yellow-700">
+        <h4 class="font-bold text-yellow-700 dark:text-yellow-500 mb-1">🤔 Doubtful (${doubtful.length})</h4>
+        ${doubtful.length === 0 ? '<p class="text-sm">No confusion.</p>' : doubtful.map(c => `<div class="text-xs">Q${c.qNum}: ${c.clicks.join('➔')}</div>`).join('')}
+      </div>
+      <div class="flex gap-2">
+        <div class="flex-1 bg-green-50 dark:bg-green-900/20 p-2 rounded-lg text-xs"><b>Correct:</b> ${correctList.join(', ') || 'None'}</div>
+        <div class="flex-1 bg-red-50 dark:bg-red-900/20 p-2 rounded-lg text-xs"><b>Wrong:</b> ${wrongList.join(', ') || 'None'}</div>
+      </div>
+      <div class="max-h-[300px] overflow-y-auto mt-2">${detailedAnswersHTML}</div>
+    ` : ''}
+  `;
+  modal.classList.remove('hidden');
+  modal.classList.add('flex');
+};
+
+window.closeModal = function() {
+  const modal = document.getElementById('userModal');
+  modal.classList.add('hidden');
+  modal.classList.remove('flex');
+};
+
+window.exportToCSV = function() {
+    if (globalAdminData.length === 0) return alert("No data to export!");
+    let csvContent = "data:text/csv;charset=utf-8,Date,Event,Name,Score,Correct,Wrong,Skipped,Clicks,Time,IP,Location,Device\n";
+    globalAdminData.forEach(row => {
+        const escapedName = `"${row.name}"`;
+        csvContent += `${row.timestamp},${row.event},${escapedName},${row.score},${row.correct},${row.wrong},${row.unattempted},${row.totalClicks},${row.timeTaken},${row.ip},${row.location},${row.deviceModel}\n`;
+    });
+    const encodedUri = encodeURI(csvContent);
+    const link = document.createElement("a");
+    link.setAttribute("href", encodedUri);
+    link.setAttribute("download", "accountancy_results.csv");
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+};
+
+</script>
+</body>
+</html>
