@@ -136,3 +136,4 @@ const aiData = {
 
 // Export for use in HTML/JS
 if (typeof module !== 'undefined') module.exports = aiData;
+if (typeof window !== 'undefined') window.aiData = aiData;

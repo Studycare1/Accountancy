@@ -2757,7 +2757,7 @@ tailwind.config = {
   </h1>
   <div class="hero-stats">
     <div class="hero-stat"><div class="val" id="stat-chapters">0</div><div class="lbl">Chapters</div></div>
-    <div class="hero-stat"><div class="val" id="stat-pyq">0</div><div class="lbl">PYQ Qs</div></div>
+    <div class="hero-stat"><div class="val" id="stat-pyq">0</div><div id="debug-pyq" style="font-size:10px;color:red"></div><div class="lbl">PYQ Qs</div></div>
     <div class="hero-stat"><div class="val" id="stat-ai">0</div><div class="lbl">AI Qs</div></div>
   </div>
 
@@ -8920,3 +8920,4 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </body>
 </html>
+<script>setTimeout(function(){var d=document.getElementById("debug-pyq");if(d)d.textContent="pyqData: "+(typeof pyqData)+" | win: "+(typeof window.pyqData)+" | keys: "+(window.pyqData?Object.keys(window.pyqData).length:0);},1500);</script>

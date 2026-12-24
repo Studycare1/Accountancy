@@ -4408,3 +4408,4 @@ const pyqData = {
     ]
   }
 };
+if (typeof window !== 'undefined') window.pyqData = pyqData;
