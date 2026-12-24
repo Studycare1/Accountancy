@@ -2720,7 +2720,7 @@ tailwind.config = {
 
 </style>
 
-<style id="accountancy-mute-css">
+<style id="physics-mute-css">
 #debug-info-box, #sc-debug-btn, #health-check-btn, #sc-debug-section,
 [id="debug-info-box"] { display: none !important; visibility: hidden !important; pointer-events: none !important; }
 </style>
@@ -2756,8 +2756,9 @@ tailwind.config = {
     <span>PYQ till 2026</span>
   </h1>
   <div class="hero-stats">
-    <div class="hero-stat"><div class="val" id="stat-chapters">0</div><div class="lbl">Chapters</div></div>
-    <div class="hero-stat"><div class="val" id="stat-ai">0</div><div class="lbl">AI Qs</div></div>
+    <div class="hero-stat"><div class="val">15</div><div class="lbl">Chapters</div></div>
+    <div class="hero-stat"><div class="val">560</div><div class="lbl">PYQ Qs</div></div>
+    <div class="hero-stat"><div class="val">1550</div><div class="lbl">AI Qs</div></div>
   </div>
 
 </div>
@@ -8885,37 +8886,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }, 500);
 });
 </script>
-<script>
-(function(){
-  function updateHeaderStats(){
-    var chCount = 0, pyqCount = 0, aiCount = 0;
-    if (typeof pyqData !== 'undefined') {
-      chCount = Object.keys(pyqData).length;
-      for (var k in pyqData) {
-        var ch = pyqData[k];
-        ['sectionA','sectionB','sectionC','sectionD'].forEach(function(sec){
-          if (ch[sec] && ch[sec].questions) pyqCount += ch[sec].questions.length; else if (sec === 'sectionA' && Array.isArray(ch.questions)) pyqCount += ch.questions.length;
-        });
-      }
-    }
-    if (typeof aiData !== 'undefined') {
-      for (var k in aiData) {
-        if (aiData[k].questions) aiCount += aiData[k].questions.length;
-      }
-    }
-    var el;
-    if ((el = document.getElementById('stat-chapters'))) el.textContent = chCount;
-    if ((el = document.getElementById('stat-pyq'))) el.textContent = pyqCount;
-    if ((el = document.getElementById('stat-ai'))) el.textContent = aiCount;
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', updateHeaderStats);
-  else updateHeaderStats();
-  setTimeout(updateHeaderStats, 300);
-  setTimeout(updateHeaderStats, 1000);
-  window._updateHeaderStats = updateHeaderStats;
-})();
-</script>
-
 
 </body>
 </html>
