@@ -14,7 +14,7 @@ const pyqData = {
           "Partnership Firm"
         ],
         "a": "D",
-        "e": "As per book answer key."
+        "e": "Partnership firm is profit-making."
       },
       {
         "q": "The main object of non-profit organisation is:",
@@ -25,7 +25,7 @@ const pyqData = {
           "All the above"
         ],
         "a": "B",
-        "e": "As per book answer key."
+        "e": "To serve society."
       },
       {
         "q": "Non-profit organisations are established for:",
@@ -36,7 +36,7 @@ const pyqData = {
           "Society"
         ],
         "a": "D",
-        "e": "As per book answer key."
+        "e": "Established for society."
       },
       {
         "q": "Non-profit organisations provide their services in the area of:",
@@ -47,7 +47,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "As per book answer key."
+        "e": "All of these."
       },
       {
         "q": "Which of the following is not a source of income for the non-profit organisations?",
@@ -58,7 +58,7 @@ const pyqData = {
           "Grants"
         ],
         "a": "B",
-        "e": "As per book answer key."
+        "e": "Depreciation is expense."
       },
       {
         "q": "Which of the following is a non-profitable organization?",
@@ -68,8 +68,8 @@ const pyqData = {
           "Air India",
           "Jet Airways"
         ],
-        "a": "B",
-        "e": "As per book key: (b)."
+        "a": "A",
+        "e": "Bihar Academic Council."
       },
       {
         "q": "Which of the following is a capital receipt?",
@@ -79,8 +79,8 @@ const pyqData = {
           "Building fund",
           "Interest on fixed"
         ],
-        "a": "B",
-        "e": "As per book key: (b)."
+        "a": "C",
+        "e": "Building fund is capital receipt."
       },
       {
         "q": "The surplus/deficit of not-for-profit organisation is ascertained by:",
@@ -90,8 +90,8 @@ const pyqData = {
           "Profit & Loss A/c",
           "Income Statement"
         ],
-        "a": "B",
-        "e": "As per book key: (b)."
+        "a": "A",
+        "e": "Income & Expenditure A/c."
       },
       {
         "q": "Which of the following is a revenue expenditure?",
@@ -101,8 +101,8 @@ const pyqData = {
           "Construction of building",
           "Purchase of machine"
         ],
-        "a": "C",
-        "e": "As per book key: (c)."
+        "a": "B",
+        "e": "Salaries is revenue expenditure."
       },
       {
         "q": "Donations received for specific purpose are treated as:",
@@ -113,7 +113,7 @@ const pyqData = {
           "Expense"
         ],
         "a": "C",
-        "e": "As per book key: (c)."
+        "e": "Capital receipt."
       },
       {
         "q": "The summary of cash and bank transaction shows:",
@@ -123,8 +123,8 @@ const pyqData = {
           "Receipts and Payments A/c",
           "Bank overdraft"
         ],
-        "a": "B",
-        "e": "As per book key: (b)."
+        "a": "C",
+        "e": "Receipts & Payments A/c."
       },
       {
         "q": "Payment of honorarium to secretary is treated as:",
@@ -134,8 +134,8 @@ const pyqData = {
           "An income",
           "All of these"
         ],
-        "a": "A",
-        "e": "As per book key: (a)."
+        "a": "B",
+        "e": "Revenue expenditure."
       },
       {
         "q": "Which of the following shows transactions related to one year?",
@@ -146,7 +146,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "As per book key: (a)."
+        "e": "Receipts & Payments A/c."
       },
       {
         "q": "Entrance fee is treated as:",
@@ -156,8 +156,8 @@ const pyqData = {
           "Donation",
           "Subscription"
         ],
-        "a": "C",
-        "e": "As per book key: (c)."
+        "a": "B",
+        "e": "Revenue receipt."
       },
       {
         "q": "What is used to prepare the opening Balance Sheet?",
@@ -168,7 +168,7 @@ const pyqData = {
           "Capital A/c"
         ],
         "a": "B",
-        "e": "As per book key: (b)."
+        "e": "Receipts & Payments A/c."
       },
       {
         "q": "Outstanding subscription is shown in:",
@@ -179,7 +179,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "As per book key: (a)."
+        "e": "Balance Sheet."
       },
       {
         "q": "Subscription received by a school for organizing annual function should be treated as:",
@@ -190,7 +190,7 @@ const pyqData = {
           "Earned Income"
         ],
         "a": "B",
-        "e": "As per book key: (b)."
+        "e": "Revenue receipt."
       },
       {
         "q": "Subscription received by a club for cricket match is treated as:",
@@ -201,7 +201,7 @@ const pyqData = {
           "Capital Receipt"
         ],
         "a": "B",
-        "e": "As per book key: (b)."
+        "e": "Revenue receipt."
       },
       {
         "q": "Excess of income over expenditure is known as:",
@@ -211,8 +211,8 @@ const pyqData = {
           "Both (a) and (b)",
           "None of these"
         ],
-        "a": "C",
-        "e": "As per book key: (c)."
+        "a": "A",
+        "e": "Surplus."
       },
       {
         "q": "Out of following items, which one is shown in the receipts and payments account?",
@@ -222,8 +222,8 @@ const pyqData = {
           "Life Membership Fees",
           "Accrued subscription"
         ],
-        "a": "B",
-        "e": "As per book key: (b)."
+        "a": "C",
+        "e": "Life Membership Fees."
       },
       {
         "q": "Receipts and Payment Account is:",
@@ -233,8 +233,8 @@ const pyqData = {
           "Profit and loss statement",
           "None of these"
         ],
-        "a": "C",
-        "e": "As per book key: (c)."
+        "a": "B",
+        "e": "Cash statement."
       },
       {
         "q": "Specific donation is:",
@@ -244,8 +244,8 @@ const pyqData = {
           "Asset",
           "None of these"
         ],
-        "a": "D",
-        "e": "As per book key: (d)."
+        "a": "A",
+        "e": "Capital receipt."
       },
       {
         "q": "Income and Expenditure Account generally indicates:",
@@ -255,8 +255,19 @@ const pyqData = {
           "Capital Fund",
           "Net Profit/Loss"
         ],
+        "a": "A",
+        "e": "Surplus/Deficit."
+      },
+      {
+        "q": "Payment of honorarium to secretary is treated as:",
+        "o": [
+          "Capital expenditure",
+          "Revenue expenditure",
+          "An Income",
+          "None of these"
+        ],
         "a": "B",
-        "e": "As per book key: (b)."
+        "e": "Revenue expenditure."
       },
       {
         "q": "Receipts and Payments Account is a:",
@@ -266,8 +277,8 @@ const pyqData = {
           "Nominal Account",
           "None of these"
         ],
-        "a": "C",
-        "e": "As per book key: (c)."
+        "a": "B",
+        "e": "Real Account."
       },
       {
         "q": "Income and Expenditure Account is:",
@@ -278,7 +289,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "As per book key: (c)."
+        "e": "Nominal Account."
       },
       {
         "q": "Legacies should be treated as:",
@@ -288,8 +299,8 @@ const pyqData = {
           "An Income",
           "None of these"
         ],
-        "a": "B",
-        "e": "As per book key: (b)."
+        "a": "A",
+        "e": "Liability."
       },
       {
         "q": "Lifetime membership fees of non-profit organization is treated as:",
@@ -300,7 +311,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "As per book key: (a)."
+        "e": "Capital receipt."
       },
       {
         "q": "For a non-trading concern, honorarium paid is:",
@@ -310,8 +321,8 @@ const pyqData = {
           "An Expense",
           "None of these"
         ],
-        "a": "D",
-        "e": "As per book key: (d)."
+        "a": "C",
+        "e": "Expense."
       },
       {
         "q": "Entrance fees, unless otherwise stated, is treated as:",
@@ -322,7 +333,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "As per book key: (b)."
+        "e": "Revenue income."
       },
       {
         "q": "Not for profit organizations prepare:",
@@ -332,8 +343,8 @@ const pyqData = {
           "Income and Expenditure Account",
           "Revenue Account"
         ],
-        "a": "A",
-        "e": "As per book key: (a)."
+        "a": "C",
+        "e": "Income & Expenditure Account."
       },
       {
         "q": "All receipts of capital nature are shown in:",
@@ -343,8 +354,8 @@ const pyqData = {
           "P. & L. A/c",
           "Cash Flow Statement"
         ],
-        "a": "C",
-        "e": "As per book key: (c)."
+        "a": "B",
+        "e": "Balance Sheet."
       },
       {
         "q": "Income and Expenditure Account records:",
@@ -355,7 +366,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "As per book key: (c)."
+        "e": "Cash & credit receipts/payments."
       },
       {
         "q": "Which of the following statements is correct?",
@@ -365,8 +376,8 @@ const pyqData = {
           "Receipts and Payments Account is maintained by Non-trading concern whereas Cash Book is maintained by Trading concern",
           "Receipts and Payment Account is prepared before Cash Book"
         ],
-        "a": "D",
-        "e": "As per book key: (d)."
+        "a": "C",
+        "e": "Non-trading vs Trading."
       },
       {
         "q": "Which sequence is correct and appropriate?",
@@ -377,7 +388,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "As per book key: (a)."
+        "e": "Cash book → R&P → I&E → Balance Sheet."
       },
       {
         "q": "Donation received for a special purpose:",
@@ -388,7 +399,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "As per book key: (b)."
+        "e": "Separate account in Balance Sheet."
       },
       {
         "q": "In non-trading concerns, excess of income over expenditure is called:",
@@ -399,7 +410,7 @@ const pyqData = {
           "Deficit"
         ],
         "a": "B",
-        "e": "As per book key: (b)."
+        "e": "Surplus."
       },
       {
         "q": "The subscriptions for the current year are recorded in:",
@@ -410,7 +421,7 @@ const pyqData = {
           "Profit & Loss A/c"
         ],
         "a": "C",
-        "e": "As per book key: (c)."
+        "e": "Income & Expenditure A/c."
       },
       {
         "q": "The basis for the preparation of Income and Expenditure Account is:",
@@ -421,7 +432,7 @@ const pyqData = {
           "Receipts and Payments A/c"
         ],
         "a": "D",
-        "e": "As per book key: (d)."
+        "e": "Receipts & Payments A/c."
       },
       {
         "q": "Income and Expenditure Account is related to:",
@@ -432,7 +443,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "As per book key: (b)."
+        "e": "Current year."
       },
       {
         "q": "Prepaid subscriptions for the organisation are a/an:",
@@ -443,7 +454,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "B",
-        "e": "As per book key: (b)."
+        "e": "Liability."
       },
       {
         "q": "The surplus of Income and Expenditure A/c is added to:",
@@ -454,7 +465,7 @@ const pyqData = {
           "Asset"
         ],
         "a": "C",
-        "e": "As per book key: (c)."
+        "e": "Capital Fund."
       },
       {
         "q": "Receipts and Payments A/c is a summary of:",
@@ -465,7 +476,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "As per book key: (c)."
+        "e": "Cash Book."
       },
       {
         "q": "Sale of old newspapers is:",
@@ -476,7 +487,7 @@ const pyqData = {
           "Profit"
         ],
         "a": "B",
-        "e": "As per book key: (b)."
+        "e": "Revenue Receipt."
       },
       {
         "q": "The excess of assets over liabilities in non-trading concerns is termed as:",
@@ -487,7 +498,7 @@ const pyqData = {
           "Net Profit"
         ],
         "a": "A",
-        "e": "As per book key: (a)."
+        "e": "Capital Fund."
       },
       {
         "q": "Which of the following is not an income?",
@@ -498,7 +509,7 @@ const pyqData = {
           "Endowment Fund"
         ],
         "a": "D",
-        "e": "As per book key: (d)."
+        "e": "Endowment Fund."
       },
       {
         "q": "Income and Expenditure Account records transactions of:",
@@ -509,7 +520,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "As per book key: (b)."
+        "e": "Revenue nature only."
       },
       {
         "q": "Outstanding subscriptions are shown in:",
@@ -520,7 +531,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "As per book key: (a)."
+        "e": "Assets side."
       },
       {
         "q": "Income and Expenditure Account is prepared by:",
@@ -531,7 +542,7 @@ const pyqData = {
           "Insurance Company"
         ],
         "a": "C",
-        "e": "As per book key: (c)."
+        "e": "NGO."
       },
       {
         "q": "Receipts and Payments Account generally indicates:",
@@ -541,8 +552,8 @@ const pyqData = {
           "Capital fund",
           "Net Profit/Loss"
         ],
-        "a": "A",
-        "e": "As per book key: (a)."
+        "a": "B",
+        "e": "Cash balance."
       },
       {
         "q": "Life membership fees are recorded in:",
@@ -553,7 +564,7 @@ const pyqData = {
           "Both (a) and (b)"
         ],
         "a": "D",
-        "e": "As per book key: (d)."
+        "e": "Both (a) and (b)."
       }
     ]
   },
@@ -569,7 +580,7 @@ const pyqData = {
           "2013"
         ],
         "a": "A",
-        "e": "Indian Partnership Act, 1932."
+        "e": "1932."
       },
       {
         "q": "In Partnership, preparation of Partnership agreement is:",
@@ -602,7 +613,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "All features."
+        "e": "All of these."
       },
       {
         "q": "Partnership agreement can be:",
@@ -613,7 +624,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "Book key: (d)."
+        "e": "All of these."
       },
       {
         "q": "Maximum number of members in partnership under Companies Act, 2013 is:",
@@ -624,7 +635,7 @@ const pyqData = {
           "100"
         ],
         "a": "C",
-        "e": "Maximum 50."
+        "e": "50."
       },
       {
         "q": "The relation of partner with the firm is that of:",
@@ -668,7 +679,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "All."
+        "e": "All of these."
       },
       {
         "q": "Which of the following is included in the characteristics of partnership?",
@@ -690,7 +701,7 @@ const pyqData = {
           "40"
         ],
         "a": "B",
-        "e": "Minimum 2."
+        "e": "2."
       },
       {
         "q": "The partner who participates in the management of partnership firm is called:",
@@ -712,7 +723,7 @@ const pyqData = {
           "Right to dissolution"
         ],
         "a": "D",
-        "e": "Right to dissolution not included."
+        "e": "Right to dissolution."
       },
       {
         "q": "Which one of the following is not the feature of partnership?",
@@ -723,7 +734,7 @@ const pyqData = {
           "Two or more than two persons"
         ],
         "a": "C",
-        "e": "Limited liability not a feature."
+        "e": "Limited Liability."
       },
       {
         "q": "In the absence of Partnership deed, partner:",
@@ -734,7 +745,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "No salary."
       },
       {
         "q": "In the absence of Partnership deed, partners are not entitled to get:",
@@ -745,7 +756,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "Book key: (d)."
+        "e": "All of these."
       },
       {
         "q": "In the absence of any Partnership Agreement, the profits or losses of the firm are divided in:",
@@ -756,7 +767,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "Equally."
       },
       {
         "q": "Partners who have advanced loan to the firm receive interest:",
@@ -767,7 +778,7 @@ const pyqData = {
           "10%"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "6%."
       },
       {
         "q": "Partnership deed may be:",
@@ -778,7 +789,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "Both."
       },
       {
         "q": "Content of partnership deed includes:",
@@ -789,7 +800,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "Book key: (d)."
+        "e": "All of these."
       },
       {
         "q": "Partnership Deed is also called .........:",
@@ -800,7 +811,7 @@ const pyqData = {
           "Articles of Partnership"
         ],
         "a": "D",
-        "e": "Book key: (d)."
+        "e": "Articles of Partnership."
       },
       {
         "q": "In the absence of partnership deed, the profit or loss will be distributed among the partners in the ratio of:",
@@ -811,7 +822,7 @@ const pyqData = {
           "1:3"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "1:1."
       },
       {
         "q": "Where a partner is entitled to interest on capital contributed by him, such interest will be payable out of:",
@@ -822,7 +833,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "Out of Profit."
       },
       {
         "q": "Drawing by partners can be:",
@@ -833,7 +844,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "Both."
       },
       {
         "q": "Generally interest on capital is considered as:",
@@ -844,7 +855,7 @@ const pyqData = {
           "Income"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "Appropriation of profit."
       },
       {
         "q": "Interest on partners' capital is:",
@@ -855,7 +866,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "Appropriation."
       },
       {
         "q": "Which of the following items are recorded in the profit and loss appropriation account of a partnership firm?",
@@ -866,7 +877,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "Book key: (d)."
+        "e": "All of these."
       },
       {
         "q": "Profit & Loss Appropriation Account is prepared to:",
@@ -877,7 +888,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "Divisible profit."
       },
       {
         "q": "Interest on advance given to the firm by a partner is:",
@@ -888,7 +899,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "A charge."
       },
       {
         "q": "When drawings are made at the end of every month of a certain amount, then interest will be calculated on total drawings:",
@@ -899,7 +910,7 @@ const pyqData = {
           "for 1 month"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "5½ months."
       },
       {
         "q": "In the absence of partnership deed, partners are entitled to:",
@@ -910,7 +921,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "D",
-        "e": "Book key: (d)."
+        "e": "None of these."
       },
       {
         "q": "Interest on partners' drawing for the firm is:",
@@ -921,7 +932,7 @@ const pyqData = {
           "Depreciation"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "Income."
       }
     ]
   },
@@ -937,7 +948,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "All are natures of goodwill."
+        "e": "All of these."
       },
       {
         "q": "Factors that affect goodwill are:",
@@ -948,7 +959,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "All affect goodwill."
+        "e": "All of these."
       },
       {
         "q": "Goodwill is a:",
@@ -959,7 +970,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Goodwill is a fixed and invisible asset."
+        "e": "Both."
       },
       {
         "q": "The monetary value of reputation of the business is called:",
@@ -970,7 +981,7 @@ const pyqData = {
           "Abnormal Profit"
         ],
         "a": "A",
-        "e": "Goodwill = monetary value of reputation."
+        "e": "Goodwill."
       },
       {
         "q": "Goodwill is a:",
@@ -981,7 +992,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "All are synonyms/related to goodwill."
+        "e": "All of these."
       },
       {
         "q": "Type(s) of Goodwill is/are:",
@@ -992,7 +1003,7 @@ const pyqData = {
           "Both (a) and (b)"
         ],
         "a": "D",
-        "e": "Types include purchased and self-generated."
+        "e": "Both (a) and (b)."
       },
       {
         "q": "Goodwill is a/an:",
@@ -1003,7 +1014,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Goodwill is intangible asset."
+        "e": "Intangible Asset."
       },
       {
         "q": "Under Super Profit basis, goodwill is calculated by:",
@@ -1014,7 +1025,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Goodwill = Super Profit × Purchase Year."
+        "e": "Super Profit × Purchase Year."
       },
       {
         "q": "What do you understand by Super Profit?",
@@ -1025,7 +1036,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Super Profit = Average Profit − Normal Profit."
+        "e": "Average Profit − Normal Profit."
       },
       {
         "q": "Which of the following is not a method of valuation of Goodwill?",
@@ -1036,7 +1047,7 @@ const pyqData = {
           "Capitalisation method"
         ],
         "a": "A",
-        "e": "Revaluation method is not a goodwill valuation method."
+        "e": "Revaluation method."
       },
       {
         "q": "Profits of the last three years were ₹6,000, ₹13,000 and ₹8,000 respectively. Goodwill at two years' purchase of the average net profit will be:",
@@ -1047,7 +1058,7 @@ const pyqData = {
           "₹18,000"
         ],
         "a": "D",
-        "e": "Average = 9000; ×2 = ₹18,000."
+        "e": "₹18,000."
       },
       {
         "q": "Super profit is:",
@@ -1058,7 +1069,7 @@ const pyqData = {
           "Normal profit − Average profit"
         ],
         "a": "A",
-        "e": "Super profit = Avg profit − Normal profit."
+        "e": "Actual avg − Normal."
       },
       {
         "q": "The excess of actual profit over the normal profit is called:",
@@ -1080,7 +1091,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "All are methods."
+        "e": "All of these."
       },
       {
         "q": "The excess of average profit over the normal profit is called:",
@@ -1107,7 +1118,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "Situational."
       },
       {
         "q": "Change in the partnership agreement results in:",
@@ -1118,7 +1129,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "Reconstitution of Firm."
       },
       {
         "q": "Change in profit sharing ratio of existing partners results in:",
@@ -1129,10 +1140,10 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "Reconstitution of Firm."
       },
       {
-        "q": "When a partner's share of profit increases, it results in:",
+        "q": "A partner's share of profit is guaranteed by the firm. Any deficiency is borne by:",
         "o": [
           "Loss to the existing partners",
           "Gain to the existing partners",
@@ -1140,7 +1151,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "Gain to existing partners."
       },
       {
         "q": "The ratio in which one or more partners surrender some part of their old share in favour of one or more other partners is called:",
@@ -1151,7 +1162,7 @@ const pyqData = {
           "Sacrificing Ratio"
         ],
         "a": "D",
-        "e": "Book key: (d)."
+        "e": "Sacrificing Ratio."
       },
       {
         "q": "Formula of Sacrificing Ratio is:",
@@ -1162,7 +1173,7 @@ const pyqData = {
           "New Ratio + New Ratio"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "Old – New."
       },
       {
         "q": "Gaining Ratio is:",
@@ -1173,7 +1184,7 @@ const pyqData = {
           "New Ratio + New Ratio"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "New – Old."
       },
       {
         "q": "The ratio in which one or more partners acquire some part of profit share of the other partner(s) is called:",
@@ -1184,7 +1195,7 @@ const pyqData = {
           "New Ratio"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "Gaining Ratio."
       },
       {
         "q": "The balance of Revaluation Account is transferred to:",
@@ -1195,7 +1206,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "Old partners' capital."
       },
       {
         "q": "Excess of the credit side over the debit side in Revaluation Account is:",
@@ -1205,8 +1216,8 @@ const pyqData = {
           "Receipt",
           "Expense"
         ],
-        "a": "A",
-        "e": "Book key: (a)."
+        "a": "C",
+        "e": "Profit."
       },
       {
         "q": "A, B and C are partners in a firm. If D is admitted as a new partner:",
@@ -1217,7 +1228,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "Old partnership is reconstituted."
       },
       {
         "q": "General Reserve Account always shows:",
@@ -1227,8 +1238,8 @@ const pyqData = {
           "Both (a) and (b)",
           "None of these"
         ],
-        "a": "C",
-        "e": "Book key: (c)."
+        "a": "D",
+        "e": "Both."
       },
       {
         "q": "The balance of Revaluation Account is transferred to:",
@@ -1239,7 +1250,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "Old Partners' Capital A/c."
       },
       {
         "q": "The amount of general reserve is transferred to all partners' capital accounts in which ratio?",
@@ -1250,7 +1261,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "Capital Ratio."
       }
     ]
   },
@@ -1266,7 +1277,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "Profit."
       },
       {
         "q": "At the time of admission of a partner, a new partner:",
@@ -1277,7 +1288,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "Is admitted."
       },
       {
         "q": "Revaluation of assets and liabilities is done at the time of admission of a partner because:",
@@ -1288,7 +1299,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "Old partners' capital adjusted."
       },
       {
         "q": "The ratio in which old partners sacrifice their share in favour of new partner is called:",
@@ -1299,7 +1310,7 @@ const pyqData = {
           "New Ratio"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "Sacrificing Ratio."
       },
       {
         "q": "Sacrificing ratio is calculated as:",
@@ -1310,7 +1321,7 @@ const pyqData = {
           "New Ratio + New Ratio"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "Old – New."
       },
       {
         "q": "At the time of admission of a new partner, goodwill is brought in by new partner in:",
@@ -1321,7 +1332,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "Kind."
       },
       {
         "q": "When goodwill is brought in cash by new partner, it is credited to:",
@@ -1332,7 +1343,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "Revaluation A/c."
       },
       {
         "q": "At the time of admission of a partner, if goodwill is brought in cash and is not retained in business, it is distributed among old partners in:",
@@ -1343,7 +1354,7 @@ const pyqData = {
           "Sacrificing Ratio"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "Gaining Ratio."
       },
       {
         "q": "At the time of admission of a partner, amount of goodwill is brought in cash by the new partner and the amount is retained in business. It is credited to:",
@@ -1354,7 +1365,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "New Partner's Capital A/c."
       },
       {
         "q": "A and B are partners sharing profit and loss in the ratio of 3:2. C is admitted for 1/5th share. The sacrificing ratio of A and B will be:",
@@ -1365,7 +1376,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "3:2."
       },
       {
         "q": "A, B and C are partners sharing profits and losses in the ratio of 4:3:2. D is admitted for 1/10th share in the ratio of 4:3:2:1. The sacrificing ratio of A and B will be:",
@@ -1376,7 +1387,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "4:3."
       },
       {
         "q": "A and B are partners in a firm. C is admitted for 1/4th share. The sacrificing ratio of A and B will be:",
@@ -1387,7 +1398,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "1:1."
       },
       {
         "q": "If A, B and C are three partners sharing profits and loss in the ratio of 4:3:2. D is admitted for 1/10th share in the ratio of 4:3:2:1. The new profit sharing ratio will be:",
@@ -1398,7 +1409,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "6:3:2:1."
       },
       {
         "q": "A, B and C are equal partners. D is admitted for 1/4th share. The sacrificing ratio of A, B and C will be:",
@@ -1409,7 +1420,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "1:1:1."
       },
       {
         "q": "A and B are partners sharing profit and loss in the ratio of 3:2. C is admitted for 1/4th share. The sacrificing ratio of A and B will be:",
@@ -1420,7 +1431,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "5:3."
       },
       {
         "q": "Profit and loss sharing ratio of receiving partner is:",
@@ -1431,7 +1442,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "Both."
       },
       {
         "q": "Premium for goodwill is:",
@@ -1442,7 +1453,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "Share of profit."
       },
       {
         "q": "Premium for goodwill brought in cash by new partner is credited to:",
@@ -1453,7 +1464,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "New Partner's Capital A/c."
       },
       {
         "q": "When the new partner is unable to bring his share of goodwill in cash, it is debited to:",
@@ -1464,7 +1475,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "Goodwill A/c."
       },
       {
         "q": "Goodwill is distributed among old partners in:",
@@ -1475,7 +1486,7 @@ const pyqData = {
           "Old Ratio"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "Sacrificing Ratio."
       },
       {
         "q": "When goodwill is not clearly known, it is calculated on the basis of:",
@@ -1486,7 +1497,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "Average profit."
       },
       {
         "q": "Which of the following assets is compulsorily revalued at the time of admission of a new partner?",
@@ -1497,7 +1508,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "Fixed Assets."
       },
       {
         "q": "The amount of goodwill brought by the incoming partner is credited to:",
@@ -1508,7 +1519,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "New partner's capital A/c."
       },
       {
         "q": "If the incoming partner brings the amount of goodwill in cash and also a balance exists in Goodwill A/c, then the amount of goodwill is written off among:",
@@ -1519,7 +1530,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "D",
-        "e": "Book key: (d)."
+        "e": "None of these."
       },
       {
         "q": "Which of the following asset is compulsorily revalued at the time of admission of a new partner?",
@@ -1530,7 +1541,7 @@ const pyqData = {
           "Goodwill"
         ],
         "a": "D",
-        "e": "Book key: (d)."
+        "e": "Goodwill."
       },
       {
         "q": "The accumulated profits and reserves are transferred to:",
@@ -1541,7 +1552,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "Partners' Capital A/cs."
       },
       {
         "q": "Revaluation Account is a:",
@@ -1552,7 +1563,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "Nominal A/c."
       },
       {
         "q": "The balance of Revaluation Account is transferred to old partners in:",
@@ -1563,7 +1574,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "Old PSR."
       },
       {
         "q": "If the total assets are ₹4,05,000 and the total liabilities are ₹55,000, then the amount of capital will be:",
@@ -1574,7 +1585,7 @@ const pyqData = {
           "₹4,00,000"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "₹3,50,000."
       },
       {
         "q": "In a balance sheet prepared after new partner's admission, assets and liabilities are recorded at:",
@@ -1585,7 +1596,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "Original Value."
       },
       {
         "q": "Profit or Loss on Revaluation is borne by:",
@@ -1596,7 +1607,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "All Partners."
       },
       {
         "q": "If the new partner brings the amount of goodwill in cash and also a balance exists in Goodwill A/c, then it will be written off among:",
@@ -1607,7 +1618,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "Old Partners."
       },
       {
         "q": "At the time of admission of a new partner, profit & loss account balance is transferred to:",
@@ -1618,7 +1629,7 @@ const pyqData = {
           "Revaluation A/c"
         ],
         "a": "D",
-        "e": "Book key: (d)."
+        "e": "Revaluation A/c."
       }
     ]
   },
@@ -1634,7 +1645,7 @@ const pyqData = {
           "3:2"
         ],
         "a": "D",
-        "e": "Book key: (d)."
+        "e": "3:2."
       },
       {
         "q": "Hari, Roy and Prasad are partners and their profit sharing ratio is 5:3:1. Roy retires and wants to retain his share in the firm. The new profit sharing ratio will be:",
@@ -1645,7 +1656,7 @@ const pyqData = {
           "2:1"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "3:1."
       },
       {
         "q": "A, B and C are equal partners in a firm. B retires and new firm's remaining partners decide to share profits of the new firm in the ratio of 3:2. The new profit sharing ratio will be:",
@@ -1656,7 +1667,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "3:2."
       },
       {
         "q": "A, B and C are partners sharing profits in the ratio 2:3:2. B retires and A and C decide to share profits in 2:1. The gaining ratio will be:",
@@ -1667,7 +1678,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "1:2."
       },
       {
         "q": "A, B and C are partners with profit sharing ratio as 5:3:2. B retires. Find the gaining ratio:",
@@ -1678,7 +1689,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "5:2."
       },
       {
         "q": "A, B and C are partners sharing profits in the ratio of 6:5:4. B retires. The new ratio on the retirement of C will be:",
@@ -1689,7 +1700,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Book key: (a)."
+        "e": "6:5:4."
       },
       {
         "q": "At the time of retirement of a new partner, gain is:",
@@ -1700,7 +1711,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "B",
-        "e": "Book key: (b)."
+        "e": "At the time of retirement."
       },
       {
         "q": "Gaining ratio is:",
@@ -1711,7 +1722,7 @@ const pyqData = {
           "New Ratio – Old Ratio"
         ],
         "a": "C",
-        "e": "Book key: (c)."
+        "e": "Old – New."
       },
       {
         "q": "A, B and C are sharing profits in the ratio of 3:2:1. C retires. The gaining ratio will be:",
@@ -1722,17 +1733,481 @@ const pyqData = {
           "1:2"
         ],
         "a": "C",
+        "e": "3:2."
+      },
+      {
+        "q": "What is meant by retirement of a partner?",
+        "o": [
+          "When a partner retires from the firm",
+          "When a new partner joins",
+          "When a partner dies",
+          "When firm is dissolved"
+        ],
+        "a": "C",
         "e": "Book key: (c)."
+      },
+      {
+        "q": "What is meant by the reconstitution of a partnership firm?",
+        "o": [
+          "When a partner retires",
+          "When a new partner joins",
+          "When partnership agreement changes",
+          "All of these"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "What is the formula of gaining ratio?",
+        "o": [
+          "Old Ratio – New Ratio",
+          "New Ratio – Old Ratio",
+          "Old Ratio + New Ratio",
+          "New Ratio + New Ratio"
+        ],
+        "a": "D",
+        "e": "Book key: (d)."
       }
     ]
   },
   "ch7": {
     "title": "Ch 7 – Reconstitution of Partnership: Death of a Partner",
-    "questions": []
+    "questions": [
+      {
+        "q": "When is the Partner's Executor Account opened?",
+        "o": [
+          "On retirement of a partner",
+          "On the death of a partner",
+          "On admission of a partner",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "On death."
+      },
+      {
+        "q": "On the death of a partner, payments are made through:",
+        "o": [
+          "Capital A/c",
+          "Executor's A/c",
+          "Both (a) and (b)",
+          "Loan A/c"
+        ],
+        "a": "B",
+        "e": "Executor's A/c."
+      },
+      {
+        "q": "On the death of a partner, the firm gets ......... for the joint life policy taken for all partners.",
+        "o": [
+          "Policy amount",
+          "Surrender value",
+          "Policy amount of deceased partner",
+          "Surrender value of all partners"
+        ],
+        "a": "A",
+        "e": "Policy amount."
+      },
+      {
+        "q": "In the event of death of a partner, the accumulated profits and losses are shared by the partners in their:",
+        "o": [
+          "Old Profit-Sharing Ratio",
+          "New Profit-Sharing Ratio",
+          "Capital Ratio",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Old PSR."
+      },
+      {
+        "q": "The executors of a deceased partner will be paid interest on the amount due, from the date of death of the partner, at:",
+        "o": [
+          "5% p.a.",
+          "6% p.a.",
+          "7% p.a.",
+          "8% p.a."
+        ],
+        "a": "B",
+        "e": "6% p.a."
+      },
+      {
+        "q": "The amount due to the deceased partner is paid to his ......",
+        "o": [
+          "Father",
+          "Friend",
+          "Wife",
+          "Executors / Successor"
+        ],
+        "a": "D",
+        "e": "Executors/Successor."
+      },
+      {
+        "q": "Revaluation Account is prepared at the time of ......",
+        "o": [
+          "Admission of a partner",
+          "Retirement of a partner",
+          "Death of a partner",
+          "All of the above"
+        ],
+        "a": "D",
+        "e": "All of the above."
+      },
+      {
+        "q": "A life insurance policy taken on the joint lives of all the partners is:",
+        "o": [
+          "Joint Life Policy",
+          "Single Life Policy",
+          "Firm's Life Policy",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Joint Life Policy."
+      },
+      {
+        "q": "X, Y and Z share profits in the ratio of 3/6, 2/6, 1/6. Z dies. The new ratio of X and Y will be:",
+        "o": [
+          "3:2",
+          "2:3",
+          "2:1",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "3:2."
+      },
+      {
+        "q": "JLP of the partners is a/an ......... account.",
+        "o": [
+          "Nominal",
+          "Personal",
+          "Liability",
+          "Asset"
+        ],
+        "a": "D",
+        "e": "Asset."
+      },
+      {
+        "q": "As per Section 37 of the Indian Partnership Act, 1932, the executors would be entitled, at their choice, to interest calculated from the date of death till the date of payment on the final amount due to the deceased partner at ...... percent per annum.",
+        "o": [
+          "7",
+          "4",
+          "6",
+          "8"
+        ],
+        "a": "C",
+        "e": "6%."
+      },
+      {
+        "q": "On the death of a partner, the profit on revaluation of assets is transferred to whose capital account?",
+        "o": [
+          "Deceased partner",
+          "All partners",
+          "Two partners",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "All partners."
+      }
+    ]
   },
   "ch8": {
     "title": "Ch 8 – Dissolution of a Partnership Firm",
-    "questions": []
+    "questions": [
+      {
+        "q": "A firm can be voluntarily dissolved by the partners:",
+        "o": [
+          "On Majority basis",
+          "On 3/4 Member's decision",
+          "On 1/2 Member's decision",
+          "None of these"
+        ],
+        "a": "D",
+        "e": "None of these."
+      },
+      {
+        "q": "Insolvency of a partner is which type of dissolution?",
+        "o": [
+          "Compulsory dissolution",
+          "Dissolution by incidence",
+          "Dissolution by court",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Dissolution by incidence."
+      },
+      {
+        "q": "The amount realised from the sale of assets on dissolution of a firm is recorded in:",
+        "o": [
+          "Realisation A/c",
+          "Liabilities A/c",
+          "Expenses A/c",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Realisation A/c."
+      },
+      {
+        "q": "If, at the time of dissolution, nothing is said about the liabilities, then:",
+        "o": [
+          "Never paid",
+          "Fully paid",
+          "Partly paid",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Fully paid."
+      },
+      {
+        "q": "Legal expenses are recorded on which side of the Realisation A/c?",
+        "o": [
+          "Liabilities",
+          "Assets",
+          "Debit",
+          "Credit"
+        ],
+        "a": "C",
+        "e": "Debit."
+      },
+      {
+        "q": "On dissolution of the firm, the Partners' Capital Accounts are closed through:",
+        "o": [
+          "Realisation Account",
+          "Drawings Account",
+          "Bank Account",
+          "Loan Account"
+        ],
+        "a": "C",
+        "e": "Bank Account."
+      },
+      {
+        "q": "When a partner takes the responsibility to make payment of any outside liability of the firm, the account credited will be:",
+        "o": [
+          "Realisation A/c",
+          "Cash A/c",
+          "Partner's Capital Account",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "Partner's Capital Account."
+      },
+      {
+        "q": "Unrecorded liabilities, when paid, are shown in:",
+        "o": [
+          "Debit side of Realisation Account",
+          "Debit side of Bank Account",
+          "Credit side of Realisation Account",
+          "Credit side of Bank Account"
+        ],
+        "a": "A",
+        "e": "Debit side."
+      },
+      {
+        "q": "At the time of dissolution of a firm, the book value of assets is recorded on which side of the Realisation Account?",
+        "o": [
+          "Debit Side",
+          "Credit Side",
+          "Liabilities",
+          "All of these"
+        ],
+        "a": "A",
+        "e": "Debit Side."
+      },
+      {
+        "q": "The Assets Account is:",
+        "o": [
+          "Personal A/c",
+          "Nominal A/c",
+          "Real A/c",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "Real A/c."
+      },
+      {
+        "q": "On dissolution of a firm, Bank Overdraft is transferred to:",
+        "o": [
+          "Cash Account",
+          "Bank Account",
+          "Realisation Account",
+          "Partners' Capital Accounts"
+        ],
+        "a": "C",
+        "e": "Realisation Account."
+      },
+      {
+        "q": "On a firm's dissolution, which one of the following accounts should be prepared last?",
+        "o": [
+          "Realisation Account",
+          "Partners' Capital Accounts",
+          "Cash or Bank Account",
+          "Partner's Loan Account"
+        ],
+        "a": "C",
+        "e": "Cash/Bank Account."
+      },
+      {
+        "q": "On dissolution of a firm, the Partner's Loan Account is transferred to:",
+        "o": [
+          "Realisation Account",
+          "Partner's Capital Account",
+          "Partner's Current Account",
+          "None of these"
+        ],
+        "a": "D",
+        "e": "None of these."
+      },
+      {
+        "q": "In the event of dissolution of a partnership firm, the Provision for Doubtful Debts is transferred to:",
+        "o": [
+          "Realisation Account",
+          "Partners' Capital Accounts",
+          "Sundry Debtors Account",
+          "None of the above"
+        ],
+        "a": "A",
+        "e": "Realisation Account."
+      },
+      {
+        "q": "On dissolution of a firm, the loss on the Realisation Account is debited to which account?",
+        "o": [
+          "Cash Account",
+          "Partners' Capital Accounts",
+          "Realisation Account",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Partners' Capital Accounts."
+      },
+      {
+        "q": "Sundry Debtors of ₹80,000 were realised at a 5% discount. The Realisation A/c will be credited by:",
+        "o": [
+          "₹64,000",
+          "₹76,000",
+          "₹63,000",
+          "₹65,000"
+        ],
+        "a": "B",
+        "e": "₹76,000."
+      },
+      {
+        "q": "At the time of a firm's dissolution, the balance of General Reserve shown in the Balance Sheet is credited to:",
+        "o": [
+          "Realisation Account",
+          "Creditor's Account",
+          "Partner's Capital Accounts",
+          "Profit & Loss Account"
+        ],
+        "a": "C",
+        "e": "Partners' Capital Accounts."
+      },
+      {
+        "q": "On a partner taking the responsibility of payment of liability of ₹20,000, the account credited will be:",
+        "o": [
+          "Realisation Account",
+          "Cash Account",
+          "Partner's Capital Account",
+          "Liability Account"
+        ],
+        "a": "C",
+        "e": "Partner's Capital Account."
+      },
+      {
+        "q": "The profit and loss of the Realisation Account is shared by the partners in:",
+        "o": [
+          "Equal Profit Ratio",
+          "In Capital Ratio",
+          "Profit & Loss Ratio",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "P&L Ratio."
+      },
+      {
+        "q": "The Realisation Account is a:",
+        "o": [
+          "Personal A/c",
+          "Nominal A/c",
+          "Real A/c",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Nominal A/c."
+      },
+      {
+        "q": "Sundry Creditors of ₹10,000 were paid at a 5% discount. The Realisation A/c will be debited by:",
+        "o": [
+          "₹10,000",
+          "₹9,500",
+          "₹500",
+          "₹10,500"
+        ],
+        "a": "B",
+        "e": "₹9,500."
+      },
+      {
+        "q": "Which of the following is not transferred to the Realisation A/c?",
+        "o": [
+          "Balance of Cash Account",
+          "Balance of Profit and Loss Account",
+          "Balance of Reserves",
+          "All of these"
+        ],
+        "a": "D",
+        "e": "All of these."
+      },
+      {
+        "q": "The expenses on dissolution of a firm are called:",
+        "o": [
+          "Realisation Expenses",
+          "Legal Expenses",
+          "Revenue Expenses",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Realisation Expenses."
+      },
+      {
+        "q": "Payment of the credit balance of Partners' Capital Accounts at the time of dissolution of a firm is made to:",
+        "o": [
+          "Partners",
+          "Firm",
+          "Wife",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Partners."
+      },
+      {
+        "q": "Which of the following is transferred to the Realisation Account?",
+        "o": [
+          "Balance of Cash Account",
+          "Balance of Profit & Loss Account",
+          "Amount realised on sale of assets",
+          "Reserves"
+        ],
+        "a": "C",
+        "e": "Amount realised on sale of assets."
+      },
+      {
+        "q": "The accumulated profits and reserves are transferred to:",
+        "o": [
+          "Realisation Account",
+          "Partner's Capital Account",
+          "Bank Account",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Partner's Capital Account."
+      },
+      {
+        "q": "The amount realised from the sale of assets on dissolution of a firm is recorded in:",
+        "o": [
+          "Debit side of Realisation Account",
+          "Credit side of Realisation Account",
+          "Liabilities side of Balance Sheet",
+          "Assets side of Balance Sheet"
+        ],
+        "a": "B",
+        "e": "Credit side."
+      }
+    ]
   },
   "ch9": {
     "title": "Ch 9 – Accounting for Share Capital",
