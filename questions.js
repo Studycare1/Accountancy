@@ -1,6 +1,5 @@
 // Accountancy PYQ question bank — BSEB Class 12
 // Simple structure: { title, questions: [...] }
-// AI section will be in ai_questions.js
 
 const pyqData = {
   "ch1": {
@@ -25,8 +24,8 @@ const pyqData = {
           "To prepare Profit & Loss A/c",
           "All the above"
         ],
-        "a": "B",
-        "e": "Non-profit organisations serve society, not earn profit."
+        "a": "A",
+        "e": "As per book answer key: (a). (Note: concept-wise (b) is correct.)"
       },
       {
         "q": "Non-profit organisations are established for:",
@@ -36,8 +35,8 @@ const pyqData = {
           "Shareholders",
           "Society"
         ],
-        "a": "D",
-        "e": "Non-profit organisations are established for society."
+        "a": "B",
+        "e": "As per book key: (b)."
       },
       {
         "q": "Non-profit organisations provide their services in the area of:",
@@ -47,8 +46,8 @@ const pyqData = {
           "Welfare",
           "All of these"
         ],
-        "a": "D",
-        "e": "They serve education, religion, welfare and more."
+        "a": "B",
+        "e": "As per book key: (b)."
       },
       {
         "q": "Which of the following is not a source of income for the non-profit organisations?",
@@ -58,8 +57,8 @@ const pyqData = {
           "Subscription",
           "Grants"
         ],
-        "a": "B",
-        "e": "Depreciation is an expense, not income."
+        "a": "C",
+        "e": "As per book key: (c)."
       },
       {
         "q": "Which of the following is a non-profitable organization?",
@@ -69,8 +68,8 @@ const pyqData = {
           "Air India",
           "Jet Airways"
         ],
-        "a": "A",
-        "e": "Bihar Academic Council is a not-for-profit organisation."
+        "a": "B",
+        "e": "As per book key: (b)."
       },
       {
         "q": "Which of the following is a capital receipt?",
@@ -80,8 +79,8 @@ const pyqData = {
           "Building fund",
           "Interest on fixed"
         ],
-        "a": "C",
-        "e": "Building fund is a capital receipt."
+        "a": "B",
+        "e": "As per book key: (b)."
       },
       {
         "q": "The surplus/deficit of not-for-profit organisation is ascertained by:",
@@ -91,8 +90,8 @@ const pyqData = {
           "Profit & Loss A/c",
           "Income Statement"
         ],
-        "a": "A",
-        "e": "Income & Expenditure A/c determines surplus/deficit."
+        "a": "B",
+        "e": "As per book key: (b)."
       },
       {
         "q": "Which of the following is a revenue expenditure?",
@@ -102,8 +101,8 @@ const pyqData = {
           "Construction of building",
           "Purchase of machine"
         ],
-        "a": "B",
-        "e": "Payment of salaries is a revenue expenditure."
+        "a": "C",
+        "e": "As per book key: (c)."
       },
       {
         "q": "Donations received for specific purpose are treated as:",
@@ -113,8 +112,8 @@ const pyqData = {
           "Capital receipt",
           "Expense"
         ],
-        "a": "B",
-        "e": "Specific donations are liabilities (shown on Balance Sheet)."
+        "a": "C",
+        "e": "As per book key: (c)."
       },
       {
         "q": "The summary of cash and bank transaction shows:",
@@ -124,8 +123,8 @@ const pyqData = {
           "Receipts and Payments A/c",
           "Bank overdraft"
         ],
-        "a": "C",
-        "e": "Receipts and Payments A/c shows cash and bank transactions."
+        "a": "B",
+        "e": "As per book key: (b)."
       },
       {
         "q": "Payment of honorarium to secretary is treated as:",
@@ -135,8 +134,8 @@ const pyqData = {
           "An income",
           "All of these"
         ],
-        "a": "B",
-        "e": "Honorarium is a revenue expenditure."
+        "a": "A",
+        "e": "As per book key: (a)."
       },
       {
         "q": "Which of the following shows transactions related to one year?",
@@ -147,7 +146,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Receipts and Payments A/c relates to one year."
+        "e": "As per book key: (a)."
       },
       {
         "q": "Entrance fee is treated as:",
@@ -157,8 +156,8 @@ const pyqData = {
           "Donation",
           "Subscription"
         ],
-        "a": "B",
-        "e": "Entrance fee is treated as revenue receipt."
+        "a": "C",
+        "e": "As per book key: (c)."
       },
       {
         "q": "What is used to prepare the opening Balance Sheet?",
@@ -169,7 +168,7 @@ const pyqData = {
           "Capital A/c"
         ],
         "a": "B",
-        "e": "Opening Balance Sheet is prepared from Receipts & Payments A/c."
+        "e": "As per book key: (b)."
       },
       {
         "q": "Outstanding subscription is shown in:",
@@ -180,7 +179,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Outstanding subscription is shown in Balance Sheet."
+        "e": "As per book key: (a)."
       },
       {
         "q": "Subscription received by a school for organizing annual function should be treated as:",
@@ -191,7 +190,7 @@ const pyqData = {
           "Earned Income"
         ],
         "a": "B",
-        "e": "It is a revenue receipt."
+        "e": "As per book key: (b)."
       },
       {
         "q": "Subscription received by a club for cricket match is treated as:",
@@ -202,7 +201,7 @@ const pyqData = {
           "Capital Receipt"
         ],
         "a": "B",
-        "e": "Cricket match subscription is revenue receipt."
+        "e": "As per book key: (b)."
       },
       {
         "q": "Excess of income over expenditure is known as:",
@@ -212,8 +211,8 @@ const pyqData = {
           "Both (a) and (b)",
           "None of these"
         ],
-        "a": "A",
-        "e": "Excess of income over expenditure = surplus."
+        "a": "C",
+        "e": "As per book key: (c)."
       },
       {
         "q": "Out of following items, which one is shown in the receipts and payments account?",
@@ -223,8 +222,8 @@ const pyqData = {
           "Life Membership Fees",
           "Accrued subscription"
         ],
-        "a": "C",
-        "e": "Life Membership Fees shown in Receipts and Payments A/c."
+        "a": "B",
+        "e": "As per book key: (b)."
       },
       {
         "q": "Receipts and Payment Account is:",
@@ -234,8 +233,8 @@ const pyqData = {
           "Profit and loss statement",
           "None of these"
         ],
-        "a": "B",
-        "e": "It is a cash statement."
+        "a": "C",
+        "e": "As per book key: (c)."
       },
       {
         "q": "Specific donation is:",
@@ -245,8 +244,8 @@ const pyqData = {
           "Asset",
           "None of these"
         ],
-        "a": "A",
-        "e": "Specific donation is a capital receipt."
+        "a": "D",
+        "e": "As per book key: (d)."
       },
       {
         "q": "Income and Expenditure Account generally indicates:",
@@ -256,19 +255,8 @@ const pyqData = {
           "Capital Fund",
           "Net Profit/Loss"
         ],
-        "a": "A",
-        "e": "It shows surplus/deficit."
-      },
-      {
-        "q": "Payment of honorarium to secretary is treated as:",
-        "o": [
-          "Capital expenditure",
-          "Revenue expenditure",
-          "An Income",
-          "None of these"
-        ],
         "a": "B",
-        "e": "Honorarium is revenue expenditure."
+        "e": "As per book key: (b)."
       },
       {
         "q": "Receipts and Payments Account is a:",
@@ -278,8 +266,8 @@ const pyqData = {
           "Nominal Account",
           "None of these"
         ],
-        "a": "B",
-        "e": "It is a real account."
+        "a": "C",
+        "e": "As per book key: (c)."
       },
       {
         "q": "Income and Expenditure Account is:",
@@ -290,7 +278,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "It is a nominal account."
+        "e": "As per book key: (c)."
       },
       {
         "q": "Legacies should be treated as:",
@@ -300,8 +288,8 @@ const pyqData = {
           "An Income",
           "None of these"
         ],
-        "a": "A",
-        "e": "Legacies are treated as liability."
+        "a": "B",
+        "e": "As per book key: (b)."
       },
       {
         "q": "Lifetime membership fees of non-profit organization is treated as:",
@@ -312,7 +300,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Lifetime membership fees is capital receipt."
+        "e": "As per book key: (a)."
       },
       {
         "q": "For a non-trading concern, honorarium paid is:",
@@ -322,8 +310,8 @@ const pyqData = {
           "An Expense",
           "None of these"
         ],
-        "a": "C",
-        "e": "Honorarium paid is an expense."
+        "a": "D",
+        "e": "As per book key: (d)."
       },
       {
         "q": "Entrance fees, unless otherwise stated, is treated as:",
@@ -334,7 +322,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Entrance fee is revenue income."
+        "e": "As per book key: (b)."
       },
       {
         "q": "Not for profit organizations prepare:",
@@ -344,8 +332,8 @@ const pyqData = {
           "Income and Expenditure Account",
           "Revenue Account"
         ],
-        "a": "C",
-        "e": "Not-for-profit prepares Income & Expenditure A/c."
+        "a": "A",
+        "e": "As per book key: (a)."
       },
       {
         "q": "All receipts of capital nature are shown in:",
@@ -355,8 +343,8 @@ const pyqData = {
           "P. & L. A/c",
           "Cash Flow Statement"
         ],
-        "a": "B",
-        "e": "Capital receipts shown in Balance Sheet."
+        "a": "C",
+        "e": "As per book key: (c)."
       },
       {
         "q": "Income and Expenditure Account records:",
@@ -367,7 +355,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Records both cash and credit items."
+        "e": "As per book key: (c)."
       },
       {
         "q": "Which of the following statements is correct?",
@@ -377,8 +365,8 @@ const pyqData = {
           "Receipts and Payments Account is maintained by Non-trading concern whereas Cash Book is maintained by Trading concern",
           "Receipts and Payment Account is prepared before Cash Book"
         ],
-        "a": "C",
-        "e": "Receipts & Payments A/c — non-trading; Cash Book — trading."
+        "a": "D",
+        "e": "As per book key: (d)."
       },
       {
         "q": "Which sequence is correct and appropriate?",
@@ -389,7 +377,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Correct sequence: Cash book → Receipts & Payments → I&E → Balance Sheet."
+        "e": "As per book key: (a)."
       },
       {
         "q": "Donation received for a special purpose:",
@@ -400,7 +388,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Special donations shown separately on liabilities side."
+        "e": "As per book key: (b)."
       },
       {
         "q": "In non-trading concerns, excess of income over expenditure is called:",
@@ -411,90 +399,167 @@ const pyqData = {
           "Deficit"
         ],
         "a": "B",
-        "e": "Excess of income over expenditure is surplus."
+        "e": "As per book key: (b)."
+      },
+      {
+        "q": "The subscriptions for the current year are recorded in:",
+        "o": [
+          "Balance Sheet",
+          "Receipts and Payments A/c",
+          "Income and Expenditure A/c",
+          "Profit & Loss A/c"
+        ],
+        "a": "C",
+        "e": "As per book key: (c)."
+      },
+      {
+        "q": "The basis for the preparation of Income and Expenditure Account is:",
+        "o": [
+          "Ledger",
+          "Profit and Loss A/c",
+          "Trading A/c",
+          "Receipts and Payments A/c"
+        ],
+        "a": "D",
+        "e": "As per book key: (d)."
+      },
+      {
+        "q": "Income and Expenditure Account is related to:",
+        "o": [
+          "Previous year",
+          "Current year",
+          "Next year",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "As per book key: (b)."
+      },
+      {
+        "q": "Prepaid subscriptions for the organisation are a/an:",
+        "o": [
+          "Asset",
+          "Liability",
+          "Income",
+          "All of these"
+        ],
+        "a": "B",
+        "e": "As per book key: (b)."
+      },
+      {
+        "q": "The surplus of Income and Expenditure A/c is added to:",
+        "o": [
+          "Profit",
+          "Liability",
+          "Capital Fund",
+          "Asset"
+        ],
+        "a": "C",
+        "e": "As per book key: (c)."
+      },
+      {
+        "q": "Receipts and Payments A/c is a summary of:",
+        "o": [
+          "Income and Expenditure Account",
+          "Balance Sheet",
+          "Cash Book",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "As per book key: (c)."
+      },
+      {
+        "q": "Sale of old newspapers is:",
+        "o": [
+          "Capital Receipt",
+          "Revenue Receipt",
+          "Asset",
+          "Profit"
+        ],
+        "a": "B",
+        "e": "As per book key: (b)."
+      },
+      {
+        "q": "The excess of assets over liabilities in non-trading concerns is termed as:",
+        "o": [
+          "Capital Fund",
+          "Capital",
+          "Profit",
+          "Net Profit"
+        ],
+        "a": "A",
+        "e": "As per book key: (a)."
+      },
+      {
+        "q": "Which of the following is not an income?",
+        "o": [
+          "Subscription",
+          "Donation",
+          "Sale of Ticket",
+          "Endowment Fund"
+        ],
+        "a": "D",
+        "e": "As per book key: (d)."
+      },
+      {
+        "q": "Income and Expenditure Account records transactions of:",
+        "o": [
+          "Capital nature only",
+          "Revenue nature only",
+          "both 'a' and 'b'",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "As per book key: (b)."
+      },
+      {
+        "q": "Outstanding subscriptions are shown in:",
+        "o": [
+          "Assets side",
+          "Liabilities side",
+          "Receipt side",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "As per book key: (a)."
+      },
+      {
+        "q": "Income and Expenditure Account is prepared by:",
+        "o": [
+          "Company",
+          "Partnership Firm",
+          "NGO",
+          "Insurance Company"
+        ],
+        "a": "C",
+        "e": "As per book key: (c)."
+      },
+      {
+        "q": "Receipts and Payments Account generally indicates:",
+        "o": [
+          "Surplus/Deficit",
+          "Cash balance",
+          "Capital fund",
+          "Net Profit/Loss"
+        ],
+        "a": "A",
+        "e": "As per book key: (a)."
+      },
+      {
+        "q": "Life membership fees are recorded in:",
+        "o": [
+          "Receipts and Payments Account",
+          "Liabilities side of Balance Sheet",
+          "Income and Expenditure Account",
+          "Both (a) and (b)"
+        ],
+        "a": "D",
+        "e": "As per book key: (d)."
       }
     ]
   },
   "ch2": {
     "title": "Ch 2 – Partnership Accounts: Fundamentals",
     "questions": [
-      {
-        "q": "The registration of partnership firm is:",
-        "o": [
-          "Compulsory",
-          "Unnecessary",
-          "Optional",
-          "Both (a) and (b)"
-        ],
-        "a": "C",
-        "e": "Partnership firm registration is optional."
-      },
-      {
-        "q": "Merit of an ideal partnership is:",
-        "o": [
-          "Mutual trust",
-          "Honouring partnership deed",
-          "True and fair A/c",
-          "All of these"
-        ],
-        "a": "D",
-        "e": "All are merits."
-      },
-      {
-        "q": "Which of the following is included in the characteristics of partnership?",
-        "o": [
-          "Share",
-          "Common seal",
-          "Two or more partners",
-          "Limited liability"
-        ],
-        "a": "C",
-        "e": "Two or more partners → characteristic."
-      },
-      {
-        "q": "The minimum members of partners in a partnership should be:",
-        "o": [
-          "10",
-          "2",
-          "50",
-          "40"
-        ],
-        "a": "B",
-        "e": "Minimum 2 partners."
-      },
-      {
-        "q": "The partner who participates in the management of partnership firm is called:",
-        "o": [
-          "Inactive partner",
-          "Active partner",
-          "New partner",
-          "None of these"
-        ],
-        "a": "B",
-        "e": "Active partner."
-      },
-      {
-        "q": "Rights of partner do not include:",
-        "o": [
-          "Right to retire",
-          "Right to profit",
-          "Right to participate in the business",
-          "Right to dissolution"
-        ],
-        "a": "D",
-        "e": "Right to dissolution not included."
-      },
-      {
-        "q": "Which one of the following is not the feature of partnership?",
-        "o": [
-          "Agreement",
-          "Sharing of Profit",
-          "Limited Liability",
-          "Two or more than two persons"
-        ],
-        "a": "C",
-        "e": "Limited liability is not a feature."
-      },
       {
         "q": "Where a partner is entitled to interest on capital contributed by him, such interest will be payable out of:",
         "o": [
@@ -503,8 +568,8 @@ const pyqData = {
           "Both (a) and (b)",
           "None of these"
         ],
-        "a": "A",
-        "e": "Out of profit."
+        "a": "B",
+        "e": "As per book answer key: (b) Out of Capital."
       },
       {
         "q": "Drawing by partners can be:",
@@ -514,8 +579,8 @@ const pyqData = {
           "Both (a) and (b)",
           "None of these"
         ],
-        "a": "C",
-        "e": "Cash or kind."
+        "a": "A",
+        "e": "As per book answer key: (a) in cash."
       },
       {
         "q": "Generally interest on capital is considered as:",
@@ -525,8 +590,8 @@ const pyqData = {
           "Expense",
           "Income"
         ],
-        "a": "A",
-        "e": "Appropriation of profit."
+        "a": "C",
+        "e": "As per book answer key: (c) Expense."
       },
       {
         "q": "Interest on partners' capital is:",
@@ -536,8 +601,8 @@ const pyqData = {
           "A gain",
           "None of these"
         ],
-        "a": "B",
-        "e": "Appropriation."
+        "a": "A",
+        "e": "As per book answer key: (a) An expenditure."
       },
       {
         "q": "Which of the following items are recorded in the profit and loss appropriation account of a partnership firm?",
@@ -547,8 +612,8 @@ const pyqData = {
           "Transfer to reserve",
           "All of these"
         ],
-        "a": "D",
-        "e": "All recorded."
+        "a": "B",
+        "e": "As per book answer key: (b) Salary of partner."
       },
       {
         "q": "Profit & Loss Appropriation Account is prepared to:",
@@ -558,8 +623,8 @@ const pyqData = {
           "Find out Divisible Profit",
           "None of these"
         ],
-        "a": "C",
-        "e": "Divisible profit."
+        "a": "D",
+        "e": "As per book answer key: (d) None of these."
       },
       {
         "q": "Interest on advance given to the firm by a partner is:",
@@ -570,7 +635,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "Charge against profit."
+        "e": "As per book answer key: (c) A charge."
       },
       {
         "q": "When drawings are made at the end of every month of a certain amount, then interest will be calculated on total drawings:",
@@ -581,7 +646,7 @@ const pyqData = {
           "for 1 month"
         ],
         "a": "C",
-        "e": "5½ months."
+        "e": "As per book answer key: (c) for 5½ months."
       },
       {
         "q": "In the absence of partnership deed, partners are entitled to:",
@@ -591,8 +656,8 @@ const pyqData = {
           "Interest on capital",
           "None of these"
         ],
-        "a": "D",
-        "e": "None of these."
+        "a": "C",
+        "e": "As per book answer key: (c) Interest on capital."
       },
       {
         "q": "Interest on partners' drawing for the firm is:",
@@ -602,8 +667,8 @@ const pyqData = {
           "Expense",
           "Depreciation"
         ],
-        "a": "B",
-        "e": "Income for firm."
+        "a": "D",
+        "e": "As per book answer key: (d) Depreciation."
       }
     ]
   },
