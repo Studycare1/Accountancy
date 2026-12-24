@@ -14,7 +14,7 @@ const pyqData = {
           "Partnership Firm"
         ],
         "a": "D",
-        "e": "Partnership firm is a profit-making business organisation."
+        "e": "As per book answer key."
       },
       {
         "q": "The main object of non-profit organisation is:",
@@ -24,8 +24,8 @@ const pyqData = {
           "To prepare Profit & Loss A/c",
           "All the above"
         ],
-        "a": "A",
-        "e": "As per book answer key: (a). (Note: concept-wise (b) is correct.)"
+        "a": "B",
+        "e": "As per book answer key."
       },
       {
         "q": "Non-profit organisations are established for:",
@@ -35,8 +35,8 @@ const pyqData = {
           "Shareholders",
           "Society"
         ],
-        "a": "B",
-        "e": "As per book key: (b)."
+        "a": "D",
+        "e": "As per book answer key."
       },
       {
         "q": "Non-profit organisations provide their services in the area of:",
@@ -46,8 +46,8 @@ const pyqData = {
           "Welfare",
           "All of these"
         ],
-        "a": "B",
-        "e": "As per book key: (b)."
+        "a": "D",
+        "e": "As per book answer key."
       },
       {
         "q": "Which of the following is not a source of income for the non-profit organisations?",
@@ -57,8 +57,8 @@ const pyqData = {
           "Subscription",
           "Grants"
         ],
-        "a": "C",
-        "e": "As per book key: (c)."
+        "a": "B",
+        "e": "As per book answer key."
       },
       {
         "q": "Which of the following is a non-profitable organization?",
@@ -612,8 +612,8 @@ const pyqData = {
           "Oral or written",
           "All of these"
         ],
-        "a": "C",
-        "e": "Agreement can be oral or written."
+        "a": "D",
+        "e": "As per book answer key: (d) All of these."
       },
       {
         "q": "Maximum number of members in partnership under Companies Act, 2013 is:",
@@ -624,7 +624,7 @@ const pyqData = {
           "100"
         ],
         "a": "C",
-        "e": "Maximum 50 partners (Companies Act, 2013)."
+        "e": "Maximum 50 partners."
       },
       {
         "q": "The relation of partner with the firm is that of:",
@@ -646,7 +646,7 @@ const pyqData = {
           "Zero"
         ],
         "a": "B",
-        "e": "Partners have unlimited liability."
+        "e": "Unlimited liability."
       },
       {
         "q": "The registration of partnership firm is:",
@@ -724,6 +724,204 @@ const pyqData = {
         ],
         "a": "C",
         "e": "Limited liability is not a feature."
+      },
+      {
+        "q": "In the absence of Partnership deed, partner:",
+        "o": [
+          "Shall be paid salaries",
+          "Shall not be paid salaries",
+          "Active partners shall be paid salaries",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "As per book key: (b)."
+      },
+      {
+        "q": "In the absence of Partnership deed, partners are not entitled to get:",
+        "o": [
+          "salaries",
+          "commission",
+          "interest on capital",
+          "All of these"
+        ],
+        "a": "D",
+        "e": "As per book key: (d)."
+      },
+      {
+        "q": "In the absence of any Partnership Agreement, the profits or losses of the firm are divided in:",
+        "o": [
+          "Equally",
+          "In Capital Ratio",
+          "In Different proportions",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "As per book key: (a)."
+      },
+      {
+        "q": "Partners who have advanced loan to the firm receive interest:",
+        "o": [
+          "6%",
+          "4%",
+          "8%",
+          "10%"
+        ],
+        "a": "A",
+        "e": "As per book key: (a)."
+      },
+      {
+        "q": "Partnership deed may be:",
+        "o": [
+          "Written",
+          "Verbal",
+          "Both (a) and (b)",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "As per book key: (c)."
+      },
+      {
+        "q": "Content of partnership deed includes:",
+        "o": [
+          "Name of the firm",
+          "Name of the business",
+          "Address of the business",
+          "All of these"
+        ],
+        "a": "D",
+        "e": "As per book key: (d)."
+      },
+      {
+        "q": "Partnership Deed is also called .........:",
+        "o": [
+          "Prospectus",
+          "Articles of Association",
+          "Principles of Partnership",
+          "Articles of Partnership"
+        ],
+        "a": "D",
+        "e": "As per book key: (d)."
+      },
+      {
+        "q": "In the absence of partnership deed, the profit or loss will be distributed among the partners in the ratio of:",
+        "o": [
+          "1:1",
+          "2:1",
+          "1:2",
+          "1:3"
+        ],
+        "a": "A",
+        "e": "As per book key: (a)."
+      },
+      {
+        "q": "Where a partner is entitled to interest on capital contributed by him, such interest will be payable out of:",
+        "o": [
+          "Out of Profit",
+          "Out of Capital",
+          "Both (a) and (b)",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "As per book key: (a)."
+      },
+      {
+        "q": "Drawing by partners can be:",
+        "o": [
+          "in cash",
+          "in kind",
+          "Both (a) and (b)",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "As per book key: (c)."
+      },
+      {
+        "q": "Generally interest on capital is considered as:",
+        "o": [
+          "Appropriation of profit",
+          "An asset",
+          "Expense",
+          "Income"
+        ],
+        "a": "A",
+        "e": "As per book key: (a)."
+      },
+      {
+        "q": "Interest on partners' capital is:",
+        "o": [
+          "An expenditure",
+          "An appropriation",
+          "A gain",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "As per book key: (b)."
+      },
+      {
+        "q": "Which of the following items are recorded in the profit and loss appropriation account of a partnership firm?",
+        "o": [
+          "Interest on capital",
+          "Salary of partner",
+          "Transfer to reserve",
+          "All of these"
+        ],
+        "a": "D",
+        "e": "As per book key: (d)."
+      },
+      {
+        "q": "Profit & Loss Appropriation Account is prepared to:",
+        "o": [
+          "Create Reserve Fund",
+          "Find out Net Profit",
+          "Find out Divisible Profit",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "As per book key: (c)."
+      },
+      {
+        "q": "Interest on advance given to the firm by a partner is:",
+        "o": [
+          "An appropriation",
+          "A gain",
+          "A charge",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "As per book key: (c)."
+      },
+      {
+        "q": "When drawings are made at the end of every month of a certain amount, then interest will be calculated on total drawings:",
+        "o": [
+          "for 6½ months",
+          "for 6 months",
+          "for 5½ months",
+          "for 1 month"
+        ],
+        "a": "C",
+        "e": "As per book key: (c)."
+      },
+      {
+        "q": "In the absence of partnership deed, partners are entitled to:",
+        "o": [
+          "Salary",
+          "Profit share in capital ratio",
+          "Interest on capital",
+          "None of these"
+        ],
+        "a": "D",
+        "e": "As per book key: (d)."
+      },
+      {
+        "q": "Interest on partners' drawing for the firm is:",
+        "o": [
+          "Loss",
+          "Income",
+          "Expense",
+          "Depreciation"
+        ],
+        "a": "B",
+        "e": "As per book key: (b)."
       }
     ]
   },
