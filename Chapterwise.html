@@ -6433,6 +6433,12 @@ window.autoInitDailyQuiz = function() {
       for (const chKey in pyqData) {
         const ch = pyqData[chKey];
         if (!ch) continue;
+        if (Array.isArray(ch.questions)) {
+          ch.questions.forEach((q, idx) => {
+            if (!q || !q.q || !Array.isArray(q.o) || q.o.length === 0) return;
+            allPyq.push({ q: q.q, o: q.o, a: q.a, e: q.e || '', _chKey: chKey, _chTitle: ch.title || chKey, _sec: 'sectionA', _idx: idx });
+          });
+        }
         ['sectionA','sectionB','sectionC'].forEach(sec => {
           if (ch[sec] && Array.isArray(ch[sec].questions)) {
             ch[sec].questions.forEach((q, idx) => {
