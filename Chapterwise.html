@@ -5398,6 +5398,18 @@ function startMockTest() {
     });
   }
   
+  // Fallback: flat ch.questions (Accountancy data structure)
+  if (pyqAll.length === 0) {
+    for (const chKey in pyqData) {
+      const ch = pyqData[chKey];
+      if (Array.isArray(ch.questions)) {
+        ch.questions.forEach((q, idx) => {
+          pyqAll.push({ ...q, _chKey: chKey, _chTitle: ch.title, _sec: 'sectionA', _idx: idx, _fromAI: false });
+        });
+      }
+    }
+  }
+
   // Gather all AI questions
   const aiAll = [];
   if (typeof aiData !== 'undefined') {
