@@ -3323,11 +3323,21 @@ function renderChaptersList() {
   listContainer.innerHTML = html;
 }
 
-function getSectionQuestions(tab) {
-  if (tab === 'ai') return (typeof aiData !== 'undefined' && aiData[currentChapter] && aiData[currentChapter].questions) ? aiData[currentChapter].questions : [];
-  const ch = pyqData[currentChapter];
-  return (ch && ch[tab] && ch[tab].questions) ? ch[tab].questions : [];
+function getSectionQuestions(a, b) {
+  var ch, tab;
+  if (b === undefined) {
+    ch = (typeof pyqData !== 'undefined' && currentChapter) ? pyqData[currentChapter] : null;
+    tab = a;
+  } else { ch = a; tab = b; }
+  if (tab === 'ai') {
+    return (typeof aiData !== 'undefined' && aiData[currentChapter] && aiData[currentChapter].questions) || [];
+  }
+  if (!ch) return [];
+  if (ch[tab] && ch[tab].questions) return ch[tab].questions;
+  if (tab === 'sectionA' && Array.isArray(ch.questions)) return ch.questions;
+  return [];
 }
+function getSectionCount(ch, tab) { return getSectionQuestions(ch, tab).length; }
 
 function getTabLabel(tab) {
   if (tab === 'ai') return 'AI Questions';
@@ -8885,7 +8895,7 @@ document.addEventListener('DOMContentLoaded', () => {
       for (var k in pyqData) {
         var ch = pyqData[k];
         ['sectionA','sectionB','sectionC','sectionD'].forEach(function(sec){
-          if (ch[sec] && ch[sec].questions) pyqCount += ch[sec].questions.length;
+          if (ch[sec] && ch[sec].questions) pyqCount += ch[sec].questions.length; else if (sec === 'sectionA' && Array.isArray(ch.questions)) pyqCount += ch.questions.length;
         });
       }
     }
