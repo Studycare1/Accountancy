@@ -3329,6 +3329,7 @@ function getSectionQuestions(a, b) {
     ch = (typeof pyqData !== 'undefined' && currentChapter) ? pyqData[currentChapter] : null;
     tab = a;
   } else { ch = a; tab = b; }
+  if (window._customQuiz && tab === 'sectionA') return window._customQuiz.questions || [];
   if (tab === 'ai') {
     return (typeof aiData !== 'undefined' && aiData[currentChapter] && aiData[currentChapter].questions) || [];
   }
