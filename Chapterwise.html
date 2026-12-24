@@ -2756,9 +2756,9 @@ tailwind.config = {
     <span>PYQ till 2026</span>
   </h1>
   <div class="hero-stats">
-    <div class="hero-stat"><div class="val">15</div><div class="lbl">Chapters</div></div>
-    <div class="hero-stat"><div class="val">560</div><div class="lbl">PYQ Qs</div></div>
-    <div class="hero-stat"><div class="val">1550</div><div class="lbl">AI Qs</div></div>
+    <div class="hero-stat"><div class="val" id="stat-chapters">16</div><div class="lbl">Chapters</div></div>
+    <div class="hero-stat"><div class="val" id="stat-pyq">393</div><div class="lbl">PYQ Qs</div></div>
+    <div class="hero-stat"><div class="val" id="stat-ai">50</div><div class="lbl">AI Qs</div></div>
   </div>
 
 </div>
@@ -8889,3 +8889,36 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </body>
 </html>
+<script>
+// Dynamic hero stats — always sync with pyqData/aiData
+(function() {
+  function updateHeroStats() {
+    if (typeof pyqData === 'undefined') return;
+    var chCount = Object.keys(pyqData).length;
+    var pyqTotal = 0;
+    for (var k in pyqData) {
+      var ch = pyqData[k];
+      if (Array.isArray(ch.questions)) pyqTotal += ch.questions.length;
+      if (ch.sectionA && ch.sectionA.questions) pyqTotal += ch.sectionA.questions.length;
+      if (ch.sectionB && ch.sectionB.questions) pyqTotal += ch.sectionB.questions.length;
+      if (ch.sectionC && ch.sectionC.questions) pyqTotal += ch.sectionC.questions.length;
+    }
+    var aiTotal = 0;
+    if (typeof aiData !== 'undefined') {
+      for (var k2 in aiData) {
+        if (aiData[k2] && Array.isArray(aiData[k2].questions)) aiTotal += aiData[k2].questions.length;
+      }
+    }
+    var elC = document.getElementById('stat-chapters');
+    var elP = document.getElementById('stat-pyq');
+    var elA = document.getElementById('stat-ai');
+    if (elC) elC.textContent = chCount;
+    if (elP) elP.textContent = pyqTotal;
+    if (elA) elA.textContent = aiTotal;
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', updateHeroStats);
+  else updateHeroStats();
+  setTimeout(updateHeroStats, 800);
+  setTimeout(updateHeroStats, 2000);
+})();
+</script>
