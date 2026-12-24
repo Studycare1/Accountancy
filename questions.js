@@ -3,7 +3,7 @@
 
 const pyqData = {
   "ch1": {
-    "title": "Ch 1 – Not-for-Profit Organisations",
+    "title": "Ch 1 – Accounting for Not-for-Profit Organisations",
     "questions": [
       {
         "q": "Which of the following is not a not-for-profit organisation?",
@@ -558,158 +558,395 @@ const pyqData = {
     ]
   },
   "ch2": {
-    "title": "Ch 2 – Partnership Accounts: Fundamentals",
+    "title": "Ch 2 – Accounting for Partnership Firms: Fundamentals",
     "questions": [
       {
-        "q": "Where a partner is entitled to interest on capital contributed by him, such interest will be payable out of:",
+        "q": "In which year did the Partnership Act come into force?",
         "o": [
-          "Out of Profit",
-          "Out of Capital",
-          "Both (a) and (b)",
+          "1932",
+          "1956",
+          "1947",
+          "2013"
+        ],
+        "a": "A",
+        "e": "Indian Partnership Act, 1932."
+      },
+      {
+        "q": "In Partnership, preparation of Partnership agreement is:",
+        "o": [
+          "Compulsory",
+          "Voluntary",
+          "Optional",
           "None of these"
         ],
         "a": "B",
-        "e": "As per book answer key: (b) Out of Capital."
+        "e": "Partnership agreement is voluntary."
       },
       {
-        "q": "Drawing by partners can be:",
+        "q": "To become a Partner it is essential to be:",
         "o": [
-          "in cash",
-          "in kind",
+          "Adult",
+          "Minor",
           "Both (a) and (b)",
           "None of these"
         ],
         "a": "A",
-        "e": "As per book answer key: (a) in cash."
+        "e": "Partner must be an adult."
       },
       {
-        "q": "Generally interest on capital is considered as:",
+        "q": "Features of a partnership firm are:",
         "o": [
-          "Appropriation of profit",
-          "An asset",
-          "Expense",
-          "Income"
-        ],
-        "a": "C",
-        "e": "As per book answer key: (c) Expense."
-      },
-      {
-        "q": "Interest on partners' capital is:",
-        "o": [
-          "An expenditure",
-          "An appropriation",
-          "A gain",
-          "None of these"
-        ],
-        "a": "A",
-        "e": "As per book answer key: (a) An expenditure."
-      },
-      {
-        "q": "Which of the following items are recorded in the profit and loss appropriation account of a partnership firm?",
-        "o": [
-          "Interest on capital",
-          "Salary of partner",
-          "Transfer to reserve",
+          "Two or more persons",
+          "Business carried on by all or by any of them acting for all",
+          "Sharing profit and loss in the determined ratio",
           "All of these"
         ],
+        "a": "D",
+        "e": "All are features of partnership."
+      },
+      {
+        "q": "Partnership agreement can be:",
+        "o": [
+          "Oral",
+          "Written",
+          "Oral or written",
+          "All of these"
+        ],
+        "a": "C",
+        "e": "Agreement can be oral or written."
+      },
+      {
+        "q": "Maximum number of members in partnership under Companies Act, 2013 is:",
+        "o": [
+          "10",
+          "20",
+          "50",
+          "100"
+        ],
+        "a": "C",
+        "e": "Maximum 50 partners (Companies Act, 2013)."
+      },
+      {
+        "q": "The relation of partner with the firm is that of:",
+        "o": [
+          "An owner",
+          "An Agent",
+          "An owner and an agent",
+          "Manager"
+        ],
+        "a": "C",
+        "e": "Partner is both owner and agent."
+      },
+      {
+        "q": "In the Partnership firm, Liabilities of partners is:",
+        "o": [
+          "Limited",
+          "Unlimited",
+          "Proportional",
+          "Zero"
+        ],
         "a": "B",
-        "e": "As per book answer key: (b) Salary of partner."
+        "e": "Partners have unlimited liability."
       },
       {
-        "q": "Profit & Loss Appropriation Account is prepared to:",
+        "q": "The registration of partnership firm is:",
         "o": [
-          "Create Reserve Fund",
-          "Find out Net Profit",
-          "Find out Divisible Profit",
-          "None of these"
+          "Compulsory",
+          "Unnecessary",
+          "Optional",
+          "Both (a) and (b)"
+        ],
+        "a": "C",
+        "e": "Registration is optional."
+      },
+      {
+        "q": "Merit of an ideal partnership is:",
+        "o": [
+          "Mutual trust",
+          "Honouring partnership deed",
+          "True and fair A/c",
+          "All of these"
         ],
         "a": "D",
-        "e": "As per book answer key: (d) None of these."
+        "e": "All are merits."
       },
       {
-        "q": "Interest on advance given to the firm by a partner is:",
+        "q": "Which of the following is included in the characteristics of partnership?",
         "o": [
-          "An appropriation",
-          "A gain",
-          "A charge",
+          "Share",
+          "Common seal",
+          "Two or more partners",
+          "Limited liability"
+        ],
+        "a": "C",
+        "e": "Two or more partners."
+      },
+      {
+        "q": "The minimum members of partners in a partnership should be:",
+        "o": [
+          "10",
+          "2",
+          "50",
+          "40"
+        ],
+        "a": "B",
+        "e": "Minimum 2 partners."
+      },
+      {
+        "q": "The partner who participates in the management of partnership firm is called:",
+        "o": [
+          "Inactive partner",
+          "Active partner",
+          "New partner",
           "None of these"
         ],
-        "a": "C",
-        "e": "As per book answer key: (c) A charge."
+        "a": "B",
+        "e": "Active partner."
       },
       {
-        "q": "When drawings are made at the end of every month of a certain amount, then interest will be calculated on total drawings:",
+        "q": "Rights of partner do not include:",
         "o": [
-          "for 6½ months",
-          "for 6 months",
-          "for 5½ months",
-          "for 1 month"
-        ],
-        "a": "C",
-        "e": "As per book answer key: (c) for 5½ months."
-      },
-      {
-        "q": "In the absence of partnership deed, partners are entitled to:",
-        "o": [
-          "Salary",
-          "Profit share in capital ratio",
-          "Interest on capital",
-          "None of these"
-        ],
-        "a": "C",
-        "e": "As per book answer key: (c) Interest on capital."
-      },
-      {
-        "q": "Interest on partners' drawing for the firm is:",
-        "o": [
-          "Loss",
-          "Income",
-          "Expense",
-          "Depreciation"
+          "Right to retire",
+          "Right to profit",
+          "Right to participate in the business",
+          "Right to dissolution"
         ],
         "a": "D",
-        "e": "As per book answer key: (d) Depreciation."
+        "e": "Right to dissolution not included."
+      },
+      {
+        "q": "Which one of the following is not the feature of partnership?",
+        "o": [
+          "Agreement",
+          "Sharing of Profit",
+          "Limited Liability",
+          "Two or more than two persons"
+        ],
+        "a": "C",
+        "e": "Limited liability is not a feature."
       }
     ]
   },
   "ch3": {
-    "title": "Ch 3 – Retirement/Death of a Partner",
-    "questions": []
+    "title": "Ch 3 – Goodwill",
+    "questions": [
+      {
+        "q": "Which of the following is a nature of goodwill?",
+        "o": [
+          "Rat goodwill",
+          "Cat goodwill",
+          "Dog goodwill",
+          "All of these"
+        ],
+        "a": "D",
+        "e": "All are natures of goodwill."
+      },
+      {
+        "q": "Factors that affect goodwill are:",
+        "o": [
+          "Favourable Location",
+          "Capital required",
+          "Efficiency of Management",
+          "All of these"
+        ],
+        "a": "D",
+        "e": "All affect goodwill."
+      },
+      {
+        "q": "Goodwill is a:",
+        "o": [
+          "Fixed Asset",
+          "Invisible Asset",
+          "Both 'a' and 'b'",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "Goodwill is a fixed and invisible asset."
+      },
+      {
+        "q": "The monetary value of reputation of the business is called:",
+        "o": [
+          "Goodwill",
+          "Super Profit",
+          "Surplus",
+          "Abnormal Profit"
+        ],
+        "a": "A",
+        "e": "Goodwill = monetary value of reputation."
+      },
+      {
+        "q": "Goodwill is a:",
+        "o": [
+          "Reputation",
+          "Name",
+          "Fame",
+          "All of these"
+        ],
+        "a": "D",
+        "e": "All are synonyms/related to goodwill."
+      },
+      {
+        "q": "Type(s) of Goodwill is/are:",
+        "o": [
+          "Rat goodwill",
+          "Cat goodwill",
+          "Elephant goodwill",
+          "Both (a) and (b)"
+        ],
+        "a": "D",
+        "e": "Types include purchased and self-generated."
+      },
+      {
+        "q": "Goodwill is a/an:",
+        "o": [
+          "Tangible Asset",
+          "Intangible Asset",
+          "Current Asset",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Goodwill is intangible asset."
+      },
+      {
+        "q": "Under Super Profit basis, goodwill is calculated by:",
+        "o": [
+          "Purchase Year × Average Profit",
+          "Purchase Year × Super Profit",
+          "Purchase Year ÷ Average Profit",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Goodwill = Super Profit × Purchase Year."
+      },
+      {
+        "q": "What do you understand by Super Profit?",
+        "o": [
+          "Total Profit ÷ No. of Years",
+          "Average Profit − Normal Profit",
+          "Weighted Profit ÷ No. of Years",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Super Profit = Average Profit − Normal Profit."
+      },
+      {
+        "q": "Which of the following is not a method of valuation of Goodwill?",
+        "o": [
+          "Revaluation method",
+          "Average profit method",
+          "Super profit method",
+          "Capitalisation method"
+        ],
+        "a": "A",
+        "e": "Revaluation method is not a goodwill valuation method."
+      },
+      {
+        "q": "Profits of the last three years were ₹6,000, ₹13,000 and ₹8,000 respectively. Goodwill at two years' purchase of the average net profit will be:",
+        "o": [
+          "₹81,000",
+          "₹27,000",
+          "₹9,000",
+          "₹18,000"
+        ],
+        "a": "D",
+        "e": "Average = 9000; ×2 = ₹18,000."
+      },
+      {
+        "q": "Super profit is:",
+        "o": [
+          "Actual average profit − Normal profit",
+          "Profit − Loss",
+          "Loss − Profit",
+          "Normal profit − Average profit"
+        ],
+        "a": "A",
+        "e": "Super profit = Avg profit − Normal profit."
+      },
+      {
+        "q": "The excess of actual profit over the normal profit is called:",
+        "o": [
+          "Abnormal Profit",
+          "Super Profit",
+          "Fixed Profit",
+          "Capital Profit"
+        ],
+        "a": "B",
+        "e": "Super Profit."
+      },
+      {
+        "q": "The popular method(s) of calculating goodwill is/are:",
+        "o": [
+          "Average Profit Method",
+          "Super Profit Method",
+          "Capitalisation of Profit Method",
+          "All of these"
+        ],
+        "a": "D",
+        "e": "All are methods."
+      },
+      {
+        "q": "The excess of average profit over the normal profit is called:",
+        "o": [
+          "Super-profit",
+          "Fixed profit",
+          "Abnormal profit",
+          "Normal profit"
+        ],
+        "a": "A",
+        "e": "Super-profit."
+      }
+    ]
   },
   "ch4": {
-    "title": "Ch 4 – Dissolution of Partnership Firm",
+    "title": "Ch 4 – Reconstitution of Partnership: Change in Profit-Sharing Ratio",
     "questions": []
   },
   "ch5": {
-    "title": "Ch 5 – Company Accounts: Share Capital",
+    "title": "Ch 5 – Reconstitution of Partnership: Admission of a Partner",
     "questions": []
   },
   "ch6": {
-    "title": "Ch 6 – Company Accounts: Debentures",
+    "title": "Ch 6 – Reconstitution of Partnership: Retirement of a Partner",
     "questions": []
   },
   "ch7": {
-    "title": "Ch 7 – Financial Statements of Companies",
+    "title": "Ch 7 – Reconstitution of Partnership: Death of a Partner",
     "questions": []
   },
   "ch8": {
-    "title": "Ch 8 – Analysis of Financial Statements",
+    "title": "Ch 8 – Dissolution of a Partnership Firm",
     "questions": []
   },
   "ch9": {
-    "title": "Ch 9 – Accounting Ratios",
+    "title": "Ch 9 – Accounting for Share Capital",
     "questions": []
   },
   "ch10": {
-    "title": "Ch 10 – Cash Flow Statement",
+    "title": "Ch 10 – Accounting for Issue of Debentures",
     "questions": []
   },
   "ch11": {
-    "title": "Ch 11 – Not-for-Profit Organisations (Advanced)",
+    "title": "Ch 11 – Accounting for Redemption of Debentures",
     "questions": []
   },
   "ch12": {
-    "title": "Ch 12 – Computerised Accounting System",
+    "title": "Ch 12 – Financial Statements of a Company",
+    "questions": []
+  },
+  "ch13": {
+    "title": "Ch 13 – Financial Analysis",
+    "questions": []
+  },
+  "ch14": {
+    "title": "Ch 14 – Tools & Techniques of Financial Analysis",
+    "questions": []
+  },
+  "ch15": {
+    "title": "Ch 15 – Accounting Ratios",
+    "questions": []
+  },
+  "ch16": {
+    "title": "Ch 16 – Cash Flow Statement",
     "questions": []
   }
 };
