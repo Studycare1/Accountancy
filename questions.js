@@ -580,7 +580,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "Partnership agreement is voluntary."
+        "e": "Voluntary."
       },
       {
         "q": "To become a Partner it is essential to be:",
@@ -591,7 +591,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "Partner must be an adult."
+        "e": "Adult."
       },
       {
         "q": "Features of a partnership firm are:",
@@ -602,7 +602,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "All are features of partnership."
+        "e": "All features."
       },
       {
         "q": "Partnership agreement can be:",
@@ -613,7 +613,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "As per book answer key: (d) All of these."
+        "e": "Book key: (d)."
       },
       {
         "q": "Maximum number of members in partnership under Companies Act, 2013 is:",
@@ -624,7 +624,7 @@ const pyqData = {
           "100"
         ],
         "a": "C",
-        "e": "Maximum 50 partners."
+        "e": "Maximum 50."
       },
       {
         "q": "The relation of partner with the firm is that of:",
@@ -635,7 +635,7 @@ const pyqData = {
           "Manager"
         ],
         "a": "C",
-        "e": "Partner is both owner and agent."
+        "e": "Owner and agent."
       },
       {
         "q": "In the Partnership firm, Liabilities of partners is:",
@@ -646,7 +646,7 @@ const pyqData = {
           "Zero"
         ],
         "a": "B",
-        "e": "Unlimited liability."
+        "e": "Unlimited."
       },
       {
         "q": "The registration of partnership firm is:",
@@ -657,7 +657,7 @@ const pyqData = {
           "Both (a) and (b)"
         ],
         "a": "C",
-        "e": "Registration is optional."
+        "e": "Optional."
       },
       {
         "q": "Merit of an ideal partnership is:",
@@ -668,7 +668,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "All are merits."
+        "e": "All."
       },
       {
         "q": "Which of the following is included in the characteristics of partnership?",
@@ -690,7 +690,7 @@ const pyqData = {
           "40"
         ],
         "a": "B",
-        "e": "Minimum 2 partners."
+        "e": "Minimum 2."
       },
       {
         "q": "The partner who participates in the management of partnership firm is called:",
@@ -723,7 +723,7 @@ const pyqData = {
           "Two or more than two persons"
         ],
         "a": "C",
-        "e": "Limited liability is not a feature."
+        "e": "Limited liability not a feature."
       },
       {
         "q": "In the absence of Partnership deed, partner:",
@@ -734,7 +734,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "As per book key: (b)."
+        "e": "Book key: (b)."
       },
       {
         "q": "In the absence of Partnership deed, partners are not entitled to get:",
@@ -745,7 +745,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "As per book key: (d)."
+        "e": "Book key: (d)."
       },
       {
         "q": "In the absence of any Partnership Agreement, the profits or losses of the firm are divided in:",
@@ -756,7 +756,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "As per book key: (a)."
+        "e": "Book key: (a)."
       },
       {
         "q": "Partners who have advanced loan to the firm receive interest:",
@@ -767,7 +767,7 @@ const pyqData = {
           "10%"
         ],
         "a": "A",
-        "e": "As per book key: (a)."
+        "e": "Book key: (a)."
       },
       {
         "q": "Partnership deed may be:",
@@ -778,7 +778,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "As per book key: (c)."
+        "e": "Book key: (c)."
       },
       {
         "q": "Content of partnership deed includes:",
@@ -789,7 +789,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "As per book key: (d)."
+        "e": "Book key: (d)."
       },
       {
         "q": "Partnership Deed is also called .........:",
@@ -800,7 +800,7 @@ const pyqData = {
           "Articles of Partnership"
         ],
         "a": "D",
-        "e": "As per book key: (d)."
+        "e": "Book key: (d)."
       },
       {
         "q": "In the absence of partnership deed, the profit or loss will be distributed among the partners in the ratio of:",
@@ -811,7 +811,7 @@ const pyqData = {
           "1:3"
         ],
         "a": "A",
-        "e": "As per book key: (a)."
+        "e": "Book key: (a)."
       },
       {
         "q": "Where a partner is entitled to interest on capital contributed by him, such interest will be payable out of:",
@@ -822,7 +822,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "A",
-        "e": "As per book key: (a)."
+        "e": "Book key: (a)."
       },
       {
         "q": "Drawing by partners can be:",
@@ -833,7 +833,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "As per book key: (c)."
+        "e": "Book key: (c)."
       },
       {
         "q": "Generally interest on capital is considered as:",
@@ -844,7 +844,7 @@ const pyqData = {
           "Income"
         ],
         "a": "A",
-        "e": "As per book key: (a)."
+        "e": "Book key: (a)."
       },
       {
         "q": "Interest on partners' capital is:",
@@ -855,7 +855,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "B",
-        "e": "As per book key: (b)."
+        "e": "Book key: (b)."
       },
       {
         "q": "Which of the following items are recorded in the profit and loss appropriation account of a partnership firm?",
@@ -866,7 +866,7 @@ const pyqData = {
           "All of these"
         ],
         "a": "D",
-        "e": "As per book key: (d)."
+        "e": "Book key: (d)."
       },
       {
         "q": "Profit & Loss Appropriation Account is prepared to:",
@@ -877,7 +877,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "As per book key: (c)."
+        "e": "Book key: (c)."
       },
       {
         "q": "Interest on advance given to the firm by a partner is:",
@@ -888,7 +888,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "C",
-        "e": "As per book key: (c)."
+        "e": "Book key: (c)."
       },
       {
         "q": "When drawings are made at the end of every month of a certain amount, then interest will be calculated on total drawings:",
@@ -899,7 +899,7 @@ const pyqData = {
           "for 1 month"
         ],
         "a": "C",
-        "e": "As per book key: (c)."
+        "e": "Book key: (c)."
       },
       {
         "q": "In the absence of partnership deed, partners are entitled to:",
@@ -910,7 +910,7 @@ const pyqData = {
           "None of these"
         ],
         "a": "D",
-        "e": "As per book key: (d)."
+        "e": "Book key: (d)."
       },
       {
         "q": "Interest on partners' drawing for the firm is:",
@@ -921,7 +921,7 @@ const pyqData = {
           "Depreciation"
         ],
         "a": "B",
-        "e": "As per book key: (b)."
+        "e": "Book key: (b)."
       }
     ]
   },
@@ -1097,15 +1097,634 @@ const pyqData = {
   },
   "ch4": {
     "title": "Ch 4 – Reconstitution of Partnership: Change in Profit-Sharing Ratio",
-    "questions": []
+    "questions": [
+      {
+        "q": "Reconstitution of Partnership is:",
+        "o": [
+          "Necessary",
+          "Unnecessary",
+          "Situational",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "Book key: (c)."
+      },
+      {
+        "q": "Change in the partnership agreement results in:",
+        "o": [
+          "Reconstitution of Firm",
+          "Dissolution of Firm",
+          "Amalgamation of Firm",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "Change in profit sharing ratio of existing partners results in:",
+        "o": [
+          "Revaluation of Firm",
+          "Reconstitution of Firm",
+          "Dissolution of Firm",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "When a partner's share of profit increases, it results in:",
+        "o": [
+          "Loss to the existing partners",
+          "Gain to the existing partners",
+          "Neither gain nor loss",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "The ratio in which one or more partners surrender some part of their old share in favour of one or more other partners is called:",
+        "o": [
+          "New Ratio",
+          "Old Ratio",
+          "Gaining Ratio",
+          "Sacrificing Ratio"
+        ],
+        "a": "D",
+        "e": "Book key: (d)."
+      },
+      {
+        "q": "Formula of Sacrificing Ratio is:",
+        "o": [
+          "Old Ratio – New Ratio",
+          "New Ratio – Old Ratio",
+          "Old Ratio + New Ratio",
+          "New Ratio + New Ratio"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "Gaining Ratio is:",
+        "o": [
+          "Old Ratio – New Ratio",
+          "New Ratio – Old Ratio",
+          "Old Ratio + New Ratio",
+          "New Ratio + New Ratio"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "The ratio in which one or more partners acquire some part of profit share of the other partner(s) is called:",
+        "o": [
+          "Sacrificing Ratio",
+          "Gaining Ratio",
+          "Old Ratio",
+          "New Ratio"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "The balance of Revaluation Account is transferred to:",
+        "o": [
+          "Old partners' capital accounts",
+          "New partner's capital account",
+          "Revaluation Account",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "Excess of the credit side over the debit side in Revaluation Account is:",
+        "o": [
+          "Profit",
+          "Loss",
+          "Receipt",
+          "Expense"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "A, B and C are partners in a firm. If D is admitted as a new partner:",
+        "o": [
+          "Old firm is dissolved",
+          "Old partnership is reconstituted",
+          "Old firm and old partnership are dissolved",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "General Reserve Account always shows:",
+        "o": [
+          "Debit Balance",
+          "Credit Balance",
+          "Both (a) and (b)",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "Book key: (c)."
+      },
+      {
+        "q": "The balance of Revaluation Account is transferred to:",
+        "o": [
+          "Old Partners' Capital A/c",
+          "New Partner's Capital A/c",
+          "Revaluation A/c",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "The amount of general reserve is transferred to all partners' capital accounts in which ratio?",
+        "o": [
+          "New Profit and Loss Sharing Ratio",
+          "Old Profit and Loss Sharing Ratio",
+          "Capital Ratio",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "Book key: (c)."
+      }
+    ]
   },
   "ch5": {
     "title": "Ch 5 – Reconstitution of Partnership: Admission of a Partner",
-    "questions": []
+    "questions": [
+      {
+        "q": "A new partner is admitted for:",
+        "o": [
+          "Profit",
+          "Capital",
+          "Both (a) and (b)",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "At the time of admission of a partner, a new partner:",
+        "o": [
+          "Is admitted",
+          "Can be retired",
+          "Cannot be admitted",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "Revaluation of assets and liabilities is done at the time of admission of a partner because:",
+        "o": [
+          "Assets and liabilities are revalued",
+          "Old partners' capital accounts are adjusted",
+          "Both (a) and (b)",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "The ratio in which old partners sacrifice their share in favour of new partner is called:",
+        "o": [
+          "Gaining Ratio",
+          "Old Ratio",
+          "Sacrificing Ratio",
+          "New Ratio"
+        ],
+        "a": "C",
+        "e": "Book key: (c)."
+      },
+      {
+        "q": "Sacrificing ratio is calculated as:",
+        "o": [
+          "Old Ratio – New Ratio",
+          "New Ratio – Old Ratio",
+          "Old Ratio + New Ratio",
+          "New Ratio + New Ratio"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "At the time of admission of a new partner, goodwill is brought in by new partner in:",
+        "o": [
+          "Cash",
+          "Kind",
+          "Both (a) and (b)",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "When goodwill is brought in cash by new partner, it is credited to:",
+        "o": [
+          "New partner's capital",
+          "Old partners' capital",
+          "Revaluation A/c",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "Book key: (c)."
+      },
+      {
+        "q": "At the time of admission of a partner, if goodwill is brought in cash and is not retained in business, it is distributed among old partners in:",
+        "o": [
+          "Old Ratio",
+          "New Ratio",
+          "Gaining Ratio",
+          "Sacrificing Ratio"
+        ],
+        "a": "C",
+        "e": "Book key: (c)."
+      },
+      {
+        "q": "At the time of admission of a partner, amount of goodwill is brought in cash by the new partner and the amount is retained in business. It is credited to:",
+        "o": [
+          "Old Partners' Capital A/c",
+          "New Partner's Capital A/c",
+          "Goodwill A/c",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "A and B are partners sharing profit and loss in the ratio of 3:2. C is admitted for 1/5th share. The sacrificing ratio of A and B will be:",
+        "o": [
+          "3:2",
+          "2:3",
+          "1:1",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "A, B and C are partners sharing profits and losses in the ratio of 4:3:2. D is admitted for 1/10th share in the ratio of 4:3:2:1. The sacrificing ratio of A and B will be:",
+        "o": [
+          "3:2",
+          "4:3",
+          "1:1",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "A and B are partners in a firm. C is admitted for 1/4th share. The sacrificing ratio of A and B will be:",
+        "o": [
+          "3:2",
+          "4:1",
+          "1:1",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "Book key: (c)."
+      },
+      {
+        "q": "If A, B and C are three partners sharing profits and loss in the ratio of 4:3:2. D is admitted for 1/10th share in the ratio of 4:3:2:1. The new profit sharing ratio will be:",
+        "o": [
+          "7:7:4",
+          "5:3:2:1",
+          "6:3:2:1",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "Book key: (c)."
+      },
+      {
+        "q": "A, B and C are equal partners. D is admitted for 1/4th share. The sacrificing ratio of A, B and C will be:",
+        "o": [
+          "3:2:1",
+          "4:3:2",
+          "1:1:1",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "Book key: (c)."
+      },
+      {
+        "q": "A and B are partners sharing profit and loss in the ratio of 3:2. C is admitted for 1/4th share. The sacrificing ratio of A and B will be:",
+        "o": [
+          "3:2",
+          "5:3",
+          "3:1",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "Profit and loss sharing ratio of receiving partner is:",
+        "o": [
+          "Decreases",
+          "Increases",
+          "Both (a) and (c)",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "Book key: (c)."
+      },
+      {
+        "q": "Premium for goodwill is:",
+        "o": [
+          "Share of profit",
+          "Share of loss",
+          "Extra amount paid by new partner for share in profit",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "Premium for goodwill brought in cash by new partner is credited to:",
+        "o": [
+          "Old Partners' Capital A/c",
+          "New Partner's Capital A/c",
+          "Goodwill A/c",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "When the new partner is unable to bring his share of goodwill in cash, it is debited to:",
+        "o": [
+          "Old Partners' Capital A/c",
+          "New Partner's Capital A/c",
+          "Goodwill A/c",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "Book key: (c)."
+      },
+      {
+        "q": "Goodwill is distributed among old partners in:",
+        "o": [
+          "Gaining Ratio",
+          "Sacrificing Ratio",
+          "New Ratio",
+          "Old Ratio"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "When goodwill is not clearly known, it is calculated on the basis of:",
+        "o": [
+          "Partners' capital",
+          "Average profit",
+          "Weighted average profit",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "Which of the following assets is compulsorily revalued at the time of admission of a new partner?",
+        "o": [
+          "Stock",
+          "Fixed Assets",
+          "Investment",
+          "All of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "The amount of goodwill brought by the incoming partner is credited to:",
+        "o": [
+          "Old partners' capital A/c",
+          "New partner's capital A/c",
+          "Goodwill A/c",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "If the incoming partner brings the amount of goodwill in cash and also a balance exists in Goodwill A/c, then the amount of goodwill is written off among:",
+        "o": [
+          "All partners",
+          "Old partners",
+          "New partners",
+          "None of these"
+        ],
+        "a": "D",
+        "e": "Book key: (d)."
+      },
+      {
+        "q": "Which of the following asset is compulsorily revalued at the time of admission of a new partner?",
+        "o": [
+          "Stock",
+          "Fixed Assets",
+          "Investment",
+          "Goodwill"
+        ],
+        "a": "D",
+        "e": "Book key: (d)."
+      },
+      {
+        "q": "The accumulated profits and reserves are transferred to:",
+        "o": [
+          "Revaluation Account",
+          "Partners' Capital A/cs",
+          "Bank A/c",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "Revaluation Account is a:",
+        "o": [
+          "Personal A/c",
+          "Real A/c",
+          "Nominal A/c",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "Book key: (c)."
+      },
+      {
+        "q": "The balance of Revaluation Account is transferred to old partners in:",
+        "o": [
+          "Old profit-sharing ratio",
+          "New profit-sharing ratio",
+          "Gaining ratio",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "If the total assets are ₹4,05,000 and the total liabilities are ₹55,000, then the amount of capital will be:",
+        "o": [
+          "₹3,50,000",
+          "₹4,60,000",
+          "₹3,75,000",
+          "₹4,00,000"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "In a balance sheet prepared after new partner's admission, assets and liabilities are recorded at:",
+        "o": [
+          "Original Value",
+          "Revalued Value",
+          "Either (a) or (b)",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "Profit or Loss on Revaluation is borne by:",
+        "o": [
+          "Old Partners",
+          "All Partners",
+          "New Partners",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "If the new partner brings the amount of goodwill in cash and also a balance exists in Goodwill A/c, then it will be written off among:",
+        "o": [
+          "All Partners",
+          "Old Partners",
+          "New Partners",
+          "None of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "At the time of admission of a new partner, profit & loss account balance is transferred to:",
+        "o": [
+          "All Partners' Capital A/c",
+          "Old Partners' Capital A/c",
+          "New Partners' Capital A/c",
+          "Revaluation A/c"
+        ],
+        "a": "D",
+        "e": "Book key: (d)."
+      }
+    ]
   },
   "ch6": {
     "title": "Ch 6 – Reconstitution of Partnership: Retirement of a Partner",
-    "questions": []
+    "questions": [
+      {
+        "q": "X, Y and Z are partners sharing profits in the ratio of 5:4:3. Y retires. X and Z decide to share profits in the ratio of 3:2. The gaining ratio is:",
+        "o": [
+          "1:2",
+          "2:1",
+          "5:4",
+          "3:2"
+        ],
+        "a": "D",
+        "e": "Book key: (d)."
+      },
+      {
+        "q": "Hari, Roy and Prasad are partners and their profit sharing ratio is 5:3:1. Roy retires and wants to retain his share in the firm. The new profit sharing ratio will be:",
+        "o": [
+          "5:1",
+          "3:1",
+          "5:3",
+          "2:1"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "A, B and C are equal partners in a firm. B retires and new firm's remaining partners decide to share profits of the new firm in the ratio of 3:2. The new profit sharing ratio will be:",
+        "o": [
+          "3:2",
+          "2:3",
+          "4:3",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "A, B and C are partners sharing profits in the ratio 2:3:2. B retires and A and C decide to share profits in 2:1. The gaining ratio will be:",
+        "o": [
+          "2:1",
+          "3:2",
+          "1:2",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "Book key: (c)."
+      },
+      {
+        "q": "A, B and C are partners with profit sharing ratio as 5:3:2. B retires. Find the gaining ratio:",
+        "o": [
+          "5:2",
+          "2:3",
+          "4:1",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "A, B and C are partners sharing profits in the ratio of 6:5:4. B retires. The new ratio on the retirement of C will be:",
+        "o": [
+          "6:5:4",
+          "6:5",
+          "4:3",
+          "None of these"
+        ],
+        "a": "A",
+        "e": "Book key: (a)."
+      },
+      {
+        "q": "At the time of retirement of a new partner, gain is:",
+        "o": [
+          "At the time of admission of a new partner",
+          "At the time of retirement of a partner",
+          "On the dissolution of a partnership firm",
+          "All of these"
+        ],
+        "a": "B",
+        "e": "Book key: (b)."
+      },
+      {
+        "q": "Gaining ratio is:",
+        "o": [
+          "New Ratio – Sacrificing Ratio",
+          "Old Ratio – Sacrificing Ratio",
+          "Old Ratio – New Ratio",
+          "New Ratio – Old Ratio"
+        ],
+        "a": "C",
+        "e": "Book key: (c)."
+      },
+      {
+        "q": "A, B and C are sharing profits in the ratio of 3:2:1. C retires. The gaining ratio will be:",
+        "o": [
+          "3:2:1",
+          "2:3",
+          "3:2",
+          "1:2"
+        ],
+        "a": "C",
+        "e": "Book key: (c)."
+      }
+    ]
   },
   "ch7": {
     "title": "Ch 7 – Reconstitution of Partnership: Death of a Partner",
