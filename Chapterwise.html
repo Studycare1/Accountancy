@@ -3411,7 +3411,7 @@ function renderQuestions() {
   document.getElementById('tab-sectionC').classList.toggle('active', currentTab === 'sectionC');
   document.getElementById('tab-ai').classList.toggle('active', currentTab === 'ai');
   const container = document.getElementById('all-questions-container');
-  const qs = getSectionQuestions(currentTab);
+  const qs = (window._customQuiz && currentTab === 'sectionA') ? (window._customQuiz.questions || []) : getSectionQuestions(currentTab);
   const answers = userAnswers[currentTab];
   const score = sectionScores[currentTab];
   let html = '';
@@ -3597,7 +3597,7 @@ function promptSubmitSection() {
       }
     }
   }
-  const qs = getSectionQuestions(currentTab);
+  const qs = (window._customQuiz && currentTab === 'sectionA') ? (window._customQuiz.questions || []) : getSectionQuestions(currentTab);
   const answers = userAnswers[currentTab] || [];
   const left = answers.filter(a => a === null).length;
   let msg = 'Are you sure you want to submit ' + getTabLabel(currentTab) + '?';
@@ -3628,7 +3628,7 @@ function submitCurrentSection() {
   sectionSubmitted[tab] = true;
   const tabEl = document.getElementById('tab-' + tab);
   if (tabEl) tabEl.classList.add('done');
-  const qs = getSectionQuestions(tab);
+  const qs = (window._customQuiz && tab === 'sectionA') ? (window._customQuiz.questions || []) : getSectionQuestions(tab);
   const answers = userAnswers[tab] || [];
   let score = 0, correct = 0, wrong = 0, skipped = 0;
   const total = qs.length;
@@ -6730,12 +6730,14 @@ window.addEventListener('load', function() {
 
       if (!window._customQuizOrigGet) window._customQuizOrigGet = getSectionQuestions;
 
-      window.getSectionQuestions = function(tab) {
+      // Reassign both lexical and window (getSectionQuestions originally `function` declaration → reassignable)
+      var _newGet = function(tab) {
         if (window._customQuiz && tab === 'sectionA') return window._customQuiz.questions;
         if (tab === 'sectionB' || tab === 'sectionC' || tab === 'ai') return [];
         return window._customQuizOrigGet(tab);
       };
-      getSectionQuestions = window.getSectionQuestions;
+      getSectionQuestions = _newGet;
+      window.getSectionQuestions = _newGet;
 
       // lexical variables update (yahi main bug tha)
       currentChapter = '_custom_' + type;
