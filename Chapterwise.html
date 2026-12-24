@@ -3307,8 +3307,8 @@ function renderChaptersList() {
   let html = '';
   for (const key in pyqData) {
     const ch = pyqData[key];
-    const aCount = ch.sectionA ? ch.sectionA.questions.length : 0;
-    const bCount = ch.sectionB ? ch.sectionB.questions.length : 0;
+    const aCount = getSectionCount(ch, 'sectionA');
+    const bCount = getSectionCount(ch, 'sectionB');
     html += `<button class="chapter-btn" onclick="startChapter('${key}')">
       <div class="ch-card-flex">
         <div class="ch-card-text">
@@ -3357,9 +3357,9 @@ function startChapter(ch) {
   currentChapter = ch;
   currentTab = 'sectionA';
   const chData = pyqData[ch];
-  const aQ = chData.sectionA ? chData.sectionA.questions : [];
-  const bQ = chData.sectionB ? chData.sectionB.questions : [];
-  const cQ = chData.sectionC ? chData.sectionC.questions : [];
+  const aQ = getSectionQuestions(chData, 'sectionA');
+  const bQ = getSectionQuestions(chData, 'sectionB');
+  const cQ = getSectionQuestions(chData, 'sectionC');
   const aiQ = getSectionQuestions('ai');
   userAnswers = { sectionA: new Array(aQ.length).fill(null), sectionB: new Array(bQ.length).fill(null), sectionC: new Array(cQ.length).fill(null), ai: new Array(aiQ.length).fill(null) };
   timeLeft = { sectionA: aQ.length * SECONDS_PER_QUESTION, sectionB: bQ.length * SECONDS_PER_QUESTION, sectionC: cQ.length * SECONDS_PER_QUESTION, ai: aiQ.length * SECONDS_PER_QUESTION };
@@ -4013,8 +4013,8 @@ function renderChaptersListWithProgress() {
   let html = '';
   for (const key in pyqData) {
     const ch = pyqData[key];
-    const aCount = ch.sectionA ? ch.sectionA.questions.length : 0;
-    const bCount = ch.sectionB ? ch.sectionB.questions.length : 0;
+    const aCount = getSectionCount(ch, 'sectionA');
+    const bCount = getSectionCount(ch, 'sectionB');
     const best = getChapterBest(key);
     let badge = '';
     if (best !== undefined) {
@@ -4118,9 +4118,9 @@ window.startChapter = function(ch) {
   currentChapter = ch;
   currentTab = 'sectionA';
   const chData = pyqData[ch];
-  const aQ = chData.sectionA ? chData.sectionA.questions : [];
-  const bQ = chData.sectionB ? chData.sectionB.questions : [];
-  const cQ = chData.sectionC ? chData.sectionC.questions : [];
+  const aQ = getSectionQuestions(chData, 'sectionA');
+  const bQ = getSectionQuestions(chData, 'sectionB');
+  const cQ = getSectionQuestions(chData, 'sectionC');
   const aiQ = getSectionQuestions('ai');
   userAnswers = { sectionA: new Array(aQ.length).fill(null), sectionB: new Array(bQ.length).fill(null), sectionC: new Array(cQ.length).fill(null), ai: new Array(aiQ.length).fill(null) };
   timeLeft = { sectionA: aQ.length * SECONDS_PER_QUESTION, sectionB: bQ.length * SECONDS_PER_QUESTION, sectionC: cQ.length * SECONDS_PER_QUESTION, ai: aiQ.length * SECONDS_PER_QUESTION };
