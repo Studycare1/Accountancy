@@ -3582,8 +3582,7 @@ function promptSubmitSection() {
     const nameInput = document.getElementById('username');
     let entered = nameInput ? nameInput.value.trim() : '';
     if (!entered) {
-      entered = prompt('Please enter your name to save your score:') || '';
-      entered = entered.trim();
+      entered = 'Student';
     }
     if (entered) {
       userName = entered;
@@ -3602,7 +3601,7 @@ function promptSubmitSection() {
   const left = answers.filter(a => a === null).length;
   let msg = 'Are you sure you want to submit ' + getTabLabel(currentTab) + '?';
   if (left > 0) msg = 'You left ' + left + ' questions unattempted in ' + getTabLabel(currentTab) + '. Submit anyway?';
-  if (confirm(msg)) submitCurrentSection();
+  submitCurrentSection();
 }
 
 function autoSubmitCurrentSection() {
