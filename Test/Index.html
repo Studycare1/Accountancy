@@ -1,1 +1,237 @@
+<!DOCTYPE html>
+<html lang="hi" data-site="accountancy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📚 StudyCare — Accountancy</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 0; padding: 16px; background: #f5f3ff; color: #222; }
+  .header { text-align: center; background: #4a148c; color: #fff; padding: 20px; border-radius: 14px; margin-bottom: 16px; }
+  .header h1 { margin: 0 0 6px; font-size: 22px; }
+  .header p { margin: 0; font-size: 13px; opacity: 0.85; }
+  .btn { display: inline-block; padding: 10px 18px; background: #6a1b9a; color: #fff; border: none; border-radius: 10px; font-size: 14px; cursor: pointer; margin: 6px; text-decoration: none; }
+  .btn:hover { background: #4a148c; }
+  .card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+  .modal { position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 999; }
+  .modal.hidden { display: none; }
+  .modal-box { background: #fff; border-radius: 16px; padding: 18px; width: 92%; max-width: 460px; max-height: 85vh; overflow-y: auto; }
+  .modal-box h2 { margin: 0 0 12px; text-align: center; font-size: 18px; }
+  .tab-btn { padding: 10px 14px; border-radius: 10px; border: 1px solid #ddd; background: #f5f3ff; color: #4a148c; font-weight: 600; cursor: pointer; flex: 1; font-size: 13px; }
+  .tab-btn.active { background: #6a1b9a; color: #fff; border-color: #6a1b9a; }
+  .tabs { display: flex; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+  .history-summary { background: #e3f2fd; color: #1565c0; padding: 10px; border-radius: 10px; text-align: center; font-weight: 700; margin-bottom: 10px; }
+  .history-item { background: #fafafa; border: 1px solid #eee; border-radius: 10px; padding: 12px; margin-bottom: 10px; font-size: 13px; line-height: 1.5; }
+  .history-item b { color: #4a148c; }
+</style>
+</head>
+<body>
 
+<div class="header">
+  <h1>📚 StudyCare</h1>
+  <p>12th Accountancy (BSEB) — Chapterwise MCQ Test</p>
+</div>
+
+<div class="card" style="text-align:center;">
+  <a href="../Chapterwise.html" class="btn">📖 Chapterwise Quiz</a>
+  <a href="../Bseb2027.html" class="btn">📝 BSEB 2027 Model</a>
+</div>
+
+<div class="card" style="text-align:center;">
+  <button class="btn" onclick="openHistory()">📜 History & Visitors</button>
+</div>
+
+<div id="historyModal" class="modal hidden">
+  <div class="modal-box">
+    <h2>📜 History & Visitors</h2>
+    <div class="tabs">
+      <button class="tab-btn active" id="tabUsers">👥 Users</button>
+      <button class="tab-btn" id="tabTests">📝 Tests</button>
+      <button class="tab-btn" id="tabVisitors">👣 Visitors</button>
+    </div>
+    <div id="historyContent"><p style="text-align:center;color:#666">लोड हो रहा है...</p></div>
+    <button class="btn" style="width:100%;margin-top:10px;" onclick="closeHistory()">✖ बंद करें</button>
+  </div>
+</div>
+
+<script type="module" src="sc_firebase.js"></script>
+
+<script>
+let currentTab = 'users';
+const historyModal = document.getElementById('historyModal');
+const historyContent = document.getElementById('historyContent');
+const tabUsers = document.getElementById('tabUsers');
+const tabTests = document.getElementById('tabTests');
+const tabVisitors = document.getElementById('tabVisitors');
+
+function escapeHtml(s) {
+  if (s === null || s === undefined) return '';
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+window.openHistory = function() {
+  historyModal.classList.remove('hidden');
+  renderHistory();
+};
+window.closeHistory = function() {
+  historyModal.classList.add('hidden');
+};
+
+tabUsers.onclick = () => {
+  currentTab = 'users';
+  tabUsers.classList.add('active');
+  tabTests.classList.remove('active');
+  tabVisitors.classList.remove('active');
+  renderHistory();
+};
+tabTests.onclick = () => {
+  currentTab = 'tests';
+  tabTests.classList.add('active');
+  tabUsers.classList.remove('active');
+  tabVisitors.classList.remove('active');
+  renderHistory();
+};
+tabVisitors.onclick = () => {
+  currentTab = 'visitors';
+  tabVisitors.classList.add('active');
+  tabUsers.classList.remove('active');
+  tabTests.classList.remove('active');
+  renderHistory();
+};
+
+window.showVisitorDetail = async function(vid) {
+  const box = document.getElementById('historyContent');
+  box.innerHTML = '<p style="text-align:center;color:#666">डिटेल्स लोड हो रही हैं...</p>';
+  try {
+    const visits = (await window.SC.getVisitors()).filter(v => v.visitor_id === vid);
+    const tests = (await window.SC.getTests()).filter(t => t.visitor_id === vid);
+    const v = visits[0] || {};
+    const info = v.device_info || {};
+
+    let html = `<div class="history-summary">👤 ${escapeHtml(v.user_name || 'Anonymous')} की Details</div>
+      <div class="history-item">
+        <b>📱 Model:</b> ${escapeHtml(v.model || info.model || '-')}<br>
+        <b>💻 OS:</b> ${escapeHtml(v.os || info.os || '-')}<br>
+        <b>🌐 Browser:</b> ${escapeHtml(v.browser || info.browser || '-')}<br>
+        <b>🖥 Screen:</b> ${escapeHtml(info.screen || '-')}<br>
+        <b>🗣 Lang:</b> ${escapeHtml(info.language || '-')} | <b>⏰ TZ:</b> ${escapeHtml(info.timezone || '-')}<br>
+        <b>🔑 ID:</b> ${escapeHtml(vid.slice(0, 12))}<br>
+        <b>👣 Total Visits:</b> ${visits.length}
+      </div>
+      <div style="margin-top:12px"><b>📝 Tests Attempted:</b> ${tests.length}</div>`;
+
+    if (tests.length === 0) {
+      html += `<p style="color:#666;font-size:13px">Koi test nahi diya.</p>`;
+    } else {
+      tests.forEach((t, idx) => {
+        const time = t.created_at?.toDate ? t.created_at.toDate().toLocaleString('hi-IN') : '-';
+        html += `<div class="history-item">
+          <b>${idx+1}. ${escapeHtml(t.chapter || 'Unknown Chapter')}</b><br>
+          Score: <b>${t.score}/${t.total}</b> (${t.pct}%)<br>
+          📱 ${escapeHtml(t.model || info.model || '-')} | 🕒 ${time}
+        </div>`;
+      });
+    }
+
+    html += `<button class="btn" style="width:100%;margin-top:10px;" onclick="renderHistory()">⬅️ Back</button>`;
+    box.innerHTML = html;
+  } catch (e) {
+    box.innerHTML = `<p style="color:red">Error: ${escapeHtml(e.message)}</p>`;
+  }
+};
+
+window.renderVisitors = async function() {
+  const box = document.getElementById('historyContent');
+  box.innerHTML = '<p style="text-align:center;color:#666">लोड हो रहा है...</p>';
+  try {
+    if (!window.SC) { box.innerHTML = '<p style="color:red">Firebase load nahi hua</p>'; return; }
+    const arr = await window.SC.getVisitors();
+    if (!arr.length) { box.innerHTML = '<p style="text-align:center;color:#666">अभी कोई visitor नहीं।</p>'; return; }
+
+    const map = {};
+    arr.forEach(v => {
+      const id = v.visitor_id || 'unknown';
+      if (!map[id]) map[id] = { info: v, visits: 0 };
+      map[id].visits++;
+    });
+
+    let html = `<div class="history-summary">👣 Total Visitors: ${Object.keys(map).length}</div>`;
+    Object.entries(map).forEach(([id, v]) => {
+      const info = v.info.device_info || {};
+      const time = v.info.created_at?.toDate ? v.info.created_at.toDate().toLocaleString('hi-IN') : '-';
+      html += `<div class="history-item" onclick="showVisitorDetail('${id}')" style="cursor:pointer;border:1px solid #ddd;">
+        <b>📱 ${escapeHtml(v.info.model || info.model || 'Unknown Model')}</b><br>
+        <b>👤 ${escapeHtml(v.info.user_name || 'Anonymous')}</b><br>
+        <span style="color:#888;font-size:12px">${escapeHtml(v.info.os || info.os || '')} • ${escapeHtml(v.info.browser || info.browser || '')}</span><br>
+        <span style="color:#888;font-size:12px">Visits: ${v.visits} | 🕒 ${time}</span>
+        <span style="float:right;color:#6a1b9a;font-weight:600;">View Details ➔</span>
+      </div>`;
+    });
+    box.innerHTML = html;
+  } catch (e) {
+    box.innerHTML = `<p style="color:red">Error: ${escapeHtml(e.message)}</p>`;
+  }
+};
+
+window.renderTests = async function() {
+  const box = document.getElementById('historyContent');
+  box.innerHTML = '<p style="text-align:center;color:#666">लोड हो रहा है...</p>';
+  try {
+    if (!window.SC) { box.innerHTML = '<p style="color:red">Firebase load nahi hua</p>'; return; }
+    const tests = await window.SC.getTests();
+    if (!tests.length) { box.innerHTML = '<p style="text-align:center;color:#666">अभी कोई test नहीं।</p>'; return; }
+
+    let html = `<div class="history-summary">📝 Total Tests: ${tests.length}</div>`;
+    tests.forEach((t, i) => {
+      const info = t.device_info || {};
+      const time = t.created_at?.toDate ? t.created_at.toDate().toLocaleString('hi-IN') : '-';
+      html += `<div class="history-item">
+        <b>${i+1}. 👤 ${escapeHtml(t.name || 'Anonymous')}</b> — ${escapeHtml(t.chapter || '-')}<br>
+        Score: <b>${t.score}/${t.total}</b> (${t.pct}%)<br>
+        📱 ${escapeHtml(t.model || info.model || '-')} | 💻 ${escapeHtml(info.os || '-')}<br>
+        <span style="color:#888;font-size:12px">🕒 ${time}</span>
+      </div>`;
+    });
+    box.innerHTML = html;
+  } catch (e) {
+    box.innerHTML = `<p style="color:red">Error: ${escapeHtml(e.message)}</p>`;
+  }
+};
+
+window.renderUsers = async function() {
+  const box = document.getElementById('historyContent');
+  box.innerHTML = '<p style="text-align:center;color:#666">लोड हो रहा है...</p>';
+  try {
+    if (!window.SC) { box.innerHTML = '<p style="color:red">Firebase load nahi hua</p>'; return; }
+    const users = await window.SC.getUsers();
+    if (!users.length) { box.innerHTML = '<p style="text-align:center;color:#666">अभी कोई user नहीं।</p>'; return; }
+
+    let html = `<div class="history-summary">👥 Total Users: ${users.length}</div>`;
+    users.forEach(u => {
+      const info = u.device_info || {};
+      const time = u.updated_at?.toDate ? u.updated_at.toDate().toLocaleString('hi-IN') : '-';
+      html += `<div class="history-item" onclick="showVisitorDetail('${u.visitor_id}')" style="cursor:pointer;border:1px solid #ddd;">
+        <b>👤 ${escapeHtml(u.name || 'Anonymous')}</b><br>
+        <span style="color:#888;font-size:12px">📱 ${escapeHtml(u.model || info.model || '-')} • 🕒 ${time}</span>
+        <span style="float:right;color:#6a1b9a;font-weight:600;">View ➔</span>
+      </div>`;
+    });
+    box.innerHTML = html;
+  } catch (e) {
+    box.innerHTML = `<p style="color:red">Error: ${escapeHtml(e.message)}</p>`;
+  }
+};
+
+window.renderHistory = function() {
+  if (currentTab === 'users') renderUsers();
+  else if (currentTab === 'tests') renderTests();
+  else renderVisitors();
+};
+
+window.addEventListener('DOMContentLoaded', () => {
+  if (window.SC) {
+    window.SC.logVisit().catch(e => console.error('visit log:', e));
+  }
+});
+</script>
+</body>
+</html>
