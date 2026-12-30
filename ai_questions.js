@@ -1,4 +1,6 @@
-// AI Question Bank — No Repeat, No PYQ
+// Accountancy AI question bank — BSEB Class 12
+// Simple structure: { title, questions: [...] }
+
 const aiData = {
   "ch1": {
     "title": "Ch 1 – Accounting for Not-for-Profit Organisations",
@@ -3807,17 +3809,6 @@ const aiData = {
         "e": "Date of death."
       },
       {
-        "q": "On death of a partner, the deceased partner's share of profit is credited to:",
-        "o": [
-          "His capital A/c",
-          "P&L A/c",
-          "Revaluation A/c",
-          "None"
-        ],
-        "a": "A",
-        "e": "His capital A/c."
-      },
-      {
         "q": "On death of a partner, the deceased partner's share of loss is debited to:",
         "o": [
           "His capital A/c",
@@ -6005,17 +5996,6 @@ const aiData = {
         "e": "Liability."
       },
       {
-        "q": "DRR Investment is shown as:",
-        "o": [
-          "Asset",
-          "Liability",
-          "Income",
-          "Expense"
-        ],
-        "a": "A",
-        "e": "Asset."
-      },
-      {
         "q": "Debentures are redeemed at:",
         "o": [
           "Par",
@@ -6038,17 +6018,6 @@ const aiData = {
         "e": "Both."
       },
       {
-        "q": "DRR is transferred to General Reserve after:",
-        "o": [
-          "Issue",
-          "Redemption",
-          "Conversion",
-          "None"
-        ],
-        "a": "B",
-        "e": "Redemption."
-      },
-      {
         "q": "DRR Investment is sold at the time of:",
         "o": [
           "Issue",
@@ -6069,17 +6038,6 @@ const aiData = {
         ],
         "a": "B",
         "e": "Redemption."
-      },
-      {
-        "q": "Redemption of debentures is a:",
-        "o": [
-          "Current liability",
-          "Non-current liability",
-          "Asset",
-          "None"
-        ],
-        "a": "A",
-        "e": "Current liability (if due)."
       },
       {
         "q": "Debentures to be redeemed within 12 months are shown as:",
@@ -6851,17 +6809,6 @@ const aiData = {
         "e": "Financial statements."
       },
       {
-        "q": "Financial analysis helps in:",
-        "o": [
-          "Comparative study",
-          "Trend analysis",
-          "Forecasting",
-          "All of these"
-        ],
-        "a": "D",
-        "e": "All of these."
-      },
-      {
         "q": "Which of the following is not a tool of financial analysis?",
         "o": [
           "Ratio analysis",
@@ -6895,17 +6842,6 @@ const aiData = {
         "e": "Both."
       },
       {
-        "q": "Financial analysis is useful for:",
-        "o": [
-          "Government",
-          "Researchers",
-          "Employees",
-          "All of these"
-        ],
-        "a": "D",
-        "e": "All of these."
-      },
-      {
         "q": "Financial analysis can be done on:",
         "o": [
           "Historical data",
@@ -6928,33 +6864,11 @@ const aiData = {
         "e": "Tax evasion."
       },
       {
-        "q": "Financial analysis is based on:",
-        "o": [
-          "Quantitative data",
-          "Qualitative data",
-          "Both",
-          "None"
-        ],
-        "a": "A",
-        "e": "Quantitative data."
-      },
-      {
         "q": "A limitation of financial analysis is:",
         "o": [
           "Ignores qualitative aspects",
           "Ignores price level changes",
           "Uses historical data",
-          "All of these"
-        ],
-        "a": "D",
-        "e": "All of these."
-      },
-      {
-        "q": "Financial analysis helps in:",
-        "o": [
-          "Planning",
-          "Budgeting",
-          "Forecasting",
           "All of these"
         ],
         "a": "D",
@@ -7016,17 +6930,6 @@ const aiData = {
         "e": "All of these."
       },
       {
-        "q": "Financial analysis helps in:",
-        "o": [
-          "Comparing performance",
-          "Identifying trends",
-          "Both (a) and (b)",
-          "None"
-        ],
-        "a": "C",
-        "e": "Both."
-      },
-      {
         "q": "Which of the following is not a party interested in financial analysis?",
         "o": [
           "Shareholders",
@@ -7036,17 +6939,6 @@ const aiData = {
         ],
         "a": "D",
         "e": "All are interested."
-      },
-      {
-        "q": "Financial analysis helps in:",
-        "o": [
-          "Profit planning",
-          "Cost control",
-          "Both (a) and (b)",
-          "None"
-        ],
-        "a": "C",
-        "e": "Both."
       },
       {
         "q": "Financial analysis is done using:",
@@ -7060,28 +6952,6 @@ const aiData = {
         "e": "Both."
       },
       {
-        "q": "Financial analysis helps in:",
-        "o": [
-          "Identifying strengths",
-          "Identifying weaknesses",
-          "Both (a) and (b)",
-          "None"
-        ],
-        "a": "C",
-        "e": "Both."
-      },
-      {
-        "q": "Financial analysis is useful for:",
-        "o": [
-          "Lenders",
-          "Suppliers",
-          "Customers",
-          "All of these"
-        ],
-        "a": "D",
-        "e": "All of these."
-      },
-      {
         "q": "Which of the following is not a method of financial analysis?",
         "o": [
           "Comparative analysis",
@@ -7091,83 +6961,6 @@ const aiData = {
         ],
         "a": "D",
         "e": "Trial balance analysis."
-      },
-      {
-        "q": "Financial analysis is done to:",
-        "o": [
-          "Assess profitability",
-          "Assess solvency",
-          "Assess liquidity",
-          "All of these"
-        ],
-        "a": "D",
-        "e": "All of these."
-      },
-      {
-        "q": "Financial analysis helps in:",
-        "o": [
-          "Dividend decisions",
-          "Financing decisions",
-          "Investment decisions",
-          "All of these"
-        ],
-        "a": "D",
-        "e": "All of these."
-      },
-      {
-        "q": "Financial analysis helps in:",
-        "o": [
-          "Identifying problem areas",
-          "Suggesting remedies",
-          "Both (a) and (b)",
-          "None"
-        ],
-        "a": "C",
-        "e": "Both."
-      },
-      {
-        "q": "Financial analysis is based on:",
-        "o": [
-          "Published accounts",
-          "Internal records",
-          "Both (a) and (b)",
-          "None"
-        ],
-        "a": "C",
-        "e": "Both."
-      },
-      {
-        "q": "Financial analysis is useful for:",
-        "o": [
-          "Trade unions",
-          "Researchers",
-          "Tax authorities",
-          "All of these"
-        ],
-        "a": "D",
-        "e": "All of these."
-      },
-      {
-        "q": "Financial analysis is done by:",
-        "o": [
-          "Management",
-          "Shareholders",
-          "Creditors",
-          "All of these"
-        ],
-        "a": "D",
-        "e": "All of these."
-      },
-      {
-        "q": "Financial analysis helps in:",
-        "o": [
-          "Making comparisons",
-          "Detecting trends",
-          "Both (a) and (b)",
-          "None"
-        ],
-        "a": "C",
-        "e": "Both."
       },
       {
         "q": "Financial analysis is helpful in:",
@@ -7395,17 +7188,6 @@ const aiData = {
         "e": "Both."
       },
       {
-        "q": "Trend analysis shows:",
-        "o": [
-          "Upward trend",
-          "Downward trend",
-          "Both (a) and (b)",
-          "None"
-        ],
-        "a": "C",
-        "e": "Both."
-      },
-      {
         "q": "Comparative statement is prepared for:",
         "o": [
           "2 or more years",
@@ -7450,17 +7232,6 @@ const aiData = {
         "e": "All of these."
       },
       {
-        "q": "Comparative statement shows:",
-        "o": [
-          "Increase or decrease in items",
-          "Only increase",
-          "Only decrease",
-          "None"
-        ],
-        "a": "A",
-        "e": "Increase or decrease."
-      },
-      {
         "q": "Common size statement is also called:",
         "o": [
           "100% statement",
@@ -7483,28 +7254,6 @@ const aiData = {
         "e": "Both."
       },
       {
-        "q": "Comparative statement helps in:",
-        "o": [
-          "Decision making",
-          "Forecasting",
-          "Both (a) and (b)",
-          "None"
-        ],
-        "a": "C",
-        "e": "Both."
-      },
-      {
-        "q": "Common size statement helps in:",
-        "o": [
-          "Comparison of firms",
-          "Comparison of years",
-          "Both (a) and (b)",
-          "None"
-        ],
-        "a": "C",
-        "e": "Both."
-      },
-      {
         "q": "Trend analysis helps in:",
         "o": [
           "Predicting future",
@@ -7514,28 +7263,6 @@ const aiData = {
         ],
         "a": "C",
         "e": "Both."
-      },
-      {
-        "q": "Comparative statement is also known as:",
-        "o": [
-          "Horizontal analysis",
-          "Vertical analysis",
-          "Static analysis",
-          "None"
-        ],
-        "a": "A",
-        "e": "Horizontal analysis."
-      },
-      {
-        "q": "Common size statement is also known as:",
-        "o": [
-          "Horizontal analysis",
-          "Vertical analysis",
-          "Static analysis",
-          "None"
-        ],
-        "a": "B",
-        "e": "Vertical analysis."
       },
       {
         "q": "Trend analysis is also known as:",
@@ -7560,72 +7287,6 @@ const aiData = {
         "e": "Ratio analysis is separate."
       },
       {
-        "q": "Comparative statement helps in:",
-        "o": [
-          "Financial position",
-          "Financial performance",
-          "Both (a) and (b)",
-          "None"
-        ],
-        "a": "C",
-        "e": "Both."
-      },
-      {
-        "q": "Common size statement helps in:",
-        "o": [
-          "Financial position",
-          "Financial performance",
-          "Both (a) and (b)",
-          "None"
-        ],
-        "a": "C",
-        "e": "Both."
-      },
-      {
-        "q": "Trend analysis helps in:",
-        "o": [
-          "Financial position",
-          "Financial performance",
-          "Both (a) and (b)",
-          "None"
-        ],
-        "a": "C",
-        "e": "Both."
-      },
-      {
-        "q": "Comparative statement shows:",
-        "o": [
-          "Changes in items",
-          "Percentage changes",
-          "Both (a) and (b)",
-          "None"
-        ],
-        "a": "C",
-        "e": "Both."
-      },
-      {
-        "q": "Common size statement shows:",
-        "o": [
-          "Percentage of base",
-          "Absolute figures",
-          "Ratio",
-          "None"
-        ],
-        "a": "A",
-        "e": "Percentage of base."
-      },
-      {
-        "q": "Trend analysis shows:",
-        "o": [
-          "Trend over years",
-          "Current position",
-          "Solvency",
-          "None"
-        ],
-        "a": "A",
-        "e": "Trend over years."
-      },
-      {
         "q": "Comparative statement is useful for:",
         "o": [
           "Management",
@@ -7648,17 +7309,6 @@ const aiData = {
         "e": "All of these."
       },
       {
-        "q": "Trend analysis is useful for:",
-        "o": [
-          "Management",
-          "Investors",
-          "Creditors",
-          "All of these"
-        ],
-        "a": "D",
-        "e": "All of these."
-      },
-      {
         "q": "Which of the following is not a type of comparative statement?",
         "o": [
           "Comparative Balance Sheet",
@@ -7668,105 +7318,6 @@ const aiData = {
         ],
         "a": "C",
         "e": "Common size statement."
-      },
-      {
-        "q": "Comparative Balance Sheet shows:",
-        "o": [
-          "Changes in assets and liabilities",
-          "Changes in revenue",
-          "Changes in expenses",
-          "None"
-        ],
-        "a": "A",
-        "e": "Assets and liabilities."
-      },
-      {
-        "q": "Comparative Income Statement shows:",
-        "o": [
-          "Changes in revenue and expenses",
-          "Changes in assets",
-          "Changes in liabilities",
-          "None"
-        ],
-        "a": "A",
-        "e": "Revenue and expenses."
-      },
-      {
-        "q": "Common size Balance Sheet expresses items as percentage of:",
-        "o": [
-          "Total assets",
-          "Total liabilities",
-          "Total equity",
-          "None"
-        ],
-        "a": "A",
-        "e": "Total assets."
-      },
-      {
-        "q": "Common size Income Statement expresses items as percentage of:",
-        "o": [
-          "Net sales",
-          "Net profit",
-          "Gross profit",
-          "None"
-        ],
-        "a": "A",
-        "e": "Net sales."
-      },
-      {
-        "q": "Trend percentage is calculated as:",
-        "o": [
-          "(Current year / Base year) × 100",
-          "(Base year / Current year) × 100",
-          "Current − Base",
-          "None"
-        ],
-        "a": "A",
-        "e": "(Current/Base) × 100."
-      },
-      {
-        "q": "Base year is the year:",
-        "o": [
-          "With which comparison is made",
-          "Current year",
-          "Next year",
-          "None"
-        ],
-        "a": "A",
-        "e": "Comparison year."
-      },
-      {
-        "q": "Which of the following is a tool of financial analysis?",
-        "o": [
-          "Comparative statement",
-          "Common size statement",
-          "Trend analysis",
-          "All of these"
-        ],
-        "a": "D",
-        "e": "All of these."
-      },
-      {
-        "q": "Comparative statement is also known as:",
-        "o": [
-          "Horizontal analysis",
-          "Vertical analysis",
-          "Trend analysis",
-          "None"
-        ],
-        "a": "A",
-        "e": "Horizontal analysis."
-      },
-      {
-        "q": "Common size statement is also known as:",
-        "o": [
-          "Horizontal analysis",
-          "Vertical analysis",
-          "Trend analysis",
-          "None"
-        ],
-        "a": "B",
-        "e": "Vertical analysis."
       }
     ]
   },
@@ -8648,17 +8199,6 @@ const aiData = {
         "e": "Investing activity."
       },
       {
-        "q": "Cash Flow Statement shows:",
-        "o": [
-          "Cash inflows",
-          "Cash outflows",
-          "Net cash flow",
-          "All of these"
-        ],
-        "a": "D",
-        "e": "All of these."
-      },
-      {
         "q": "Cash Flow Statement is useful for:",
         "o": [
           "Management",
@@ -8791,17 +8331,6 @@ const aiData = {
         "e": "Annually."
       },
       {
-        "q": "Cash Flow Statement shows:",
-        "o": [
-          "Opening cash",
-          "Closing cash",
-          "Both (a) and (b)",
-          "None"
-        ],
-        "a": "C",
-        "e": "Both."
-      },
-      {
         "q": "Cash Flow Statement is based on:",
         "o": [
           "Cash basis",
@@ -8811,61 +8340,6 @@ const aiData = {
         ],
         "a": "A",
         "e": "Cash basis."
-      },
-      {
-        "q": "Cash Flow Statement is useful for:",
-        "o": [
-          "Short-term planning",
-          "Long-term planning",
-          "Both (a) and (b)",
-          "None"
-        ],
-        "a": "C",
-        "e": "Both."
-      },
-      {
-        "q": "Cash Flow Statement is prepared as per:",
-        "o": [
-          "AS-3 (Revised)",
-          "AS-3 (Original)",
-          "AS-6",
-          "None"
-        ],
-        "a": "A",
-        "e": "AS-3 (Revised)."
-      },
-      {
-        "q": "Cash Flow Statement shows:",
-        "o": [
-          "Cash position",
-          "Profit position",
-          "Asset position",
-          "None"
-        ],
-        "a": "A",
-        "e": "Cash position."
-      },
-      {
-        "q": "Cash Flow Statement helps in:",
-        "o": [
-          "Cash management",
-          "Profit management",
-          "Asset management",
-          "None"
-        ],
-        "a": "A",
-        "e": "Cash management."
-      },
-      {
-        "q": "Cash Flow Statement shows:",
-        "o": [
-          "Changes in cash",
-          "Changes in profit",
-          "Changes in capital",
-          "None"
-        ],
-        "a": "A",
-        "e": "Changes in cash."
       }
     ]
   }
