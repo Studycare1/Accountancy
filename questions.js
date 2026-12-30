@@ -19,13 +19,13 @@ const pyqData = {
       {
         "q": "The main object of non-profit organisation is:",
         "o": [
-          "To earn profit",
-          "To serve society",
-          "To prepare P&L A/c",
+          "To earn the profit",
+          "To serve the society",
+          "To prepare Profit & Loss A/c",
           "All the above"
         ],
         "a": "B",
-        "e": "To serve society."
+        "e": "To serve the society."
       },
       {
         "q": "Non-profit organisations are established for:",
@@ -39,7 +39,7 @@ const pyqData = {
         "e": "Established for society."
       },
       {
-        "q": "Non-profit organisations provide services in the area of:",
+        "q": "Non-profit organisations provide their services in the area of:",
         "o": [
           "Education",
           "Religion",
@@ -50,7 +50,7 @@ const pyqData = {
         "e": "All of these."
       },
       {
-        "q": "Which is not a source of income for NPO?",
+        "q": "Which of the following is not a source of income for the non-profit organisations?",
         "o": [
           "Donation",
           "Depreciation",
@@ -58,7 +58,7 @@ const pyqData = {
           "Grants"
         ],
         "a": "B",
-        "e": "Depreciation is an expense."
+        "e": "Depreciation is not a source of income."
       },
       {
         "q": "Which of the following is a non-profitable organization?",
@@ -69,62 +69,7 @@ const pyqData = {
           "Jet Airways"
         ],
         "a": "A",
-        "e": "Bihar Academic Council."
-      },
-      {
-        "q": "Which of the following is a capital receipt?",
-        "o": [
-          "Subscription",
-          "Donation",
-          "Building fund",
-          "Interest on fixed deposit"
-        ],
-        "a": "C",
-        "e": "Building fund is capital receipt."
-      },
-      {
-        "q": "The surplus/deficit of NPO is ascertained by:",
-        "o": [
-          "Income & Expenditure A/c",
-          "Receipts & Payments A/c",
-          "Profit & Loss A/c",
-          "Income Statement"
-        ],
-        "a": "A",
-        "e": "Income & Expenditure A/c."
-      },
-      {
-        "q": "Which of the following is a revenue expenditure?",
-        "o": [
-          "Purchase of furniture",
-          "Payment of salaries",
-          "Construction of building",
-          "Purchase of machine"
-        ],
-        "a": "B",
-        "e": "Payment of salaries."
-      },
-      {
-        "q": "Donations received for specific purpose are treated as:",
-        "o": [
-          "Asset",
-          "Liability",
-          "Capital receipt",
-          "Expense"
-        ],
-        "a": "B",
-        "e": "Liability in Balance Sheet."
-      },
-      {
-        "q": "The summary of cash and bank transactions is shown by:",
-        "o": [
-          "Cash A/c",
-          "Bank A/c",
-          "Receipts and Payments A/c",
-          "Bank overdraft"
-        ],
-        "a": "C",
-        "e": "Receipts & Payments A/c."
+        "e": "Bihar Academic Council is a non-profit organisation."
       },
       {
         "q": "Payment of honorarium to secretary is treated as:",
@@ -135,18 +80,18 @@ const pyqData = {
           "All of these"
         ],
         "a": "B",
-        "e": "Revenue expenditure."
+        "e": "It is a revenue expenditure."
       },
       {
-        "q": "Which account shows transactions related to one year?",
+        "q": "Which of the following shows transactions related to one year?",
         "o": [
           "Receipts and Payments A/c",
           "Income & Expenditure A/c",
           "Balance Sheet",
           "None of these"
         ],
-        "a": "A",
-        "e": "Receipts & Payments A/c."
+        "a": "B",
+        "e": "Income & Expenditure A/c relates to one year."
       },
       {
         "q": "Entrance fee is treated as:",
@@ -157,7 +102,7 @@ const pyqData = {
           "Subscription"
         ],
         "a": "B",
-        "e": "Revenue receipt."
+        "e": "Entrance fee is revenue receipt."
       },
       {
         "q": "What is used to prepare the opening Balance Sheet?",
@@ -168,21 +113,21 @@ const pyqData = {
           "Capital A/c"
         ],
         "a": "B",
-        "e": "Receipts & Payments A/c."
+        "e": "Opening balance sheet is prepared from Receipts & Payments A/c."
       },
       {
         "q": "Outstanding subscription is shown in:",
         "o": [
-          "Balance Sheet (Asset)",
+          "Balance Sheet",
           "Income & Expenditure A/c",
-          "Both",
-          "None"
+          "Both (a) and (b)",
+          "None of these"
         ],
-        "a": "A",
-        "e": "Asset in Balance Sheet."
+        "a": "C",
+        "e": "Shown in both."
       },
       {
-        "q": "Subscription received by a school for annual function is treated as:",
+        "q": "Subscription received by a school for organising annual function should be treated as:",
         "o": [
           "Capital Receipt",
           "Revenue Receipt",
@@ -190,7 +135,7 @@ const pyqData = {
           "Earned Income"
         ],
         "a": "B",
-        "e": "Revenue receipt."
+        "e": "It is a revenue receipt."
       },
       {
         "q": "Subscription received by a club for cricket match is treated as:",
@@ -201,21 +146,21 @@ const pyqData = {
           "Capital Receipt"
         ],
         "a": "A",
-        "e": "Revenue receipt."
+        "e": "It is a revenue receipt."
       },
       {
         "q": "Excess of income over expenditure is known as:",
         "o": [
           "Surplus",
           "Deficit",
-          "Both",
-          "None"
+          "Both (a) and (b)",
+          "None of these"
         ],
         "a": "A",
-        "e": "Surplus."
+        "e": "Excess of income over expenditure is called surplus."
       },
       {
-        "q": "Which item is shown in Receipts and Payments Account?",
+        "q": "Out of following items, which one is shown in the receipts?",
         "o": [
           "Outstanding Salary",
           "Depreciation",
@@ -223,18 +168,18 @@ const pyqData = {
           "Accrued subscription"
         ],
         "a": "C",
-        "e": "Life Membership Fees."
+        "e": "Life Membership Fees is shown in receipts."
       },
       {
-        "q": "Receipts and Payment Account is a:",
+        "q": "Receipts and Payment Account is:",
         "o": [
           "Statement of affairs",
           "Cash statement",
           "Profit and loss statement",
-          "None"
+          "None of these"
         ],
         "a": "B",
-        "e": "Cash statement."
+        "e": "It is a cash statement."
       },
       {
         "q": "Specific donation is:",
@@ -242,21 +187,32 @@ const pyqData = {
           "Capital Receipt",
           "Revenue Receipt",
           "Asset",
-          "None"
+          "None of these"
         ],
         "a": "A",
-        "e": "Capital receipt."
+        "e": "Specific donation is a capital receipt."
       },
       {
-        "q": "Income and Expenditure Account generally indicates:",
+        "q": "Payment of honorarium to secretary is treated as:",
         "o": [
-          "Surplus/Deficit",
-          "Cash Balance",
-          "Capital Fund",
-          "Net Profit/Loss"
+          "Capital expenditure",
+          "Revenue expenditure",
+          "An Income",
+          "None of these"
         ],
-        "a": "A",
-        "e": "Surplus/Deficit."
+        "a": "B",
+        "e": "Revenue expenditure."
+      },
+      {
+        "q": "Subscription received in advance during the current year is:",
+        "o": [
+          "An income",
+          "An asset",
+          "A liability",
+          "None of these"
+        ],
+        "a": "C",
+        "e": "It is a liability."
       },
       {
         "q": "Receipts and Payments Account is a:",
@@ -264,43 +220,43 @@ const pyqData = {
           "Personal Account",
           "Real Account",
           "Nominal Account",
-          "None"
+          "None of these"
         ],
         "a": "B",
-        "e": "Real account."
+        "e": "It is a real account."
       },
       {
-        "q": "Income and Expenditure Account is a:",
+        "q": "Income and Expenditure Account is:",
         "o": [
           "Personal Account",
           "Real Account",
           "Nominal Account",
-          "None"
+          "None of these"
         ],
         "a": "C",
-        "e": "Nominal account."
+        "e": "It is a nominal account."
       },
       {
-        "q": "Legacies should be treated as:",
+        "q": "Legacy should be treated as:",
         "o": [
           "A Liability",
           "A Revenue Receipt",
           "An Income",
-          "None"
+          "None of these"
         ],
         "a": "A",
-        "e": "Liability in Balance Sheet."
+        "e": "Legacy is a liability."
       },
       {
-        "q": "Lifetime membership fees is treated as:",
+        "q": "Lifetime membership fees of non-profit organization is treated as:",
         "o": [
-          "Capital Receipt",
-          "Revenue Receipt",
-          "Both",
-          "None"
+          "Capital Receipts",
+          "Revenue Receipts",
+          "Both (a) and (b)",
+          "None of these"
         ],
         "a": "A",
-        "e": "Capital receipt."
+        "e": "It is a capital receipt."
       },
       {
         "q": "For a non-trading concern, honorarium paid is:",
@@ -308,252 +264,98 @@ const pyqData = {
           "An Income",
           "An Asset",
           "An Expense",
-          "None"
+          "None of these"
         ],
         "a": "C",
-        "e": "Expense."
+        "e": "It is an expense."
       },
       {
         "q": "Entrance fees, unless otherwise stated, is treated as:",
         "o": [
-          "Capital Receipt",
-          "Revenue Income",
-          "Liability",
-          "None"
+          "A Capital Receipt",
+          "A Revenue Income",
+          "A Liability",
+          "None of these"
         ],
         "a": "B",
-        "e": "Revenue income."
+        "e": "Entrance fees is revenue income."
       },
       {
         "q": "Not for profit organizations prepare:",
         "o": [
-          "Trading A/c",
-          "Trading and P&L A/c",
-          "Income and Expenditure A/c",
-          "Revenue A/c"
+          "Trading Account",
+          "Trading and Profit and Loss Account",
+          "Income and Expenditure Account",
+          "Revenue Account"
         ],
         "a": "C",
-        "e": "I&E A/c."
+        "e": "They prepare Income and Expenditure Account."
       },
       {
         "q": "All receipts of capital nature are shown in:",
         "o": [
           "Income and Expenditure A/c",
           "Balance Sheet",
-          "P&L A/c",
+          "P. & L. A/c",
           "Cash Flow Statement"
         ],
         "a": "B",
-        "e": "Balance Sheet."
+        "e": "Shown in Balance Sheet."
       },
       {
         "q": "Income and Expenditure Account records:",
         "o": [
-          "All cash receipts & payments",
-          "All credit receipts & payments",
-          "All cash and credit receipts & payments",
-          "None"
+          "All cash receipts and payments",
+          "All credit receipts and payments",
+          "All cash and credit receipts and payments",
+          "None of these"
         ],
         "a": "C",
-        "e": "Both cash & credit (accrual)."
+        "e": "It records all cash and credit receipts and payments."
       },
       {
-        "q": "Which statement is correct?",
+        "q": "Which of the following statements is correct?",
         "o": [
-          "No difference between Cash Book & R&P A/c",
-          "R&P A/c prepared after Cash Book",
-          "R&P A/c maintained by non-trading concern; Cash Book by trading concern",
-          "R&P A/c prepared before Cash Book"
+          "There is no difference between Cash Book and Receipts and Payments Account",
+          "Receipts and Payments Account is prepared after Cash Book",
+          "Receipts and Payments Account is maintained by Non-trading concern whereas Cash Book is maintained by Trading concern",
+          "Receipts and Payment Account is prepared before Cash Book"
         ],
         "a": "C",
-        "e": "Non-trading vs trading."
+        "e": "Statement C is correct."
       },
       {
-        "q": "Correct sequence is:",
+        "q": "Which sequence is correct and appropriate?",
         "o": [
-          "Cash book → R&P → I&E → Balance Sheet",
-          "R&P → Cash book → I&E → Balance Sheet",
-          "I&E → R&P → Cash book → Balance Sheet",
-          "None"
+          "Cash book, Receipts and Payment Account, Income and Expenditure Account and Balance Sheet",
+          "Receipts and Payments, Cash Book, Income and Expenditure Account and Balance Sheet",
+          "Income and Expenditure Account, Receipts and Payments account, Cash Book and Balance Sheet",
+          "None of these"
         ],
         "a": "A",
-        "e": "Cash book → R&P → I&E → Balance Sheet."
+        "e": "Sequence A is correct."
       },
       {
         "q": "Donation received for a special purpose:",
         "o": [
-          "Credited to I&E A/c",
-          "Credited to separate account & shown in Balance Sheet",
-          "Shown on assets side",
-          "None"
+          "Should be credited to Income and Expenditure A/c",
+          "Should be credited to a separate account and show in the Balance Sheet",
+          "Should be shown on the assets side of the Balance Sheet",
+          "None of these"
         ],
         "a": "B",
-        "e": "Separate fund in Balance Sheet."
+        "e": "Shown in a separate account and Balance Sheet."
       },
       {
-        "q": "In non-trading concerns, excess of income over expenditure is called:",
+        "q": "In non-trading concerns, excess of income over is called:",
         "o": [
           "Profit",
           "Surplus",
-          "Both",
-          "Deficit"
+          "Both (b) and (d)",
+          "None of these"
         ],
         "a": "B",
-        "e": "Surplus."
-      },
-      {
-        "q": "The subscriptions for the current year are recorded in:",
-        "o": [
-          "Balance Sheet",
-          "Receipts and Payments A/c",
-          "Income and Expenditure A/c",
-          "Profit & Loss A/c"
-        ],
-        "a": "C",
-        "e": "I&E A/c."
-      },
-      {
-        "q": "The basis for preparation of Income and Expenditure Account is:",
-        "o": [
-          "Ledger",
-          "Profit and Loss A/c",
-          "Trading A/c",
-          "Receipts and Payments A/c"
-        ],
-        "a": "D",
-        "e": "R&P A/c."
-      },
-      {
-        "q": "Income and Expenditure Account is related to:",
-        "o": [
-          "Previous year",
-          "Current year",
-          "Next year",
-          "None"
-        ],
-        "a": "B",
-        "e": "Current year."
-      },
-      {
-        "q": "Prepaid subscriptions are a/an:",
-        "o": [
-          "Asset",
-          "Liability",
-          "Income",
-          "All"
-        ],
-        "a": "B",
-        "e": "Liability."
-      },
-      {
-        "q": "The surplus of I&E A/c is added to:",
-        "o": [
-          "Profit",
-          "Liability",
-          "Capital Fund",
-          "Asset"
-        ],
-        "a": "C",
-        "e": "Capital Fund."
-      },
-      {
-        "q": "Receipts and Payments A/c is a summary of:",
-        "o": [
-          "Income and Expenditure Account",
-          "Balance Sheet",
-          "Cash Book",
-          "None"
-        ],
-        "a": "C",
-        "e": "Cash Book."
-      },
-      {
-        "q": "Sale of old newspapers is:",
-        "o": [
-          "Capital Receipt",
-          "Revenue Receipt",
-          "Asset",
-          "Profit"
-        ],
-        "a": "B",
-        "e": "Revenue Receipt."
-      },
-      {
-        "q": "The excess of assets over liabilities in non-trading concerns is:",
-        "o": [
-          "Capital Fund",
-          "Capital",
-          "Profit",
-          "Net Profit"
-        ],
-        "a": "A",
-        "e": "Capital Fund."
-      },
-      {
-        "q": "Which of the following is not an income?",
-        "o": [
-          "Subscription",
-          "Donation",
-          "Sale of Ticket",
-          "Endowment Fund"
-        ],
-        "a": "D",
-        "e": "Endowment Fund."
-      },
-      {
-        "q": "Income and Expenditure Account records transactions of:",
-        "o": [
-          "Capital nature only",
-          "Revenue nature only",
-          "Both",
-          "None"
-        ],
-        "a": "B",
-        "e": "Revenue nature only."
-      },
-      {
-        "q": "Outstanding subscriptions are shown in:",
-        "o": [
-          "Assets side",
-          "Liabilities side",
-          "Receipt side",
-          "None"
-        ],
-        "a": "A",
-        "e": "Assets side."
-      },
-      {
-        "q": "Income and Expenditure Account is prepared by:",
-        "o": [
-          "Company",
-          "Partnership Firm",
-          "NGO",
-          "Insurance Company"
-        ],
-        "a": "C",
-        "e": "NGO."
-      },
-      {
-        "q": "Receipts and Payments Account generally indicates:",
-        "o": [
-          "Surplus/Deficit",
-          "Cash balance",
-          "Capital fund",
-          "Net Profit/Loss"
-        ],
-        "a": "B",
-        "e": "Cash balance."
-      },
-      {
-        "q": "Life membership fees are recorded in:",
-        "o": [
-          "Receipts and Payments Account",
-          "Liabilities side of Balance Sheet",
-          "Income and Expenditure Account",
-          "Both (a) and (b)"
-        ],
-        "a": "D",
-        "e": "Both (a) and (b)."
+        "e": "Called Surplus."
       }
     ]
   },
